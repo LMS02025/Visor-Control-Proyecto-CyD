@@ -31,7 +31,7 @@ body.tab-itto .foot { display: none; }
 .itto-ctrl .btn.vista3d[aria-pressed=false] { opacity: .8; }
 .itto-ctrl .menu-list { left: auto; right: 0; min-width: 250px; }
 #menu-tema .tema-op { display: inline-flex; align-items: center; gap: 10px; }
-#menu-tema { min-width: 260px; }
+#menu-tema { min-width: 300px; }
 #menu-tema .muestra { display: inline-flex; gap: 3px; margin-right: 4px; }
 #menu-tema .muestra i { width: 12px; height: 18px; border-radius: 4px; box-shadow: 0 2px 0 rgba(0,0,0,.25); transform: skewY(-12deg); }
 
@@ -238,3 +238,45 @@ body.tab-itto .foot { display: none; }
 .nodo[aria-selected=true] { transform: translateY(-9px); }
 .nodo:active { transform: translateY(-2px) scale(.99); }
 .det-col:hover { transform: translateY(-4px); }
+#menu-tema .tema-txt { display: inline-flex; flex-direction: column; line-height: 1.15; }
+#menu-tema .tema-txt b { font-weight: 600; }
+#menu-tema .tema-txt small { font-size: 11.5px; color: var(--label2); font-weight: 400; }
+
+/* ---------- Notación PMI refinada ----------
+   Cadena de procesos + puertas de aprobación (rombos) + banda transversal de monitoreo y control. */
+.itto-pista { flex-direction: column; align-items: stretch; }
+.cadena { display: flex; align-items: stretch; }
+.conector { flex-basis: 64px; }
+.puerta { --pc: #8a8f99; position: absolute; left: 50%; top: 50%; width: 22px; height: 22px; margin: -11px 0 0 -13px; border-radius: 5px; transform: rotate(45deg);
+  background: var(--panel-solid); border: 2.5px solid var(--pc); box-shadow: 0 2px 0 color-mix(in srgb, var(--pc) 55%, #000), 0 6px 12px -6px rgba(0,0,0,.45); z-index: 2; }
+.puerta::after { content: ""; position: absolute; inset: 4px; border-radius: 2px; background: var(--pc); opacity: .9; }
+.puerta.p-ok { --pc: #2f9e62; } .puerta.p-bad { --pc: #d0453a; } .puerta.p-warn { --pc: #d08a12; } .puerta.p-mut { --pc: #8a8f99; }
+.puerta.p-mut::after { opacity: .25; }
+.banda-mc { position: relative; height: 38px; margin-top: 16px; border-radius: 12px;
+  background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--g-control) 16%, transparent) 0 10px, color-mix(in srgb, var(--g-control) 9%, transparent) 10px 20px);
+  border: 1px solid color-mix(in srgb, var(--g-control) 45%, transparent);
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--g-control) 30%, transparent), inset 0 1px 0 rgba(255,255,255,.4); }
+.banda-tit { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); font-size: 12px; font-weight: 700; letter-spacing: .02em; color: color-mix(in srgb, var(--g-control) 70%, var(--fg)); white-space: nowrap; }
+.banda-mc .marca { position: absolute; top: -14px; transform: translateX(-50%); font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+  color: #fff; background: var(--g-control); box-shadow: 0 2px 0 color-mix(in srgb, var(--g-control) 55%, #000); }
+.banda-mc .marca::before { content: ""; position: absolute; left: 50%; top: -12px; height: 12px; border-left: 2px dashed color-mix(in srgb, var(--g-control) 70%, transparent); }
+.banda-mc .marca.ctrl { background: color-mix(in srgb, var(--g-control) 80%, #000); }
+.itto-grupos-tit { align-self: center; font-size: 12px; font-weight: 700; color: var(--label2); margin-right: 2px; }
+.itto-leyenda { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 8px; font-size: 12.5px; color: var(--label2); }
+.itto-leyenda span { display: inline-flex; align-items: center; gap: 7px; }
+.itto-leyenda i { display: inline-block; }
+.ly-bloque { width: 20px; height: 13px; border-radius: 4px; background: var(--g-ejecucion); box-shadow: 0 2px 0 color-mix(in srgb, var(--g-ejecucion) 55%, #000); }
+.ly-flecha { width: 22px; height: 3px; background: var(--acc); position: relative; }
+.ly-flecha::after { content: ""; position: absolute; right: -1px; top: -3px; width: 6px; height: 6px; border-top: 2.5px solid var(--acc); border-right: 2.5px solid var(--acc); transform: rotate(45deg); }
+.ly-puerta { width: 11px; height: 11px; border: 2px solid #2f9e62; border-radius: 2px; transform: rotate(45deg); margin: 0 3px; }
+.ly-ciclo { color: var(--g-ejecucion); font-size: 15px; }
+.ly-banda { width: 24px; height: 12px; border-radius: 4px; border: 1px solid color-mix(in srgb, var(--g-control) 45%, transparent);
+  background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--g-control) 30%, transparent) 0 4px, transparent 4px 8px); }
+.det-tags span.dom { background: color-mix(in srgb, var(--g-planificacion) 12%, transparent); color: color-mix(in srgb, var(--g-planificacion) 80%, var(--fg)); }
+.det-pmi { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 12px; margin-bottom: 14px; }
+.det-pmi > div { padding: 12px 14px; border-radius: 14px; background: var(--fill); }
+.det-pmi h5 { margin: 0 0 6px; font-size: 12px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: var(--label2); }
+.det-pmi ul { margin: 0; padding-left: 16px; font-size: 13.5px; line-height: 1.45; }
+.det-pmi p { margin: 0; font-size: 14px; line-height: 1.45; }
+.det-pmi .crit { border-left: 4px solid var(--gc); border-radius: 0 14px 14px 0; }
+@media (max-width: 720px) { .det-pmi { grid-template-columns: 1fr; } .banda-tit { font-size: 11px; } }

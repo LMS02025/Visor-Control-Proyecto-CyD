@@ -137,10 +137,17 @@
     <div class="card itto-cab">
       <div class="itto-cab-txt">
         <h2>Metodología ITTO · Proyectos de Ingeniería de Detalle</h2>
-        <p class="hint">Cadena de procesos según el enfoque del PMI: cada eslabón recibe entradas, aplica herramientas y técnicas, y produce salidas que pasan a ser la entrada obligatoria del siguiente. Responsables, plazos y multas según las BALI; fechas según el programa del PEPID. Seleccione un eslabón para ver su ficha.</p>
+        <p class="hint" id="itto-marco"></p>
       </div>
       <div class="itto-grupos" id="itto-grupos" role="group" aria-label="Grupos de procesos PMI"></div>
       <div class="itto-avance" id="itto-avance" aria-live="polite"></div>
+      <div class="itto-leyenda" aria-label="Notación gráfica">
+        <span><i class="ly-bloque" aria-hidden="true"></i>Proceso (eslabón ITTO)</span>
+        <span><i class="ly-flecha" aria-hidden="true"></i>Salida → entrada del siguiente</span>
+        <span><i class="ly-puerta" aria-hidden="true"></i>Puerta de aprobación de la IF</span>
+        <span><b class="ly-ciclo" aria-hidden="true">↻</b>Sujeto al ciclo de revisión</span>
+        <span><i class="ly-banda" aria-hidden="true"></i>Monitoreo y control transversal</span>
+      </div>
     </div>
 
     <div class="card itto-escena" id="itto-escena">

@@ -89,6 +89,12 @@
       n.classList.toggle('en-curso', activo);
       if (activo) enCurso = true;
       n.setAttribute('aria-label', `${num(i)} ${x.titulo}: ${x.sub}. Estado: ${st.estado}. Salida: ${x.salida_clave}`);
+      const pu = $(`.puerta[data-de="${i}"]`);
+      if (pu) {
+        const c = D.estados.cumplidos.includes(st.estado) ? 'ok' : activo ? claseEstado(st.estado) : 'mut';
+        pu.className = `puerta p-${c}`;
+        pu.title = `Puerta de aprobación de la IF: «${x.salida_clave}» ${c === 'ok' ? 'otorgada' : 'pendiente'}. Habilita «${D.eslabones[i + 1].titulo}».`;
+      }
     });
     const c = D.eslabones.map(estadoDe);
     const hechos = c.filter((st) => D.estados.cumplidos.includes(st.estado)).length;
@@ -97,11 +103,26 @@
     return enCurso;
   }
 
+  /* Banda transversal: marca bajo cada eslabón controlado por la IF */
+  function pintaBanda() {
+    const b = $('.banda-mc'); if (!b) return;
+    $$('.marca', b).forEach((m) => m.remove());
+    D.eslabones.forEach((x, i) => {
+      if (!x.ciclo && x.grupo !== 'control') return;
+      const n = $(`.nodo[data-i="${i}"]`), m = document.createElement('span');
+      m.className = 'marca' + (x.grupo === 'control' ? ' ctrl' : '');
+      m.style.left = `${n.offsetLeft - b.offsetLeft + n.offsetWidth / 2}px`;
+      m.textContent = x.grupo === 'control' ? '◆ Control' : '↻ Revisión';
+      b.appendChild(m);
+    });
+  }
+
   const grupo = (id) => D.grupos.find((g) => g.id === id) || { nombre: id };
   const num = (i) => String(i + 1).padStart(2, '0');
 
   function pinta() {
-    $('#itto-grupos').innerHTML = D.grupos.map((g) => {
+    $('#itto-marco').textContent = D.marco.texto;
+    $('#itto-grupos').innerHTML = '<span class="itto-grupos-tit">Áreas de enfoque PMI</span>' + D.grupos.map((g) => {
       const n = D.eslabones.filter((x) => x.grupo === g.id).length;
       return `<button type="button" data-g="${g.id}" aria-pressed="false" style="--gc:var(--g-${g.id})" title="Resaltar los eslabones del grupo ${esc(g.nombre)}"><i aria-hidden="true"></i>${esc(g.nombre)} <span class="n">${n}</span></button>`;
     }).join('');
@@ -112,7 +133,7 @@
       $$('.nodo').forEach((n) => n.classList.toggle('atenuado', !!filtro && n.dataset.g !== filtro));
     });
 
-    $('#itto-pista').innerHTML = D.eslabones.map((x, i) => `${i ? '<span class="conector" aria-hidden="true"><i></i></span>' : ''}
+    $('#itto-pista').innerHTML = '<div class="cadena">' + D.eslabones.map((x, i) => `${i ? `<span class="conector" aria-hidden="true"><i></i>${D.eslabones[i - 1].puerta ? `<b class="puerta" data-de="${i - 1}"></b>` : ''}</span>` : ''}
       <button type="button" class="nodo" role="option" id="nodo-${x.id}" data-i="${i}" data-g="${x.grupo}" aria-selected="false" tabindex="-1" style="--gc:var(--g-${x.grupo})"
         aria-label="${num(i)} ${esc(x.titulo)}: ${esc(x.sub)}. Salida: ${esc(x.salida_clave)}">
         ${x.ciclo ? '<span class="ciclo" title="Sujeto al ciclo de revisión del art. 1.10.1.2.1">↻ 1.10.1.2.1</span>' : ''}
@@ -122,7 +143,7 @@
         <span class="sal">${ICO.sal}${esc(x.salida_clave)}</span>
         <span class="hito">${ICO.hito}${esc(x.hito)}</span>
         <span class="real"></span>
-      </button>`).join('');
+      </button>`).join('') + '</div><div class="banda-mc" aria-hidden="true"><span class="banda-tit">Monitoreo y control transversal · Inspección Fiscal</span></div>';
 
     const pista = $('#itto-pista');
     pista.addEventListener('click', (e) => { const n = e.target.closest('.nodo'); if (n) elige(+n.dataset.i, true); });
@@ -134,6 +155,8 @@
     });
 
     pintaEstados();
+    pintaBanda();
+    window.addEventListener('resize', pintaBanda);
     pintaCiclo();
     $('#itto-fuente').innerHTML = `<b>Fuente.</b> ${esc(D.fuente)} ${esc(D.advertencia)}`;
     const h = (location.hash.match(/^#itto\/(\w+)/) || [])[1];
@@ -176,12 +199,16 @@
         <div>
           <h3>${num(sel)} · ${esc(x.titulo)}</h3>
           <div class="det-sub">${esc(x.sub)}</div>
-          <div class="det-tags"><span class="solid">${esc(g.nombre)}</span><span>${esc(x.emite)}</span><span>${esc(x.hito)}</span>${x.ciclo ? '<span>↻ Ciclo art. 1.10.1.2.1</span>' : ''}</div>
+          <div class="det-tags"><span class="solid">Área de enfoque: ${esc(g.nombre)}</span>${(x.dominios || []).map((dm) => `<span class="dom">Dominio: ${esc(dm)}</span>`).join('')}<span>${esc(x.emite)}</span><span>${esc(x.hito)}</span>${x.ciclo ? '<span>↻ Ciclo art. 1.10.1.2.1</span>' : ''}</div>
         </div>
         <div class="det-pasos">
           <button type="button" data-ir="-1" ${ant ? '' : 'disabled'} aria-label="Eslabón anterior${ant ? ': ' + esc(ant.titulo) : ''}">${ICO.ant}Anterior</button>
           <button type="button" data-ir="1" ${sig ? '' : 'disabled'} aria-label="Eslabón siguiente${sig ? ': ' + esc(sig.titulo) : ''}">Siguiente${ICO.sig}</button>
         </div>
+      </div>
+      <div class="det-pmi">
+        <div><h5>Proceso PMI de referencia</h5><ul>${(x.pmbok || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul></div>
+        <div class="crit"><h5>Criterio de aceptación de la salida${x.puerta ? ' · puerta de aprobación IF' : ''}</h5><p>${esc(x.criterio || '')}</p></div>
       </div>
       ${bloqueReal(x)}
       <div class="det-grid">

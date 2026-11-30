@@ -1,6 +1,6 @@
 {
   "titulo": "Metodología ITTO · Cadena de los Proyectos de Ingeniería de Detalle",
-  "fuente": "BALI versión refundida 21-11-2025 (arts. 1.10.1.2, 1.10.1.2.1, 1.10.1.2.3, 1.14.1.2, 1.15.6, 2.2.2.16, 2.2.4 y 2.2.5); D.S. MOP N° 15/2026; PEPID Versión B (DCOQ-SAC-Z1-ING-PG-0001, agosto 2026); estado real según el Libro de Obra Digital (data/materias.json y data/folios.json).",
+  "fuente": "BALI versión refundida 21-11-2025 (arts. 1.10.1.2, 1.10.1.2.1, 1.10.1.2.3, 1.14.1.2, 1.15.6, 2.2.2.16, 2.2.4 y 2.2.5); D.S. MOP N° 15/2026; PEPID Versión B (DCOQ-SAC-Z1-ING-PG-0001, agosto 2026); PMI, PMBOK® Guide 8.ª ed. (2025) y 6.ª ed. (2017); estado real según el Libro de Obra Digital (data/materias.json y data/folios.json).",
   "advertencia": "El estado de cada eslabón se toma del Libro de Obra y se actualiza con cada sincronización. Las fechas programadas provienen del PEPID Versión B y son referenciales; la versión aprobada por la IF es la Rev. C (F58), cuyo Gantt debe usarse para contrastarlas.",
   "grupos": [
     {
@@ -61,7 +61,17 @@
       ],
       "habilitantes": [
         "M04"
-      ]
+      ],
+      "pmbok": [
+        "4.1 Desarrollar el acta de constitución (equivalente: Contrato de Concesión)",
+        "13.1 Identificar a los interesados"
+      ],
+      "dominios": [
+        "Gobernanza",
+        "Interesados"
+      ],
+      "criterio": "Decreto de adjudicación publicado en el Diario Oficial y Sociedad Concesionaria constituida.",
+      "puerta": false
     },
     {
       "id": "pepid",
@@ -101,7 +111,18 @@
       "materias": [
         "M08"
       ],
-      "habilitantes": []
+      "habilitantes": [],
+      "pmbok": [
+        "4.2 Desarrollar el plan para la dirección del proyecto",
+        "6.5 Desarrollar el cronograma"
+      ],
+      "dominios": [
+        "Cronograma",
+        "Alcance",
+        "Gobernanza"
+      ],
+      "criterio": "PEPID aprobado por la IF, con pronunciamiento favorable de la DOH o vencido su plazo de 30 días.",
+      "puerta": true
     },
     {
       "id": "fase1",
@@ -140,7 +161,16 @@
       "habilitantes": [
         "M07",
         "M17"
-      ]
+      ],
+      "pmbok": [
+        "4.3 Dirigir y gestionar el trabajo del proyecto"
+      ],
+      "dominios": [
+        "Alcance",
+        "Riesgo"
+      ],
+      "criterio": "Informe de criterios y bases de diseño aprobado por la IF para cada USCI, sin observaciones pendientes.",
+      "puerta": true
     },
     {
       "id": "fase2",
@@ -182,7 +212,16 @@
       "sin_registro": {
         "estado": "Por iniciar",
         "texto": "Sin ingresos en el Libro de Obra. Comienza cuando se aprueben los criterios y bases de diseño de cada USCI."
-      }
+      },
+      "pmbok": [
+        "4.3 Dirigir y gestionar el trabajo del proyecto"
+      ],
+      "dominios": [
+        "Alcance",
+        "Riesgo"
+      ],
+      "criterio": "Ingeniería básica aprobada por la IF para cada USCI.",
+      "puerta": true
     },
     {
       "id": "fase3",
@@ -225,7 +264,16 @@
       "sin_registro": {
         "estado": "Por iniciar",
         "texto": "Sin ingresos en el Libro de Obra. Requiere la ingeniería básica aprobada de cada USCI."
-      }
+      },
+      "pmbok": [
+        "4.3 Dirigir y gestionar el trabajo del proyecto"
+      ],
+      "dominios": [
+        "Alcance",
+        "Recursos"
+      ],
+      "criterio": "PID ingresado completo dentro del plazo del PEPID, con declaración jurada, informes de revisores y aprobaciones sectoriales.",
+      "puerta": false
     },
     {
       "id": "aprobacion",
@@ -264,7 +312,17 @@
       "sin_registro": {
         "estado": "Por iniciar",
         "texto": "Ningún PID aprobado a la fecha de corte. El ciclo de revisión en curso corresponde a la Fase 1 (criterios y bases de diseño)."
-      }
+      },
+      "pmbok": [
+        "8.3 Controlar la calidad",
+        "5.5 Validar el alcance"
+      ],
+      "dominios": [
+        "Gobernanza",
+        "Alcance"
+      ],
+      "criterio": "Aprobación expresa de la IF de cada PID, sin alteración de variables previamente aprobadas.",
+      "puerta": true
     },
     {
       "id": "expropiaciones",
@@ -304,7 +362,16 @@
       "sin_registro": {
         "estado": "Por iniciar",
         "texto": "Sin antecedentes de expropiaciones ingresados. Se presentan dentro de 28 días desde la aprobación de cada PID."
-      }
+      },
+      "pmbok": [
+        "4.3 Dirigir y gestionar el trabajo del proyecto"
+      ],
+      "dominios": [
+        "Recursos",
+        "Riesgo"
+      ],
+      "criterio": "Antecedentes de expropiaciones aprobados por la IF dentro de plazo.",
+      "puerta": true
     },
     {
       "id": "memoria",
@@ -342,7 +409,16 @@
       "sin_registro": {
         "estado": "Por iniciar",
         "texto": "Sin memorias de integración ingresadas. Se elaboran para el conjunto de obras cuyo inicio se solicite."
-      }
+      },
+      "pmbok": [
+        "4.5 Realizar el control integrado de cambios"
+      ],
+      "dominios": [
+        "Riesgo",
+        "Alcance"
+      ],
+      "criterio": "Memoria de integración (Revisión 1) firmada y aceptada; la IF autoriza el inicio de obras del subconjunto.",
+      "puerta": true
     },
     {
       "id": "cierre",
@@ -376,7 +452,16 @@
       "sin_registro": {
         "estado": "Por iniciar",
         "texto": "Pendiente hasta la aprobación de la totalidad de los PID."
-      }
+      },
+      "pmbok": [
+        "4.7 Cerrar el proyecto o fase"
+      ],
+      "dominios": [
+        "Gobernanza",
+        "Alcance"
+      ],
+      "criterio": "Respaldo del proyecto completo y maqueta recibidos por la IF dentro de 90 días.",
+      "puerta": false
     }
   ],
   "ciclo": {
@@ -429,5 +514,10 @@
       "Por revisar",
       "En revisión"
     ]
+  },
+  "marco": {
+    "titulo": "Marco PMI aplicado",
+    "texto": "La cadena sigue la lógica ITTO de los procesos del PMI: cada eslabón transforma entradas en salidas mediante herramientas y técnicas, y su salida es la entrada obligatoria del siguiente. Los eslabones se clasifican en las cinco áreas de enfoque del PMBOK® 8.ª ed. (equivalentes a los grupos de procesos de la 6.ª ed.) y se vinculan con sus dominios de desempeño. El monitoreo y control es transversal: la Inspección Fiscal controla cada entrega mediante el ciclo de revisión del art. 1.10.1.2.1 y autoriza el paso en cada puerta de aprobación.",
+    "referencia": "PMI, PMBOK® Guide 8.ª ed. (2025): seis principios, siete dominios de desempeño (gobernanza, alcance, cronograma, finanzas, interesados, recursos y riesgo) y cinco áreas de enfoque. Los procesos de referencia se citan según la numeración de la 6.ª ed. (2017), que conserva la lógica ITTO."
   }
 }

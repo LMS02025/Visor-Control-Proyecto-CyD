@@ -10,16 +10,16 @@
 
   /* Muestras: acento, Inicio, Planificación, Ejecución, Control, Cierre (iguales a temas.css) */
   const TEMAS = [
-    { id: 'institucional', nombre: 'Institucional', m: ['#cfc7b8', '#66728c', '#3d5c99', '#4b7396', '#c08a2e', '#5b8f6e'] },
-    { id: 'oceano', nombre: 'Océano', m: ['#7fd3e0', '#2f5d86', '#1f6fa8', '#138a99', '#d0a03a', '#2a9d7f'] },
-    { id: 'cobre', nombre: 'Cobre', m: ['#e0a46a', '#6e4a3a', '#9a5530', '#b0702f', '#d39a2e', '#6f8a4a'] },
-    { id: 'esmeralda', nombre: 'Esmeralda', m: ['#9ed9b4', '#3d5a4f', '#1f6650', '#2c8a72', '#c9a23a', '#3fa06a'] },
-    { id: 'purpura', nombre: 'Púrpura', m: ['#c7b3f0', '#5b4a86', '#5546a8', '#7a52b8', '#c99a3a', '#4f9a7a'] },
-    { id: 'grafito', nombre: 'Grafito', m: ['#e0b84a', '#424954', '#56606e', '#6a7482', '#d4a72c', '#5e8a6a'] },
+    { id: 'institucional', nombre: 'Institucional', d: 'Piedra y azul marino', m: ['#1b2f5a', '#57627a', '#22396b', '#3d6382', '#b07a22', '#4d7a5e'] },
+    { id: 'salvia', nombre: 'Salvia', d: 'Verde gris de hoja', m: ['#2f4a3a', '#646e66', '#3c5d55', '#4f7a6e', '#a37a2c', '#4f7d4e'] },
+    { id: 'pizarra', nombre: 'Pizarra', d: 'Gris azulado técnico', m: ['#2e3d4f', '#5f6776', '#3c5673', '#4d6f80', '#a27a33', '#4f7a64'] },
+    { id: 'lino', nombre: 'Lino', d: 'Arena y tierra', m: ['#4a3b2a', '#71665c', '#585e72', '#5d7468', '#a8772c', '#5f7a50'] },
+    { id: 'niebla', nombre: 'Niebla', d: 'Gris frío y petróleo', m: ['#2b4a52', '#60687a', '#455a6e', '#3f7a80', '#9f7b3a', '#4c7b66'] },
+    { id: 'arcilla', nombre: 'Arcilla', d: 'Terracota sobria', m: ['#5a3328', '#6e605c', '#4f5d6e', '#5e7570', '#a6772f', '#5b7a57'] },
   ];
 
   menu.innerHTML = '<div class="menu-sep first" role="presentation">Tema de color</div>' +
-    TEMAS.map((x) => `<button role="menuitemradio" data-paleta="${x.id}" aria-checked="false"><span class="tema-op"><span class="muestra" aria-hidden="true">${x.m.map((c) => `<i style="background:${c}"></i>`).join('')}</span>${x.nombre}</span></button>`).join('');
+    TEMAS.map((x) => `<button role="menuitemradio" data-paleta="${x.id}" aria-checked="false"><span class="tema-op"><span class="muestra" aria-hidden="true">${x.m.map((c) => `<i style="background:${c}"></i>`).join('')}</span><span class="tema-txt"><b>${x.nombre}</b><small>${x.d}</small></span></span></button>`).join('');
 
   function pinta() {
     const t = TEMAS.find((x) => x.id === raiz.getAttribute('data-paleta')) || TEMAS[0];

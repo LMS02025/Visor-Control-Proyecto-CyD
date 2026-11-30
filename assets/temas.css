@@ -1,60 +1,60 @@
 /* =====================================================================
-   Temas de color de toda la aplicación, sobre fondo de acero al carbono.
-   Cada tema redefine acentos, tonos de indicadores, materiales y líneas.
-   Los grupos de la cadena ITTO toman: Inicio = --violet, Planificación = --sapphire,
-   Ejecución = --teal, Monitoreo y control = --amber, Cierre = --emerald.
+   Temas de color de toda la aplicación: paletas claras y sobrias para uso
+   frecuente en ingeniería de proyectos, sobre fondo de hoja de planta silvestre.
+   Cada tema redefine acentos, indicadores, materiales, líneas y texto.
+   Cadena ITTO: Inicio = --violet, Planificación = --sapphire, Ejecución = --teal,
+   Monitoreo y control = --amber, Cierre = --emerald.
    ===================================================================== */
 
-/* Fondo: acero al carbono cepillado, con un velo del color del tema */
+/* Fondo: nervadura de hoja silvestre (mosaico continuo), con un velo del color del tema */
 html body {
   background:
     linear-gradient(var(--velo), var(--velo)),
-    radial-gradient(1400px 700px at 50% -10%, rgba(255,255,255,.07), transparent 70%),
-    #34373a url("acero-carbono.jpg") repeat 0 0 / 1024px 1024px;
-  background-attachment: scroll, fixed, scroll;
+    #dde5d3 url("hoja-silvestre.jpg") repeat 0 0 / 1024px 1024px;
 }
-html { --velo: color-mix(in srgb, var(--panel-solid) 28%, transparent); }
+html { --velo: color-mix(in srgb, var(--panel2) 38%, transparent); }
+html .toolbar .btn.primary { color: #fff; }
+html .toolbar .btn.modo { --b: var(--gold); }
 
-/* Institucional: azul marino y piedra (valores base del modo oscuro) */
+/* Institucional: Piedra y azul marino */
 html[data-paleta="institucional"] {
-  --gold: #cfc7b8; --gold2: #e6e0d4; --sapphire: #3d5c99; --sapphire2: #8aa3d4; --teal: #4b7396; --violet: #66728c;
-  --amber: #c08a2e; --amber2: #e2b866; --emerald: #5b8f6e; --ruby: #b8544a; --rose: #9c4a42; --stone: #6e685d;
-  --panel-solid: #15203a; --panel2: #1d2a48; --mat: rgba(20, 30, 52, .7); --mat-strong: rgba(24, 34, 58, .92);
-  --line: rgba(205, 198, 184, .22); --hair: rgba(235, 235, 245, .14);
+  --gold: #1b2f5a; --gold2: #2c4679; --sapphire: #22396b; --sapphire2: #4a6496; --teal: #3d6382; --violet: #57627a;
+  --amber: #b07a22; --amber2: #d6a650; --emerald: #4d7a5e; --ruby: #a8443a; --rose: #8a3b34; --stone: #7b7468;
+  --fg: #14213d; --panel-solid: #f4f2ed; --panel2: #e6e2d9; --panel: rgba(246, 245, 242, .9);
+  --mat: rgba(246, 245, 242, .8); --mat-strong: rgba(246, 245, 242, .94); --line: rgba(27, 42, 74, .2); --line2: rgba(27, 42, 74, .09);
 }
-html[data-paleta="oceano"] {
-  --gold: #7fd3e0; --gold2: #b5e8f0; --sapphire: #1f6fa8; --sapphire2: #6fb1e0; --teal: #138a99; --violet: #2f5d86;
-  --amber: #d0a03a; --amber2: #e8c46a; --emerald: #2a9d7f; --ruby: #c4514f; --rose: #b0566e; --stone: #4f6c78;
-  --panel-solid: #0f2430; --panel2: #163242; --mat: rgba(12, 36, 48, .7); --mat-strong: rgba(16, 42, 56, .92);
-  --line: rgba(127, 211, 224, .22); --hair: rgba(181, 232, 240, .14);
+/* Salvia: Verde gris de hoja */
+html[data-paleta="salvia"] {
+  --gold: #2f4a3a; --gold2: #4a6a55; --sapphire: #3c5d55; --sapphire2: #6f8f80; --teal: #4f7a6e; --violet: #646e66;
+  --amber: #a37a2c; --amber2: #c9a457; --emerald: #4f7d4e; --ruby: #a14a3e; --rose: #8a4a40; --stone: #7a7a6a;
+  --fg: #1d2b23; --panel-solid: #f3f5f0; --panel2: #e3e8df; --panel: rgba(244, 247, 241, .9);
+  --mat: rgba(244, 247, 241, .8); --mat-strong: rgba(244, 247, 241, .94); --line: rgba(47, 74, 58, .2); --line2: rgba(47, 74, 58, .09);
 }
-html[data-paleta="cobre"] {
-  --gold: #e0a46a; --gold2: #f0c79a; --sapphire: #9a5530; --sapphire2: #d08a5e; --teal: #b0702f; --violet: #6e4a3a;
-  --amber: #d39a2e; --amber2: #ecc26a; --emerald: #6f8a4a; --ruby: #c0473a; --rose: #a5523e; --stone: #7a6656;
-  --panel-solid: #2a1b14; --panel2: #3a261c; --mat: rgba(42, 27, 20, .72); --mat-strong: rgba(50, 32, 24, .93);
-  --line: rgba(224, 164, 106, .22); --hair: rgba(240, 199, 154, .14);
+/* Pizarra: Gris azulado técnico */
+html[data-paleta="pizarra"] {
+  --gold: #2e3d4f; --gold2: #4a5b70; --sapphire: #3c5673; --sapphire2: #7189a6; --teal: #4d6f80; --violet: #5f6776;
+  --amber: #a27a33; --amber2: #c8a15c; --emerald: #4f7a64; --ruby: #a2493f; --rose: #87493f; --stone: #727680;
+  --fg: #1b2533; --panel-solid: #f2f4f6; --panel2: #e1e6eb; --panel: rgba(243, 245, 247, .9);
+  --mat: rgba(243, 245, 247, .8); --mat-strong: rgba(243, 245, 247, .94); --line: rgba(46, 61, 79, .2); --line2: rgba(46, 61, 79, .09);
 }
-html[data-paleta="esmeralda"] {
-  --gold: #9ed9b4; --gold2: #c6ecd3; --sapphire: #1f6650; --sapphire2: #62b08c; --teal: #2c8a72; --violet: #3d5a4f;
-  --amber: #c9a23a; --amber2: #e3c56c; --emerald: #3fa06a; --ruby: #c0524a; --rose: #a55a5e; --stone: #5d6f64;
-  --panel-solid: #10231c; --panel2: #183229; --mat: rgba(14, 36, 28, .72); --mat-strong: rgba(18, 42, 33, .93);
-  --line: rgba(158, 217, 180, .22); --hair: rgba(198, 236, 211, .14);
+/* Lino: Arena y tierra */
+html[data-paleta="lino"] {
+  --gold: #4a3b2a; --gold2: #6b5640; --sapphire: #585e72; --sapphire2: #8a8fa4; --teal: #5d7468; --violet: #71665c;
+  --amber: #a8772c; --amber2: #cfa35a; --emerald: #5f7a50; --ruby: #a54b3c; --rose: #8c4a3c; --stone: #85796a;
+  --fg: #2a2118; --panel-solid: #f6f2ea; --panel2: #e9e2d5; --panel: rgba(247, 243, 235, .9);
+  --mat: rgba(247, 243, 235, .8); --mat-strong: rgba(247, 243, 235, .94); --line: rgba(74, 59, 42, .2); --line2: rgba(74, 59, 42, .09);
 }
-html[data-paleta="purpura"] {
-  --gold: #c7b3f0; --gold2: #ddd0f7; --sapphire: #5546a8; --sapphire2: #9b8de0; --teal: #7a52b8; --violet: #5b4a86;
-  --amber: #c99a3a; --amber2: #e4c06c; --emerald: #4f9a7a; --ruby: #c24f6a; --rose: #a2508a; --stone: #6b6280;
-  --panel-solid: #1c1631; --panel2: #271f44; --mat: rgba(30, 22, 52, .72); --mat-strong: rgba(36, 27, 60, .93);
-  --line: rgba(199, 179, 240, .22); --hair: rgba(221, 208, 247, .14);
+/* Niebla: Gris frío y petróleo */
+html[data-paleta="niebla"] {
+  --gold: #2b4a52; --gold2: #4a6c75; --sapphire: #455a6e; --sapphire2: #7a8fa2; --teal: #3f7a80; --violet: #60687a;
+  --amber: #9f7b3a; --amber2: #c6a462; --emerald: #4c7b66; --ruby: #9f4b44; --rose: #864943; --stone: #777b80;
+  --fg: #1c2628; --panel-solid: #f4f5f5; --panel2: #e4e7e8; --panel: rgba(245, 246, 246, .9);
+  --mat: rgba(245, 246, 246, .8); --mat-strong: rgba(245, 246, 246, .94); --line: rgba(43, 74, 82, .2); --line2: rgba(43, 74, 82, .09);
 }
-html[data-paleta="grafito"] {
-  --gold: #e0b84a; --gold2: #f0d68a; --sapphire: #56606e; --sapphire2: #a2a9b4; --teal: #6a7482; --violet: #424954;
-  --amber: #d4a72c; --amber2: #ecc96a; --emerald: #5e8a6a; --ruby: #b8524a; --rose: #8a5a52; --stone: #6f6a62;
-  --panel-solid: #1c1e21; --panel2: #26292d; --mat: rgba(28, 30, 33, .74); --mat-strong: rgba(34, 36, 40, .94);
-  --line: rgba(224, 184, 74, .2); --hair: rgba(235, 235, 245, .13);
+/* Arcilla: Terracota sobria */
+html[data-paleta="arcilla"] {
+  --gold: #5a3328; --gold2: #7a4e40; --sapphire: #4f5d6e; --sapphire2: #8090a2; --teal: #5e7570; --violet: #6e605c;
+  --amber: #a6772f; --amber2: #cda15a; --emerald: #5b7a57; --ruby: #9e4636; --rose: #86483b; --stone: #84766e;
+  --fg: #2a1c17; --panel-solid: #f6f1ee; --panel2: #eae0da; --panel: rgba(247, 242, 239, .9);
+  --mat: rgba(247, 242, 239, .8); --mat-strong: rgba(247, 242, 239, .94); --line: rgba(90, 51, 40, .2); --line2: rgba(90, 51, 40, .09);
 }
-
-/* El botón Tema adopta el acento del tema activo */
-.toolbar .btn.modo { --b: var(--gold); }
-html[data-modo="noche"] .toolbar .btn.modo { color: var(--gold2); background: color-mix(in srgb, var(--gold) 22%, transparent); }
-.toolbar .btn.primary { --b: var(--gold); }
-html[data-modo="noche"] .toolbar .btn.primary { color: var(--panel-solid); }
