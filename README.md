@@ -9,14 +9,14 @@ El visor consolida los folios intercambiados entre la Sociedad Concesionaria Des
 | Elemento | Descripción |
 |---|---|
 | **Pestañas** | Bajo el encabezado, *Libro de Obra* (panel principal) y *Metodología ITTO*. La pestaña elegida se recuerda en el navegador y `#itto` abre directamente la segunda. |
-| **Metodología ITTO** | Cadena de procesos de los Proyectos de Ingeniería de Detalle según el enfoque del PMI (entradas, herramientas y técnicas, salidas), en perspectiva 3D. Cada eslabón abre su ficha con responsables, plazos y multas de las BALI. Incluye el ciclo de revisión del art. 1.10.1.2.1, un filtro por grupo de procesos PMI, alternancia entre vista 3D y plana, y el botón **Temas** (Institucional, Océano, Cobre, Esmeralda, Púrpura y Grafito). `#itto/<id>` abre un eslabón concreto. |
+| **Metodología ITTO** | Cadena de procesos de los Proyectos de Ingeniería de Detalle según el enfoque del PMI (entradas, herramientas y técnicas, salidas), en perspectiva 3D. Cada eslabón muestra su **estado real** tomado del Libro de Obra (materia, parte que debe responder y último folio), marca los cumplidos y resalta el que está en curso. La ficha de cada eslabón agrega la situación, enlaces a los folios, antecedentes habilitantes y responsables, plazos y multas de las BALI. Incluye el ciclo de revisión del art. 1.10.1.2.1, un indicador de avance, filtro por grupo PMI y alternancia entre vista 3D y plana. `#itto/<id>` abre un eslabón concreto. |
 | **Visualizar** | Menú de vistas: panel completo, acciones pendientes, estado de materias, registro de folios y modo presentación (rotación automática cada 12 s). |
 | **Especialidad** | Botón propio, separado de Visualizar, que filtra indicadores, tablas y registro por la especialidad de la Asesoría según el TDR AIF. Con un filtro activo, el botón cambia de color y muestra la especialidad elegida. |
 | **Profundidad** | Los indicadores y los botones se inclinan en 3D según la posición del cursor y se hunden al pulsarlos. Las opciones del menú Visualizar sobresalen levemente al recorrerlas. Se desactiva si el sistema pide reducir el movimiento. |
 | **Modo documentación** | Abre en claude.ai el panel documental de la carpeta `DOCUMENTACION`, con árbol, búsqueda y filtros. |
 | **Actualizar** | Vuelve a leer `data/*.json`, recalcula los indicadores y anuncia con aviso visual y sonoro los folios nuevos. |
 | **Barra de actualización** | Ciclo diario de lunes a viernes, con cuenta regresiva hasta las 08:00 (hora de Chile); en pausa sábado y domingo. Cada apertura o recarga trae los datos vigentes. |
-| **Modo de visualización** | Tema Piedra con Azul marino con estilo iOS: tipografía del sistema (SF Pro en dispositivos Apple; Inter como alternativa), cifras en SF Rounded, materiales translúcidos, botones en cápsula, menús contextuales e iconos tipo SF Symbols. Botón que alterna entre los modos Día y Noche y recuerda la selección en el navegador. |
+| **Tema** | Botón del encabezado (antes *Día/Noche*) con dos secciones: **Apariencia** (Día o Noche, tema Piedra con Azul marino con estilo iOS: tipografía del sistema, materiales translúcidos, botones en cápsula, menús contextuales e iconos tipo SF Symbols) y **Paleta de color** (Institucional, Océano, Cobre, Esmeralda, Púrpura y Grafito), que se aplica a la cadena de la pestaña Metodología ITTO. Ambas elecciones se recuerdan en el navegador. |
 | **Sonido** | Señales generadas con Web Audio (sin archivos externos), con botón para silenciarlas. El navegador habilita el audio después del primer clic en la página. |
 | **Animación** | Entrada escalonada de tarjetas, contadores progresivos, barras con crecimiento animado y resaltado de folios nuevos. Se desactiva si el sistema operativo pide reducir el movimiento. |
 
@@ -26,7 +26,8 @@ El visor consolida los folios intercambiados entre la Sociedad Concesionaria Des
 index.html                  Visor (HTML + CSS + JS, sin dependencias de red)
 assets/style.css, app.js    Estilos y lógica
 assets/profundidad.js       Efecto de profundidad 3D en indicadores y botones
-assets/itto.css, itto.js    Pestañas y pestaña Metodología ITTO (cadena 3D, ficha, ciclo de revisión, temas)
+assets/itto.css, itto.js    Pestañas y pestaña Metodología ITTO (cadena 3D, estado real, ficha, ciclo de revisión)
+assets/modo.js, tema.js     Modo Día/Noche y menú Tema (apariencia y paleta de color)
 explorador/index.html       Explorador documental (código fuente, sin identificadores de Drive)
 explorador/fondos/          Fotografías de fondo en rotación (visor y explorador)
 vendor/d3.min.js            d3 v7
@@ -88,4 +89,4 @@ El visor queda disponible en `https://<usuario>.github.io/Visor-Control-Proyecto
 
 ## Metodología ITTO
 
-`data/itto.json` define los eslabones de la cadena de ingeniería: grupo de procesos PMI, entradas, herramientas y técnicas, salidas, responsable y plazo, base contractual y multas. Las referencias contractuales provienen de las BALI refundidas (arts. 1.10.1.2, 1.10.1.2.1, 1.10.1.2.3, 1.15.6, 2.2.4 y 2.2.5). Las fechas provienen del PEPID Versión B y son referenciales: cuando la IF apruebe una versión posterior del PEPID, actualice el campo `hito` de cada eslabón.
+`data/itto.json` define los eslabones de la cadena de ingeniería: grupo de procesos PMI, entradas, herramientas y técnicas, salidas, responsable y plazo, base contractual y multas. Las referencias contractuales provienen de las BALI refundidas (arts. 1.10.1.2, 1.10.1.2.1, 1.10.1.2.3, 1.15.6, 2.2.4 y 2.2.5). Cada eslabón declara en `materias` las materias del Libro de Obra que lo representan y en `habilitantes` las que condicionan su ejecución; el estado se recalcula con cada sincronización y con el botón Actualizar. Si un eslabón no tiene materias, se muestra *Por iniciar* con el texto de `sin_registro`. Al crear en `materias.json` una materia que corresponda a un eslabón (por ejemplo, Fase 2 o PID aprobados), agregue su identificador al eslabón. Las fechas programadas provienen del PEPID Versión B y son referenciales; la Rev. C aprobada (F58) debe usarse para contrastarlas.

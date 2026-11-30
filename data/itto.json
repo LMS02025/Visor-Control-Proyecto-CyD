@@ -1,13 +1,28 @@
 {
   "titulo": "Metodología ITTO · Cadena de los Proyectos de Ingeniería de Detalle",
-  "fuente": "BALI versión refundida 21-11-2025 (arts. 1.10.1.2, 1.10.1.2.1, 1.10.1.2.3, 1.14.1.2, 1.15.6, 2.2.2.16, 2.2.4 y 2.2.5); D.S. MOP N° 15/2026; PEPID Versión B (DCOQ-SAC-Z1-ING-PG-0001, agosto 2026).",
-  "advertencia": "Las fechas corresponden al programa del PEPID Versión B y tienen carácter referencial. Deben contrastarse con el PEPID vigente aprobado por la Inspección Fiscal antes de usarlas como compromiso contractual.",
+  "fuente": "BALI versión refundida 21-11-2025 (arts. 1.10.1.2, 1.10.1.2.1, 1.10.1.2.3, 1.14.1.2, 1.15.6, 2.2.2.16, 2.2.4 y 2.2.5); D.S. MOP N° 15/2026; PEPID Versión B (DCOQ-SAC-Z1-ING-PG-0001, agosto 2026); estado real según el Libro de Obra Digital (data/materias.json y data/folios.json).",
+  "advertencia": "El estado de cada eslabón se toma del Libro de Obra y se actualiza con cada sincronización. Las fechas programadas provienen del PEPID Versión B y son referenciales; la versión aprobada por la IF es la Rev. C (F58), cuyo Gantt debe usarse para contrastarlas.",
   "grupos": [
-    { "id": "inicio", "nombre": "Inicio" },
-    { "id": "planificacion", "nombre": "Planificación" },
-    { "id": "ejecucion", "nombre": "Ejecución" },
-    { "id": "control", "nombre": "Monitoreo y control" },
-    { "id": "cierre", "nombre": "Cierre" }
+    {
+      "id": "inicio",
+      "nombre": "Inicio"
+    },
+    {
+      "id": "planificacion",
+      "nombre": "Planificación"
+    },
+    {
+      "id": "ejecucion",
+      "nombre": "Ejecución"
+    },
+    {
+      "id": "control",
+      "nombre": "Monitoreo y control"
+    },
+    {
+      "id": "cierre",
+      "nombre": "Cierre"
+    }
   ],
   "eslabones": [
     {
@@ -18,12 +33,35 @@
       "salida_clave": "D.S. MOP N° 15/2026",
       "emite": "MOP · DGC",
       "hito": "Publicación DO 11-04-2026",
-      "entradas": ["Bases de Licitación y Circulares Aclaratorias", "Oferta técnica y económica del adjudicatario", "Antecedente Referencial N° 1 (MOP)"],
-      "herramientas": ["Evaluación de ofertas y adjudicación", "Decreto Supremo de adjudicación"],
-      "salidas": ["D.S. MOP N° 15/2026, publicado en el Diario Oficial el 11-04-2026", "Inicio del plazo de la concesión", "Designación del Inspector Fiscal de la etapa de construcción (art. 1.15.2.1)"],
-      "responsable": ["Dirección General de Concesiones (DGC)", "Sociedad Concesionaria: constitución y entrada en vigencia del contrato"],
-      "base": ["D.S. MOP N° 15/2026", "Ley y Reglamento de Concesiones de Obras Públicas"],
-      "ciclo": false
+      "entradas": [
+        "Bases de Licitación y Circulares Aclaratorias",
+        "Oferta técnica y económica del adjudicatario",
+        "Antecedente Referencial N° 1 (MOP)"
+      ],
+      "herramientas": [
+        "Evaluación de ofertas y adjudicación",
+        "Decreto Supremo de adjudicación"
+      ],
+      "salidas": [
+        "D.S. MOP N° 15/2026, publicado en el Diario Oficial el 11-04-2026",
+        "Inicio del plazo de la concesión",
+        "Designación del Inspector Fiscal de la etapa de construcción (art. 1.15.2.1)"
+      ],
+      "responsable": [
+        "Dirección General de Concesiones (DGC)",
+        "Sociedad Concesionaria: constitución y entrada en vigencia del contrato"
+      ],
+      "base": [
+        "D.S. MOP N° 15/2026",
+        "Ley y Reglamento de Concesiones de Obras Públicas"
+      ],
+      "ciclo": false,
+      "materias": [
+        "M02"
+      ],
+      "habilitantes": [
+        "M04"
+      ]
     },
     {
       "id": "pepid",
@@ -33,12 +71,37 @@
       "salida_clave": "PEPID aprobado",
       "emite": "SC elabora · IF aprueba · DOH informa",
       "hito": "SC 60 d · IF 30 d · DOH 30 d",
-      "entradas": ["Contrato de Concesión (D.S. MOP N° 15/2026)", "Art. 1.10.1.2 BALI: último PID dentro de 12 meses desde el inicio de la etapa de construcción", "Capacidad de diseño de 1.200 l/s", "Plazo máximo de la PSP (art. 1.10.2.1.4)"],
-      "herramientas": ["Paquetización en 8 USCI con matriz de caracterización", "Carta Gantt con predecesoras, sucesoras y ruta crítica", "Pronunciamiento de la DOH (silencio favorable a los 30 días)"],
-      "salidas": ["PEPID aprobado por la IF: la secuencia de entregas adquiere efecto contractual", "Condición habilitante: la SC no puede entregar PID mientras el PEPID no esté aprobado"],
-      "responsable": ["SC: presenta dentro de 60 días desde el inicio de la etapa de construcción", "IF: se pronuncia en 30 días", "DOH: 30 días desde el oficio de la IF", "SC: subsana observaciones en 30 días; el procedimiento se repite hasta la aprobación"],
-      "base": ["Art. 1.10.1.2", "Multa N° 62: 20 UTM por día de atraso en la entrega del PEPID o de cada PID", "Multa N° 63: 300 UTM por cada incumplimiento de obligaciones del art. 1.10.1.2"],
-      "ciclo": false
+      "entradas": [
+        "Contrato de Concesión (D.S. MOP N° 15/2026)",
+        "Art. 1.10.1.2 BALI: último PID dentro de 12 meses desde el inicio de la etapa de construcción",
+        "Capacidad de diseño de 1.200 l/s",
+        "Plazo máximo de la PSP (art. 1.10.2.1.4)"
+      ],
+      "herramientas": [
+        "Paquetización en 8 USCI con matriz de caracterización",
+        "Carta Gantt con predecesoras, sucesoras y ruta crítica",
+        "Pronunciamiento de la DOH (silencio favorable a los 30 días)"
+      ],
+      "salidas": [
+        "PEPID aprobado por la IF: la secuencia de entregas adquiere efecto contractual",
+        "Condición habilitante: la SC no puede entregar PID mientras el PEPID no esté aprobado"
+      ],
+      "responsable": [
+        "SC: presenta dentro de 60 días desde el inicio de la etapa de construcción",
+        "IF: se pronuncia en 30 días",
+        "DOH: 30 días desde el oficio de la IF",
+        "SC: subsana observaciones en 30 días; el procedimiento se repite hasta la aprobación"
+      ],
+      "base": [
+        "Art. 1.10.1.2",
+        "Multa N° 62: 20 UTM por día de atraso en la entrega del PEPID o de cada PID",
+        "Multa N° 63: 300 UTM por cada incumplimiento de obligaciones del art. 1.10.1.2"
+      ],
+      "ciclo": false,
+      "materias": [
+        "M08"
+      ],
+      "habilitantes": []
     },
     {
       "id": "fase1",
@@ -48,12 +111,36 @@
       "salida_clave": "Criterios aprobados",
       "emite": "SC elabora · IF aprueba",
       "hito": "Versión A programada 24-09-2026",
-      "entradas": ["PEPID aprobado", "Art. 2.2 BALI y estándares técnicos (art. 2.2.1)", "Antecedente Referencial N° 1"],
-      "herramientas": ["Documento rector por USCI: hipótesis, normas, parámetros y criterios de cálculo", "Revisión por especialidad de la Asesoría a la Inspección Fiscal"],
-      "salidas": ["Informe de criterios y bases de diseño aprobado por USCI", "Marco técnico común para diseñadores y revisores"],
-      "responsable": ["SC: elabora y presenta por USCI con declaración jurada", "IF: revisa con apoyo de la Asesoría"],
-      "base": ["Arts. 1.10.1.2 y 1.10.1.2.1", "PEPID Versión B, § 3.4", "Multas N° 65 y N° 66: 100 UTM"],
-      "ciclo": true
+      "entradas": [
+        "PEPID aprobado",
+        "Art. 2.2 BALI y estándares técnicos (art. 2.2.1)",
+        "Antecedente Referencial N° 1"
+      ],
+      "herramientas": [
+        "Documento rector por USCI: hipótesis, normas, parámetros y criterios de cálculo",
+        "Revisión por especialidad de la Asesoría a la Inspección Fiscal"
+      ],
+      "salidas": [
+        "Informe de criterios y bases de diseño aprobado por USCI",
+        "Marco técnico común para diseñadores y revisores"
+      ],
+      "responsable": [
+        "SC: elabora y presenta por USCI con declaración jurada",
+        "IF: revisa con apoyo de la Asesoría"
+      ],
+      "base": [
+        "Arts. 1.10.1.2 y 1.10.1.2.1",
+        "PEPID Versión B, § 3.4",
+        "Multas N° 65 y N° 66: 100 UTM"
+      ],
+      "ciclo": true,
+      "materias": [
+        "M09"
+      ],
+      "habilitantes": [
+        "M07",
+        "M17"
+      ]
     },
     {
       "id": "fase2",
@@ -63,12 +150,39 @@
       "salida_clave": "Ingeniería básica aprobada",
       "emite": "SC elabora · IF aprueba",
       "hito": "Versión A programada 12-01-2027",
-      "entradas": ["Criterios y bases de diseño aprobados", "Topografía y exploración geotécnica", "Estudios oceanográficos y batimetría (obras marítimas)"],
-      "herramientas": ["Ingenierías básicas por disciplina: hidráulica, mecánica de suelos, proceso y otras", "Modelos BIM conforme al PEB"],
-      "salidas": ["Ingeniería básica aprobada por USCI"],
-      "responsable": ["SC: elabora y presenta", "IF: revisa con apoyo de la Asesoría"],
-      "base": ["Arts. 1.10.1.2 y 1.10.1.2.1", "PEPID Versión B, § 3.4 (las USCI N° 5 y N° 8 no tienen esta fase separada)", "Multas N° 65 y N° 66: 100 UTM"],
-      "ciclo": true
+      "entradas": [
+        "Criterios y bases de diseño aprobados",
+        "Topografía y exploración geotécnica",
+        "Estudios oceanográficos y batimetría (obras marítimas)"
+      ],
+      "herramientas": [
+        "Ingenierías básicas por disciplina: hidráulica, mecánica de suelos, proceso y otras",
+        "Modelos BIM conforme al PEB"
+      ],
+      "salidas": [
+        "Ingeniería básica aprobada por USCI"
+      ],
+      "responsable": [
+        "SC: elabora y presenta",
+        "IF: revisa con apoyo de la Asesoría"
+      ],
+      "base": [
+        "Arts. 1.10.1.2 y 1.10.1.2.1",
+        "PEPID Versión B, § 3.4 (las USCI N° 5 y N° 8 no tienen esta fase separada)",
+        "Multas N° 65 y N° 66: 100 UTM"
+      ],
+      "ciclo": true,
+      "materias": [],
+      "habilitantes": [
+        "M18",
+        "M19",
+        "M20",
+        "M21"
+      ],
+      "sin_registro": {
+        "estado": "Por iniciar",
+        "texto": "Sin ingresos en el Libro de Obra. Comienza cuando se aprueben los criterios y bases de diseño de cada USCI."
+      }
     },
     {
       "id": "fase3",
@@ -78,12 +192,40 @@
       "salida_clave": "PID + declaración jurada",
       "emite": "SC elabora · IF aprueba",
       "hito": "Último PID: 12-04-2027",
-      "entradas": ["Ingeniería básica aprobada", "Plan de Ejecución BIM (PEB) aprobado", "Aprobaciones de servicios u organismos competentes, cuando el proyecto las requiera"],
-      "herramientas": ["Coordinación de especialidades", "Modelos tridimensionales y obtención de cantidades de obra", "Informe de Revisor Independiente (OGUC) y de Revisor Estructural Independiente, cuando corresponda"],
-      "salidas": ["Proyecto de Ingeniería de Detalle por USCI (volúmenes y tomos)", "Declaración jurada del representante legal: integración, compatibilidad, coherencia y responsabilidad por errores", "Copia impresa, copia digital y enlace de descarga en cada versión"],
-      "responsable": ["SC: responsabilidad exclusiva por el correcto desarrollo de cada especialidad", "SC: aprobación sectorial previa a la aprobación de la IF"],
-      "base": ["Arts. 1.10.1.2 y 1.10.1.2.3", "Multa N° 62: 20 UTM por día de atraso respecto de la secuencia del PEPID aprobado"],
-      "ciclo": true
+      "entradas": [
+        "Ingeniería básica aprobada",
+        "Plan de Ejecución BIM (PEB) aprobado",
+        "Aprobaciones de servicios u organismos competentes, cuando el proyecto las requiera"
+      ],
+      "herramientas": [
+        "Coordinación de especialidades",
+        "Modelos tridimensionales y obtención de cantidades de obra",
+        "Informe de Revisor Independiente (OGUC) y de Revisor Estructural Independiente, cuando corresponda"
+      ],
+      "salidas": [
+        "Proyecto de Ingeniería de Detalle por USCI (volúmenes y tomos)",
+        "Declaración jurada del representante legal: integración, compatibilidad, coherencia y responsabilidad por errores",
+        "Copia impresa, copia digital y enlace de descarga en cada versión"
+      ],
+      "responsable": [
+        "SC: responsabilidad exclusiva por el correcto desarrollo de cada especialidad",
+        "SC: aprobación sectorial previa a la aprobación de la IF"
+      ],
+      "base": [
+        "Arts. 1.10.1.2 y 1.10.1.2.3",
+        "Multa N° 62: 20 UTM por día de atraso respecto de la secuencia del PEPID aprobado"
+      ],
+      "ciclo": true,
+      "materias": [],
+      "habilitantes": [
+        "M10",
+        "M11",
+        "M12"
+      ],
+      "sin_registro": {
+        "estado": "Por iniciar",
+        "texto": "Sin ingresos en el Libro de Obra. Requiere la ingeniería básica aprobada de cada USCI."
+      }
     },
     {
       "id": "aprobacion",
@@ -93,12 +235,36 @@
       "salida_clave": "Aprobación por USCI",
       "emite": "IF aprueba",
       "hito": "Último PID aprobado 16-08-2027",
-      "entradas": ["PID ingresado por carta y anotación en el Libro de Obras", "Respuestas de la SC a observaciones anteriores"],
-      "herramientas": ["Revisión por especialidad y matriz de responsables de la Asesoría", "Listado de observaciones con trazabilidad por versión", "Control de que no se alteren variables ya aprobadas"],
-      "salidas": ["Observaciones, o bien aprobación del PID", "Autorización para iniciar las obras respectivas, si se cumplen los demás requisitos de las BALI"],
-      "responsable": ["IF: 42 días desde la presentación", "SC: responde observaciones en el plazo que fije la IF, nunca superior a 21 días", "IF: se pronuncia sobre las respuestas en 21 días"],
-      "base": ["Art. 1.10.1.2.1", "La aprobación no libera a la SC de su responsabilidad por el diseño", "Multas N° 65 y N° 66: 100 UTM"],
-      "ciclo": true
+      "entradas": [
+        "PID ingresado por carta y anotación en el Libro de Obras",
+        "Respuestas de la SC a observaciones anteriores"
+      ],
+      "herramientas": [
+        "Revisión por especialidad y matriz de responsables de la Asesoría",
+        "Listado de observaciones con trazabilidad por versión",
+        "Control de que no se alteren variables ya aprobadas"
+      ],
+      "salidas": [
+        "Observaciones, o bien aprobación del PID",
+        "Autorización para iniciar las obras respectivas, si se cumplen los demás requisitos de las BALI"
+      ],
+      "responsable": [
+        "IF: 42 días desde la presentación",
+        "SC: responde observaciones en el plazo que fije la IF, nunca superior a 21 días",
+        "IF: se pronuncia sobre las respuestas en 21 días"
+      ],
+      "base": [
+        "Art. 1.10.1.2.1",
+        "La aprobación no libera a la SC de su responsabilidad por el diseño",
+        "Multas N° 65 y N° 66: 100 UTM"
+      ],
+      "ciclo": true,
+      "materias": [],
+      "habilitantes": [],
+      "sin_registro": {
+        "estado": "Por iniciar",
+        "texto": "Ningún PID aprobado a la fecha de corte. El ciclo de revisión en curso corresponde a la Fase 1 (criterios y bases de diseño)."
+      }
     },
     {
       "id": "expropiaciones",
@@ -108,12 +274,37 @@
       "salida_clave": "Antecedentes aprobados",
       "emite": "SC elabora · IF aprueba",
       "hito": "28 días desde la aprobación del PID",
-      "entradas": ["PID aprobado", "Requerimientos del art. 2.2.2.16", "Procedimiento del D.L. N° 2.186 de 1978"],
-      "herramientas": ["Antecedentes legales y planimétricos de los terrenos", "Revisión según el art. 1.10.1.2.1"],
-      "salidas": ["Antecedentes de expropiaciones aprobados por la IF", "Terrenos necesarios para obras de producción, conducción y almacenamiento identificados"],
-      "responsable": ["SC: entrega dentro de 28 días desde la aprobación del PID; puede anticiparlos a su riesgo", "SC: única responsable de carencias de terreno"],
-      "base": ["Arts. 1.10.1.2 y 1.14.1.2", "Multa N° 64: 150 UTM por día (plazos del art. 1.10.1.2 sin multa específica)"],
-      "ciclo": true
+      "entradas": [
+        "PID aprobado",
+        "Requerimientos del art. 2.2.2.16",
+        "Procedimiento del D.L. N° 2.186 de 1978"
+      ],
+      "herramientas": [
+        "Antecedentes legales y planimétricos de los terrenos",
+        "Revisión según el art. 1.10.1.2.1"
+      ],
+      "salidas": [
+        "Antecedentes de expropiaciones aprobados por la IF",
+        "Terrenos necesarios para obras de producción, conducción y almacenamiento identificados"
+      ],
+      "responsable": [
+        "SC: entrega dentro de 28 días desde la aprobación del PID; puede anticiparlos a su riesgo",
+        "SC: única responsable de carencias de terreno"
+      ],
+      "base": [
+        "Arts. 1.10.1.2 y 1.14.1.2",
+        "Multa N° 64: 150 UTM por día (plazos del art. 1.10.1.2 sin multa específica)"
+      ],
+      "ciclo": true,
+      "materias": [],
+      "habilitantes": [
+        "M05",
+        "M22"
+      ],
+      "sin_registro": {
+        "estado": "Por iniciar",
+        "texto": "Sin antecedentes de expropiaciones ingresados. Se presentan dentro de 28 días desde la aprobación de cada PID."
+      }
     },
     {
       "id": "memoria",
@@ -123,12 +314,35 @@
       "salida_clave": "Aptitud técnica de inicio",
       "emite": "SC elabora · IF autoriza",
       "hito": "Programada 15-09-2027",
-      "entradas": ["PID aprobados del conjunto o subconjunto cuyo inicio se solicita", "Nómina de controles de cambio de la integración de especialidades"],
-      "herramientas": ["Integración técnica, hidráulica, eléctrica, operacional y constructiva", "Rotulación «Revisión 1» y firma del representante legal en todos los documentos y planos"],
-      "salidas": ["Memoria de integración aprobada", "Declaración de aptitud técnica para el inicio de obras", "Habilitación del inicio parcial de obras por USCI"],
-      "responsable": ["SC: elabora y firma", "IF: puede no autorizar el inicio de obras mientras no se entregue este documento"],
-      "base": ["Art. 1.10.1.2", "PEPID Versión B, § 3.3", "Multas N° 63 y N° 64"],
-      "ciclo": false
+      "entradas": [
+        "PID aprobados del conjunto o subconjunto cuyo inicio se solicita",
+        "Nómina de controles de cambio de la integración de especialidades"
+      ],
+      "herramientas": [
+        "Integración técnica, hidráulica, eléctrica, operacional y constructiva",
+        "Rotulación «Revisión 1» y firma del representante legal en todos los documentos y planos"
+      ],
+      "salidas": [
+        "Memoria de integración aprobada",
+        "Declaración de aptitud técnica para el inicio de obras",
+        "Habilitación del inicio parcial de obras por USCI"
+      ],
+      "responsable": [
+        "SC: elabora y firma",
+        "IF: puede no autorizar el inicio de obras mientras no se entregue este documento"
+      ],
+      "base": [
+        "Art. 1.10.1.2",
+        "PEPID Versión B, § 3.3",
+        "Multas N° 63 y N° 64"
+      ],
+      "ciclo": false,
+      "materias": [],
+      "habilitantes": [],
+      "sin_registro": {
+        "estado": "Por iniciar",
+        "texto": "Sin memorias de integración ingresadas. Se elaboran para el conjunto de obras cuyo inicio se solicite."
+      }
     },
     {
       "id": "cierre",
@@ -138,22 +352,82 @@
       "salida_clave": "Proyecto completo (versión 0)",
       "emite": "SC entrega · IF recibe",
       "hito": "90 días desde la aprobación total",
-      "entradas": ["Totalidad de los PID aprobados"],
-      "herramientas": ["Compilación documental según el art. 2.2.4", "Maqueta según el art. 2.2.5"],
-      "salidas": ["Respaldo del proyecto completo con toda la documentación", "Maqueta entregada a más tardar junto con el respaldo"],
-      "responsable": ["SC: 90 días desde la aprobación de la totalidad de los PID"],
-      "base": ["Arts. 1.10.1.2, 2.2.4 y 2.2.5", "Multa N° 64: 150 UTM por día"],
-      "ciclo": false
+      "entradas": [
+        "Totalidad de los PID aprobados"
+      ],
+      "herramientas": [
+        "Compilación documental según el art. 2.2.4",
+        "Maqueta según el art. 2.2.5"
+      ],
+      "salidas": [
+        "Respaldo del proyecto completo con toda la documentación",
+        "Maqueta entregada a más tardar junto con el respaldo"
+      ],
+      "responsable": [
+        "SC: 90 días desde la aprobación de la totalidad de los PID"
+      ],
+      "base": [
+        "Arts. 1.10.1.2, 2.2.4 y 2.2.5",
+        "Multa N° 64: 150 UTM por día"
+      ],
+      "ciclo": false,
+      "materias": [],
+      "habilitantes": [],
+      "sin_registro": {
+        "estado": "Por iniciar",
+        "texto": "Pendiente hasta la aprobación de la totalidad de los PID."
+      }
     }
   ],
   "ciclo": {
     "titulo": "Ciclo de revisión · art. 1.10.1.2.1",
     "pasos": [
-      { "quien": "SC", "texto": "Ingreso de la versión", "plazo": "Según PEPID" },
-      { "quien": "IF", "texto": "Pronunciamiento", "plazo": "≤ 42 días" },
-      { "quien": "SC", "texto": "Respuesta a observaciones", "plazo": "≤ 21 días" },
-      { "quien": "IF", "texto": "Pronunciamiento sobre respuestas", "plazo": "≤ 21 días" }
+      {
+        "quien": "SC",
+        "texto": "Ingreso de la versión",
+        "plazo": "Según PEPID"
+      },
+      {
+        "quien": "IF",
+        "texto": "Pronunciamiento",
+        "plazo": "≤ 42 días"
+      },
+      {
+        "quien": "SC",
+        "texto": "Respuesta a observaciones",
+        "plazo": "≤ 21 días"
+      },
+      {
+        "quien": "IF",
+        "texto": "Pronunciamiento sobre respuestas",
+        "plazo": "≤ 21 días"
+      }
     ],
     "nota": "El ciclo se repite hasta la aprobación. En cada reingreso la SC no puede alterar variables ya aprobadas por la IF."
+  },
+  "estados": {
+    "orden": [
+      "Observado",
+      "Sin pronunciamiento",
+      "Por revisar",
+      "En revisión",
+      "Aprobado con condiciones",
+      "Aprobado",
+      "Cerrado",
+      "Informativo",
+      "Por iniciar"
+    ],
+    "cumplidos": [
+      "Aprobado",
+      "Aprobado con condiciones",
+      "Cerrado",
+      "Informativo"
+    ],
+    "activos": [
+      "Observado",
+      "Sin pronunciamiento",
+      "Por revisar",
+      "En revisión"
+    ]
   }
 }

@@ -10,15 +10,7 @@
   const lee = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
   const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  const TEMAS = [
-    { id: 'institucional', nombre: 'Institucional', m: ['var(--violet)', 'var(--sapphire)', 'var(--teal)', 'var(--amber)', 'var(--emerald)'] },
-    { id: 'oceano', nombre: 'Océano', m: ['#2f4f78', '#0b5f84', '#0f8296', '#2a9d8f', '#3b6fa8'] },
-    { id: 'cobre', nombre: 'Cobre', m: ['#6e4a3a', '#9a4f2c', '#b8692b', '#c79033', '#5f6b4a'] },
-    { id: 'esmeralda', nombre: 'Esmeralda', m: ['#3d5a4f', '#1f6650', '#2c8160', '#6e8f3a', '#245046'] },
-    { id: 'purpura', nombre: 'Púrpura', m: ['#5b4a86', '#4b3f9c', '#6d4fb8', '#a2508a', '#3e5a8a'] },
-    { id: 'grafito', nombre: 'Grafito', m: ['#4a4f58', '#3c4350', '#565e6c', '#8a6d22', '#2f343c'] },
-  ];
-  const K_TAB = 'visor-cyd-pestana', K_TEMA = 'visor-cyd-itto-tema', K_3D = 'visor-cyd-itto-3d';
+  const K_TAB = 'visor-cyd-pestana', K_3D = 'visor-cyd-itto-3d';
 
   const ICO = {
     sal: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>',
@@ -54,24 +46,6 @@
   });
   window.addEventListener('hashchange', () => abre(location.hash === '#itto' ? 'itto' : 'libro'));
 
-  /* ---------- Temas ---------- */
-  const btnTema = $('#btn-tema'), menuTema = $('#menu-tema');
-  function ponTema(id) {
-    const t = TEMAS.find((x) => x.id === id) || TEMAS[0];
-    if (t.id === 'institucional') sec.removeAttribute('data-tema'); else sec.setAttribute('data-tema', t.id);
-    $('#tema-actual').textContent = t.nombre;
-    $$('button', menuTema).forEach((b) => b.setAttribute('aria-checked', String(b.dataset.tema === t.id)));
-    guarda(K_TEMA, t.id);
-  }
-  menuTema.innerHTML = '<div class="menu-sep first" role="presentation">Paleta de la cadena ITTO</div>' + TEMAS.map((t) =>
-    `<button role="menuitemradio" data-tema="${t.id}" aria-checked="false"><span class="muestra" aria-hidden="true">${t.m.map((c) => `<i style="background:${c}"></i>`).join('')}</span>${t.nombre}</button>`).join('');
-  btnTema.addEventListener('click', (e) => { e.stopPropagation(); const abrir = menuTema.hidden; menuTema.hidden = !abrir; btnTema.setAttribute('aria-expanded', String(abrir)); if (abrir) $('button[aria-checked=true]', menuTema)?.focus(); });
-  menuTema.addEventListener('click', (e) => { const b = e.target.closest('button[data-tema]'); if (!b) return; ponTema(b.dataset.tema); cierraTema(); btnTema.focus(); });
-  function cierraTema() { menuTema.hidden = true; btnTema.setAttribute('aria-expanded', 'false'); }
-  document.addEventListener('click', (e) => { if (!menuTema.hidden && !e.target.closest('#menu-tema')) cierraTema(); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menuTema.hidden) { cierraTema(); btnTema.focus(); } });
-  ponTema(lee(K_TEMA) || 'institucional');
-
   /* ---------- Vista 3D / plana ---------- */
   const btn3d = $('#btn-3d');
   function pon3d(on) { sec.classList.toggle('plano', !on); btn3d.setAttribute('aria-pressed', String(on)); $('#lbl-3d').textContent = on ? 'Vista 3D' : 'Vista plana'; guarda(K_3D, on ? '1' : '0'); }
@@ -79,18 +53,54 @@
   pon3d(lee(K_3D) !== '0');
 
   /* ---------- Datos ---------- */
+  let MAT = {}, FOL = {};
+  async function leeJSON(u) { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(`${u}: ${r.status}`); return r.json(); }
+  async function leeLibro() {
+    const [mat, fol] = await Promise.all([leeJSON('data/materias.json').catch(() => []), leeJSON('data/folios.json').catch(() => [])]);
+    MAT = Object.fromEntries(mat.map((m) => [m.materia_id, m])); FOL = Object.fromEntries(fol.map((f) => [f.folio, f]));
+  }
   async function carga() {
     if (cargado) return; cargado = true;
     try {
-      const r = await fetch('data/itto.json', { cache: 'no-cache' });
-      if (!r.ok) throw new Error(r.status);
-      D = await r.json();
+      [D] = await Promise.all([leeJSON('data/itto.json'), leeLibro()]);
     } catch (err) {
       cargado = false;
       $('#itto-pista').innerHTML = '<p class="hint" style="padding:20px">No fue posible leer data/itto.json. Abra el visor desde el sitio publicado o con un servidor local.</p>';
       return;
     }
     pinta();
+  }
+  /* El botón Actualizar del encabezado también refresca el estado de los eslabones */
+  $('#btn-act')?.addEventListener('click', () => { if (!D) return; setTimeout(async () => { await leeLibro(); pintaEstados(); pintaDetalle(); }, 1200); });
+
+  /* ---------- Estado real según el Libro de Obra ---------- */
+  const fmt = (iso) => (iso ? iso.split('-').reverse().join('-') : '—');
+  const claseEstado = (e) => ({ 'Aprobado': 'ok', 'Aprobado con condiciones': 'ok', 'Cerrado': 'ok', 'Informativo': 'ok', 'Observado': 'bad', 'En revisión': 'warn', 'Sin pronunciamiento': 'warn', 'Por revisar': 'warn' })[e] || 'mut';
+  const folios = (m) => String(m.folios || '').split(';').map(Number).filter((n) => FOL[n]).sort((a, b) => a - b);
+  function estadoDe(x) {
+    const ms = (x.materias || []).map((id) => MAT[id]).filter(Boolean);
+    if (!ms.length) return { estado: (x.sin_registro || {}).estado || 'Por iniciar', texto: (x.sin_registro || {}).texto || 'Sin registros en el Libro de Obra.', ms, ultimo: null };
+    const orden = D.estados.orden, peor = ms.slice().sort((a, b) => orden.indexOf(a.estado) - orden.indexOf(b.estado))[0];
+    const fs = ms.flatMap(folios), u = fs.length ? FOL[Math.max(...fs)] : null;
+    return { estado: peor.estado, responde: peor.responde, texto: peor.situacion, ms, ultimo: u, primero: fs.length ? FOL[Math.min(...fs)] : null };
+  }
+  const pildora = (st) => `<span class="estado-real e-${claseEstado(st.estado)}"><i aria-hidden="true"></i>${esc(st.estado)}${st.responde && st.responde !== '—' ? ` · responde ${esc(st.responde)}` : ''}</span>`;
+  function pintaEstados() {
+    let enCurso = false;
+    D.eslabones.forEach((x, i) => {
+      const n = $(`.nodo[data-i="${i}"]`); if (!n) return;
+      const st = estadoDe(x), activo = D.estados.activos.includes(st.estado);
+      $('.real', n).innerHTML = `${pildora(st)}<span class="ult">${st.ultimo ? `Último folio F${st.ultimo.folio} · ${fmt(st.ultimo.fecha)}` : 'Sin folios'}</span>`;
+      n.classList.toggle('cumplido', D.estados.cumplidos.includes(st.estado));
+      n.classList.toggle('en-curso', activo);
+      if (activo) enCurso = true;
+      n.setAttribute('aria-label', `${num(i)} ${x.titulo}: ${x.sub}. Estado: ${st.estado}. Salida: ${x.salida_clave}`);
+    });
+    const c = D.eslabones.map(estadoDe);
+    const hechos = c.filter((st) => D.estados.cumplidos.includes(st.estado)).length;
+    $('#itto-avance').innerHTML = `<b>${hechos}</b> de ${c.length} eslabones cumplidos · <b>${c.filter((st) => D.estados.activos.includes(st.estado)).length}</b> en curso · corte según Libro de Obra`;
+    $('#itto-avance').style.setProperty('--av', `${(hechos / c.length) * 100}%`);
+    return enCurso;
   }
 
   const grupo = (id) => D.grupos.find((g) => g.id === id) || { nombre: id };
@@ -117,6 +127,7 @@
         <span class="sub">${esc(x.sub)}</span>
         <span class="sal">${ICO.sal}${esc(x.salida_clave)}</span>
         <span class="hito">${ICO.hito}${esc(x.hito)}</span>
+        <span class="real"></span>
       </button>`).join('');
 
     const pista = $('#itto-pista');
@@ -129,6 +140,7 @@
     });
     if (!quieto && matchMedia('(hover: hover)').matches) inclina(pista);
 
+    pintaEstados();
     pintaCiclo();
     $('#itto-fuente').innerHTML = `<b>Fuente.</b> ${esc(D.fuente)} ${esc(D.advertencia)}`;
     const h = (location.hash.match(/^#itto\/(\w+)/) || [])[1];
@@ -161,6 +173,18 @@
     pintaDetalle();
   }
 
+  function bloqueReal(x) {
+    const st = estadoDe(x);
+    const fol = st.ms.flatMap(folios).slice(-6).map((n) => { const f = FOL[n]; return `<a href="${esc(f.enlace)}" target="_blank" rel="noopener" title="${esc(f.asunto)}">F${n}</a>`; }).join('');
+    const hab = (x.habilitantes || []).map((id) => MAT[id]).filter(Boolean).map((m) =>
+      `<li><span class="estado-real mini e-${claseEstado(m.estado)}"><i aria-hidden="true"></i>${esc(m.estado)}</span> ${esc(m.materia)} <span class="dimi">${esc(m.articulo)}</span></li>`).join('');
+    return `<section class="det-real e-${claseEstado(st.estado)}">
+        <div class="det-real-cab"><h4>Estado real en el Libro de Obra</h4>${pildora(st)}${st.ms.length ? `<span class="dimi">${st.ms.map((m) => esc(m.materia_id + ' · ' + m.materia)).join(' / ')}</span>` : ''}</div>
+        <p>${esc(st.texto)}</p>
+        ${st.ultimo ? `<div class="det-real-fol"><span>Primer folio F${st.primero.folio} · ${fmt(st.primero.fecha)} · último F${st.ultimo.folio} · ${fmt(st.ultimo.fecha)}</span><span class="links">${fol}</span></div>` : ''}
+        ${hab ? `<div class="det-hab"><h5>Antecedentes habilitantes</h5><ul>${hab}</ul></div>` : ''}
+      </section>`;
+  }
   const lista = (a) => `<ul>${a.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>`;
   function pintaDetalle() {
     const x = D.eslabones[sel], g = grupo(x.grupo), ant = D.eslabones[sel - 1], sig = D.eslabones[sel + 1];
@@ -178,6 +202,7 @@
           <button type="button" data-ir="1" ${sig ? '' : 'disabled'} aria-label="Eslabón siguiente${sig ? ': ' + esc(sig.titulo) : ''}">Siguiente${ICO.sig}</button>
         </div>
       </div>
+      ${bloqueReal(x)}
       <div class="det-grid">
         <section class="det-col e"><h4><b>E</b>Entradas</h4>${lista(x.entradas)}</section>
         <section class="det-col h"><h4><b>H</b>Herramientas y técnicas</h4>${lista(x.herramientas)}</section>
