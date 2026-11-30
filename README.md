@@ -9,7 +9,7 @@ El visor consolida los folios intercambiados entre la Sociedad Concesionaria Des
 | Elemento | Descripción |
 |---|---|
 | **Pestañas** | Bajo el encabezado, *Libro de Obra* (panel principal) y *Metodología ITTO*. La pestaña elegida se recuerda en el navegador y `#itto` abre directamente la segunda. |
-| **Metodología ITTO** | Cadena de procesos de los Proyectos de Ingeniería de Detalle según el enfoque del PMI (entradas, herramientas y técnicas, salidas), en perspectiva 3D. Cada eslabón muestra su **estado real** tomado del Libro de Obra (materia, parte que debe responder y último folio), marca los cumplidos y resalta el que está en curso. La ficha de cada eslabón agrega la situación, enlaces a los folios, antecedentes habilitantes y responsables, plazos y multas de las BALI. Incluye el ciclo de revisión del art. 1.10.1.2.1, un indicador de avance, filtro por grupo PMI y alternancia entre vista 3D y plana. `#itto/<id>` abre un eslabón concreto. |
+| **Metodología ITTO** | Cadena de procesos de los Proyectos de Ingeniería de Detalle según el enfoque del PMI (entradas, herramientas y técnicas, salidas), en 2D con relieve (bloques con canto extruido y sombra, que se elevan al pasar el cursor o al seleccionarlos). Cada eslabón muestra su **estado real** tomado del Libro de Obra (materia, parte que debe responder y último folio), marca los cumplidos y resalta el que está en curso. La ficha de cada eslabón agrega la situación, enlaces a los folios, antecedentes habilitantes y responsables, plazos y multas de las BALI. Incluye el ciclo de revisión del art. 1.10.1.2.1, un indicador de avance y filtro por grupo PMI. `#itto/<id>` abre un eslabón concreto. |
 | **Visualizar** | Menú de vistas: panel completo, acciones pendientes, estado de materias, registro de folios y modo presentación (rotación automática cada 12 s). |
 | **Especialidad** | Botón propio, separado de Visualizar, que filtra indicadores, tablas y registro por la especialidad de la Asesoría según el TDR AIF. Con un filtro activo, el botón cambia de color y muestra la especialidad elegida. |
 | **Profundidad** | Los indicadores y los botones se inclinan en 3D según la posición del cursor y se hunden al pulsarlos. Las opciones del menú Visualizar sobresalen levemente al recorrerlas. Se desactiva si el sistema pide reducir el movimiento. |
@@ -19,6 +19,7 @@ El visor consolida los folios intercambiados entre la Sociedad Concesionaria Des
 | **Tema** | Botón del encabezado (antes *Día/Noche*) con dos secciones: **Apariencia** (Día o Noche, tema Piedra con Azul marino con estilo iOS: tipografía del sistema, materiales translúcidos, botones en cápsula, menús contextuales e iconos tipo SF Symbols) y **Paleta de color** (Institucional, Océano, Cobre, Esmeralda, Púrpura y Grafito), que se aplica a la cadena de la pestaña Metodología ITTO. Ambas elecciones se recuerdan en el navegador. |
 | **Sonido** | Señales generadas con Web Audio (sin archivos externos), con botón para silenciarlas. El navegador habilita el audio después del primer clic en la página. |
 | **Animación** | Entrada escalonada de tarjetas, contadores progresivos, barras con crecimiento animado y resaltado de folios nuevos. Se desactiva si el sistema operativo pide reducir el movimiento. |
+| **Fondo** | Piedra gris texturada, clara en modo Día y oscura en modo Noche, en lugar de las fotografías en rotación. |
 
 ## Estructura
 
@@ -26,10 +27,12 @@ El visor consolida los folios intercambiados entre la Sociedad Concesionaria Des
 index.html                  Visor (HTML + CSS + JS, sin dependencias de red)
 assets/style.css, app.js    Estilos y lógica
 assets/profundidad.js       Efecto de profundidad 3D en indicadores y botones
-assets/itto.css, itto.js    Pestañas y pestaña Metodología ITTO (cadena 3D, estado real, ficha, ciclo de revisión)
+assets/itto.css, itto.js    Pestañas y pestaña Metodología ITTO (cadena 2D con relieve, estado real, ficha, ciclo de revisión)
 assets/modo.js, tema.js     Modo Día/Noche y menú Tema (apariencia y paleta de color)
 explorador/index.html       Explorador documental (código fuente, sin identificadores de Drive)
-explorador/fondos/          Fotografías de fondo en rotación (visor y explorador)
+explorador/fondos/          Fotografías de fondo del explorador documental
+assets/piedra-dia.jpg, piedra-noche.jpg  Textura de piedra gris del fondo del visor (mosaico continuo de 1024 px)
+assets/fondos.js            Revelado progresivo de las tarjetas al desplazarse
 vendor/d3.min.js            d3 v7
 data/folios.json            Un registro por folio
 data/materias.json          Materias contractuales, estado y parte que debe responder

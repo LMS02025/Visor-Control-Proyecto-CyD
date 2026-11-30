@@ -1,6 +1,6 @@
 /* =====================================================================
    Pestañas del visor y pestaña «Metodología ITTO»
-   Cadena de procesos en perspectiva 3D, con selector de temas.
+   Cadena de procesos en 2D con relieve; la paleta se elige en el botón Tema.
    ===================================================================== */
 
 /* Barra de pestañas (segmented control) */
@@ -227,3 +227,19 @@ html[data-paleta="purpura"] .itto   { --acc: #8a63d2; --g-inicio: #5b4a86; --g-p
 .det-hab { margin-top: 10px; padding-top: 10px; border-top: .5px solid var(--hair); }
 .det-hab h5 { margin: 0 0 6px; font-size: 12.5px; font-weight: 700; color: var(--label2); }
 .det-hab ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; }
+
+/* ---------- Vista 2D con relieve ----------
+   Sin perspectiva ni inclinación: los bloques conservan el canto extruido y la sombra,
+   y se elevan en el plano al pasar el cursor o al seleccionarlos. */
+.itto-plano { perspective: none; padding: 40px 40px 34px; }
+.itto-pista { transform: none !important; transform-style: flat; padding: 6px 10px 22px; }
+.itto-pista::before { display: none; }
+.nodo, .nodo .cab, .nodo h3, .nodo .sub, .nodo .sal, .nodo .hito, .nodo .real, .nodo .ciclo, .conector { transform-style: flat; }
+.nodo .cab, .nodo h3, .nodo .sub, .nodo .sal, .nodo .hito, .nodo .real, .conector { transform: none; }
+.nodo .ciclo { transform: none; }
+.nodo { transform: none; }
+.nodo::before { background: linear-gradient(180deg, rgba(255,255,255,.26), transparent 42%); opacity: 1; }
+.nodo:hover { transform: translateY(-6px); }
+.nodo[aria-selected=true] { transform: translateY(-9px); }
+.nodo:active { transform: translateY(-2px) scale(.99); }
+.det-col:hover { transform: translateY(-4px); }

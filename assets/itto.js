@@ -1,5 +1,5 @@
 /* Pestañas del visor y pestaña «Metodología ITTO».
-   Lee data/itto.json y dibuja la cadena de procesos en perspectiva 3D,
+   Lee data/itto.json y dibuja la cadena de procesos en 2D con relieve,
    la ficha ITTO del eslabón seleccionado y el ciclo de revisión del art. 1.10.1.2.1. */
 (() => {
   'use strict';
@@ -10,7 +10,7 @@
   const lee = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
   const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  const K_TAB = 'visor-cyd-pestana', K_3D = 'visor-cyd-itto-3d';
+  const K_TAB = 'visor-cyd-pestana';
 
   const ICO = {
     sal: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>',
@@ -45,12 +45,6 @@
     e.preventDefault(); abre(tabs.itto.getAttribute('aria-selected') === 'true' ? 'libro' : 'itto', true);
   });
   window.addEventListener('hashchange', () => abre(location.hash === '#itto' ? 'itto' : 'libro'));
-
-  /* ---------- Vista 3D / plana ---------- */
-  const btn3d = $('#btn-3d');
-  function pon3d(on) { sec.classList.toggle('plano', !on); btn3d.setAttribute('aria-pressed', String(on)); $('#lbl-3d').textContent = on ? 'Vista 3D' : 'Vista plana'; guarda(K_3D, on ? '1' : '0'); }
-  btn3d.addEventListener('click', () => pon3d(sec.classList.contains('plano')));
-  pon3d(lee(K_3D) !== '0');
 
   /* ---------- Datos ---------- */
   let MAT = {}, FOL = {};
@@ -138,7 +132,6 @@
       else if (e.key === 'End') { e.preventDefault(); elige(D.eslabones.length - 1, true, true); }
       else if (m) { e.preventDefault(); elige(Math.max(0, Math.min(D.eslabones.length - 1, sel + m)), true, true); }
     });
-    if (!quieto && matchMedia('(hover: hover)').matches) inclina(pista);
 
     pintaEstados();
     pintaCiclo();
@@ -148,21 +141,9 @@
     elige(ini >= 0 ? ini : 0, false);
   }
 
-  /* Inclinación de cada bloque siguiendo el cursor */
-  function inclina(pista) {
-    pista.addEventListener('pointermove', (e) => {
-      const n = e.target.closest('.nodo'); if (!n) return;
-      const r = n.getBoundingClientRect(), px = (e.clientX - r.left) / r.width - 0.5, py = (e.clientY - r.top) / r.height - 0.5;
-      const base = n.getAttribute('aria-selected') === 'true' ? 'translateY(-14px) translateZ(32px)' : 'translateY(-10px) translateZ(26px)';
-      n.style.transform = `${base} rotateX(${(-py * 14).toFixed(2)}deg) rotateY(${(px * 16).toFixed(2)}deg)`;
-      n.style.setProperty('--gx', `${(px + 0.5) * 100}%`); n.style.setProperty('--gy', `${(py + 0.5) * 100}%`);
-    });
-    pista.addEventListener('pointerout', (e) => { const n = e.target.closest('.nodo'); if (n && !n.contains(e.relatedTarget)) n.style.transform = ''; });
-  }
-
   function elige(i, usuario, foco) {
     sel = i;
-    $$('.nodo').forEach((n) => { const on = +n.dataset.i === i; n.setAttribute('aria-selected', String(on)); n.tabIndex = on ? 0 : -1; if (!on) n.style.transform = ''; });
+    $$('.nodo').forEach((n) => { const on = +n.dataset.i === i; n.setAttribute('aria-selected', String(on)); n.tabIndex = on ? 0 : -1; });
     const n = $(`.nodo[data-i="${i}"]`);
     if (foco) n.focus({ preventScroll: true });
     if (usuario) {
