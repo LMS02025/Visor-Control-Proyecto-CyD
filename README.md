@@ -16,10 +16,10 @@ El visor consolida los folios intercambiados entre la Sociedad Concesionaria Des
 | **Modo documentación** | Abre en claude.ai el panel documental de la carpeta `DOCUMENTACION`, con árbol, búsqueda y filtros. |
 | **Actualizar** | Vuelve a leer `data/*.json`, recalcula los indicadores y anuncia con aviso visual y sonoro los folios nuevos. |
 | **Barra de actualización** | Ciclo diario de lunes a viernes, con cuenta regresiva hasta las 08:00 (hora de Chile); en pausa sábado y domingo. Cada apertura o recarga trae los datos vigentes. |
-| **Tema** | Botón del encabezado (antes *Día/Noche*) con dos secciones: **Apariencia** (Día o Noche, tema Piedra con Azul marino con estilo iOS: tipografía del sistema, materiales translúcidos, botones en cápsula, menús contextuales e iconos tipo SF Symbols) y **Paleta de color** (Institucional, Océano, Cobre, Esmeralda, Púrpura y Grafito), que se aplica a la cadena de la pestaña Metodología ITTO. Ambas elecciones se recuerdan en el navegador. |
+| **Tema** | Botón del encabezado que cambia la paleta de **toda la aplicación**: acentos, indicadores, botones, materiales translúcidos, líneas y los colores de la cadena ITTO. Temas: Institucional (azul marino y piedra), Océano, Cobre, Esmeralda, Púrpura y Grafito. Hay una sola apariencia, oscura, con estilo iOS (tipografía del sistema, materiales translúcidos, botones en cápsula, menús contextuales e iconos tipo SF Symbols). La elección se recuerda en el navegador. |
 | **Sonido** | Señales generadas con Web Audio (sin archivos externos), con botón para silenciarlas. El navegador habilita el audio después del primer clic en la página. |
 | **Animación** | Entrada escalonada de tarjetas, contadores progresivos, barras con crecimiento animado y resaltado de folios nuevos. Se desactiva si el sistema operativo pide reducir el movimiento. |
-| **Fondo** | Piedra gris texturada, clara en modo Día y oscura en modo Noche, en lugar de las fotografías en rotación. |
+| **Fondo** | Acero al carbono cepillado (textura continua de 1024 px), con un velo del color del tema activo. |
 
 ## Estructura
 
@@ -28,10 +28,11 @@ index.html                  Visor (HTML + CSS + JS, sin dependencias de red)
 assets/style.css, app.js    Estilos y lógica
 assets/profundidad.js       Efecto de profundidad 3D en indicadores y botones
 assets/itto.css, itto.js    Pestañas y pestaña Metodología ITTO (cadena 2D con relieve, estado real, ficha, ciclo de revisión)
-assets/modo.js, tema.js     Modo Día/Noche y menú Tema (apariencia y paleta de color)
+assets/modo.js, tema.js     Aplicación temprana del tema guardado y menú Tema
+assets/temas.css            Definición de los seis temas de color y del fondo de acero
 explorador/index.html       Explorador documental (código fuente, sin identificadores de Drive)
 explorador/fondos/          Fotografías de fondo del explorador documental
-assets/piedra-dia.jpg, piedra-noche.jpg  Textura de piedra gris del fondo del visor (mosaico continuo de 1024 px)
+assets/acero-carbono.jpg    Textura de acero al carbono cepillado del fondo (mosaico continuo de 1024 px)
 assets/fondos.js            Revelado progresivo de las tarjetas al desplazarse
 vendor/d3.min.js            d3 v7
 data/folios.json            Un registro por folio

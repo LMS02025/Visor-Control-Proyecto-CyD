@@ -1,0 +1,60 @@
+/* =====================================================================
+   Temas de color de toda la aplicación, sobre fondo de acero al carbono.
+   Cada tema redefine acentos, tonos de indicadores, materiales y líneas.
+   Los grupos de la cadena ITTO toman: Inicio = --violet, Planificación = --sapphire,
+   Ejecución = --teal, Monitoreo y control = --amber, Cierre = --emerald.
+   ===================================================================== */
+
+/* Fondo: acero al carbono cepillado, con un velo del color del tema */
+html body {
+  background:
+    linear-gradient(var(--velo), var(--velo)),
+    radial-gradient(1400px 700px at 50% -10%, rgba(255,255,255,.07), transparent 70%),
+    #34373a url("acero-carbono.jpg") repeat 0 0 / 1024px 1024px;
+  background-attachment: scroll, fixed, scroll;
+}
+html { --velo: color-mix(in srgb, var(--panel-solid) 28%, transparent); }
+
+/* Institucional: azul marino y piedra (valores base del modo oscuro) */
+html[data-paleta="institucional"] {
+  --gold: #cfc7b8; --gold2: #e6e0d4; --sapphire: #3d5c99; --sapphire2: #8aa3d4; --teal: #4b7396; --violet: #66728c;
+  --amber: #c08a2e; --amber2: #e2b866; --emerald: #5b8f6e; --ruby: #b8544a; --rose: #9c4a42; --stone: #6e685d;
+  --panel-solid: #15203a; --panel2: #1d2a48; --mat: rgba(20, 30, 52, .7); --mat-strong: rgba(24, 34, 58, .92);
+  --line: rgba(205, 198, 184, .22); --hair: rgba(235, 235, 245, .14);
+}
+html[data-paleta="oceano"] {
+  --gold: #7fd3e0; --gold2: #b5e8f0; --sapphire: #1f6fa8; --sapphire2: #6fb1e0; --teal: #138a99; --violet: #2f5d86;
+  --amber: #d0a03a; --amber2: #e8c46a; --emerald: #2a9d7f; --ruby: #c4514f; --rose: #b0566e; --stone: #4f6c78;
+  --panel-solid: #0f2430; --panel2: #163242; --mat: rgba(12, 36, 48, .7); --mat-strong: rgba(16, 42, 56, .92);
+  --line: rgba(127, 211, 224, .22); --hair: rgba(181, 232, 240, .14);
+}
+html[data-paleta="cobre"] {
+  --gold: #e0a46a; --gold2: #f0c79a; --sapphire: #9a5530; --sapphire2: #d08a5e; --teal: #b0702f; --violet: #6e4a3a;
+  --amber: #d39a2e; --amber2: #ecc26a; --emerald: #6f8a4a; --ruby: #c0473a; --rose: #a5523e; --stone: #7a6656;
+  --panel-solid: #2a1b14; --panel2: #3a261c; --mat: rgba(42, 27, 20, .72); --mat-strong: rgba(50, 32, 24, .93);
+  --line: rgba(224, 164, 106, .22); --hair: rgba(240, 199, 154, .14);
+}
+html[data-paleta="esmeralda"] {
+  --gold: #9ed9b4; --gold2: #c6ecd3; --sapphire: #1f6650; --sapphire2: #62b08c; --teal: #2c8a72; --violet: #3d5a4f;
+  --amber: #c9a23a; --amber2: #e3c56c; --emerald: #3fa06a; --ruby: #c0524a; --rose: #a55a5e; --stone: #5d6f64;
+  --panel-solid: #10231c; --panel2: #183229; --mat: rgba(14, 36, 28, .72); --mat-strong: rgba(18, 42, 33, .93);
+  --line: rgba(158, 217, 180, .22); --hair: rgba(198, 236, 211, .14);
+}
+html[data-paleta="purpura"] {
+  --gold: #c7b3f0; --gold2: #ddd0f7; --sapphire: #5546a8; --sapphire2: #9b8de0; --teal: #7a52b8; --violet: #5b4a86;
+  --amber: #c99a3a; --amber2: #e4c06c; --emerald: #4f9a7a; --ruby: #c24f6a; --rose: #a2508a; --stone: #6b6280;
+  --panel-solid: #1c1631; --panel2: #271f44; --mat: rgba(30, 22, 52, .72); --mat-strong: rgba(36, 27, 60, .93);
+  --line: rgba(199, 179, 240, .22); --hair: rgba(221, 208, 247, .14);
+}
+html[data-paleta="grafito"] {
+  --gold: #e0b84a; --gold2: #f0d68a; --sapphire: #56606e; --sapphire2: #a2a9b4; --teal: #6a7482; --violet: #424954;
+  --amber: #d4a72c; --amber2: #ecc96a; --emerald: #5e8a6a; --ruby: #b8524a; --rose: #8a5a52; --stone: #6f6a62;
+  --panel-solid: #1c1e21; --panel2: #26292d; --mat: rgba(28, 30, 33, .74); --mat-strong: rgba(34, 36, 40, .94);
+  --line: rgba(224, 184, 74, .2); --hair: rgba(235, 235, 245, .13);
+}
+
+/* El botón Tema adopta el acento del tema activo */
+.toolbar .btn.modo { --b: var(--gold); }
+html[data-modo="noche"] .toolbar .btn.modo { color: var(--gold2); background: color-mix(in srgb, var(--gold) 22%, transparent); }
+.toolbar .btn.primary { --b: var(--gold); }
+html[data-modo="noche"] .toolbar .btn.primary { color: var(--panel-solid); }

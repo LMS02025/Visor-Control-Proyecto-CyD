@@ -21,11 +21,6 @@ body.tab-itto .foot { display: none; }
 /* ---------- Temas de la pestaña ITTO ---------- */
 .itto { --acc: var(--sapphire); --g-inicio: var(--violet); --g-planificacion: var(--sapphire); --g-ejecucion: var(--teal); --g-control: var(--amber); --g-cierre: var(--emerald); --piso: var(--sapphire);
   display: flex; flex-direction: column; gap: 16px; }
-html[data-paleta="cobre"] .itto     { --acc: #c0702f; --g-inicio: #6e4a3a; --g-planificacion: #9a4f2c; --g-ejecucion: #b8692b; --g-control: #c79033; --g-cierre: #5f6b4a; --piso: #b8692b; }
-html[data-paleta="oceano"] .itto    { --acc: #1593b0; --g-inicio: #2f4f78; --g-planificacion: #0b5f84; --g-ejecucion: #0f8296; --g-control: #2a9d8f; --g-cierre: #3b6fa8; --piso: #0f8296; }
-html[data-paleta="grafito"] .itto   { --acc: #d4a72c; --g-inicio: #4a4f58; --g-planificacion: #3c4350; --g-ejecucion: #565e6c; --g-control: #8a6d22; --g-cierre: #2f343c; --piso: #8a8f99; }
-html[data-paleta="esmeralda"] .itto { --acc: #2e9d6b; --g-inicio: #3d5a4f; --g-planificacion: #1f6650; --g-ejecucion: #2c8160; --g-control: #6e8f3a; --g-cierre: #245046; --piso: #2c8160; }
-html[data-paleta="purpura"] .itto   { --acc: #8a63d2; --g-inicio: #5b4a86; --g-planificacion: #4b3f9c; --g-ejecucion: #6d4fb8; --g-control: #a2508a; --g-cierre: #3e5a8a; --piso: #6d4fb8; }
 
 /* Encabezado de la pestaña */
 .itto-cab { display: grid; grid-template-columns: 1fr auto; gap: 6px 20px; align-items: start; position: relative; z-index: 5; }

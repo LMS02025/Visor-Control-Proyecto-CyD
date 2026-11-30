@@ -421,9 +421,3 @@ html[data-modo="noche"] .toolbar .btn:not(.primary):not(.activo), html[data-modo
 .menu-list { background: color-mix(in srgb, var(--panel-solid) 97%, transparent); }
 #menu-esp { max-height: min(62vh, 520px); }
 .menu-list { left: 0; right: auto; background: var(--panel-solid); -webkit-backdrop-filter: none; backdrop-filter: none; }
-
-/* Fondo de piedra gris texturada (sustituye las fotografías en rotación) */
-html[data-modo="dia"] { --bg: #cdcdca; --bg2: #c4c4c1; }
-html[data-modo="noche"] { --bg: #2b2d30; --bg2: #26282b; }
-html[data-modo="dia"] body { background: #cdcdca url("piedra-dia.jpg") repeat 0 0 / 1024px 1024px; }
-html[data-modo="noche"] body { background: #2b2d30 url("piedra-noche.jpg") repeat 0 0 / 1024px 1024px; }
