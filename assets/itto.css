@@ -1,0 +1,192 @@
+/* =====================================================================
+   Pestañas del visor y pestaña «Metodología ITTO»
+   Cadena de procesos en perspectiva 3D, con selector de temas.
+   ===================================================================== */
+
+/* Barra de pestañas (segmented control) */
+.pestanas { display: inline-flex; align-self: flex-start; gap: 4px; padding: 4px; border-radius: 14px;
+  background: var(--mat); -webkit-backdrop-filter: saturate(180%) blur(24px); backdrop-filter: saturate(180%) blur(24px);
+  border: .5px solid var(--hair); box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 12px 32px -18px rgba(0,0,0,.35); position: relative; z-index: 30; }
+.pestanas [role=tab] { all: unset; display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border-radius: 10px; cursor: pointer;
+  font-family: var(--sans); font-size: 15px; font-weight: 600; letter-spacing: -.01em; color: var(--label2);
+  transition: background .2s, color .2s, box-shadow .2s, transform .16s; }
+.pestanas [role=tab] svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.pestanas [role=tab]:hover { color: var(--fg); background: var(--fill); }
+.pestanas [role=tab][aria-selected=true] { color: var(--fg); background: var(--panel-solid);
+  box-shadow: 0 1px 0 rgba(255,255,255,.12) inset, 0 3px 0 -1px color-mix(in srgb, var(--sapphire) 55%, transparent), 0 8px 18px -10px rgba(0,0,0,.45); }
+.pestanas [role=tab]:focus-visible { outline: 2px solid var(--sapphire); outline-offset: 2px; }
+.pestanas [role=tab]:active { transform: scale(.97); }
+body.tab-itto .foot { display: none; }
+
+/* ---------- Temas de la pestaña ITTO ---------- */
+.itto { --acc: var(--sapphire); --g-inicio: var(--violet); --g-planificacion: var(--sapphire); --g-ejecucion: var(--teal); --g-control: var(--amber); --g-cierre: var(--emerald); --piso: var(--sapphire);
+  display: flex; flex-direction: column; gap: 16px; }
+.itto[data-tema="cobre"]     { --acc: #c0702f; --g-inicio: #6e4a3a; --g-planificacion: #9a4f2c; --g-ejecucion: #b8692b; --g-control: #c79033; --g-cierre: #5f6b4a; --piso: #b8692b; }
+.itto[data-tema="oceano"]    { --acc: #1593b0; --g-inicio: #2f4f78; --g-planificacion: #0b5f84; --g-ejecucion: #0f8296; --g-control: #2a9d8f; --g-cierre: #3b6fa8; --piso: #0f8296; }
+.itto[data-tema="grafito"]   { --acc: #d4a72c; --g-inicio: #4a4f58; --g-planificacion: #3c4350; --g-ejecucion: #565e6c; --g-control: #8a6d22; --g-cierre: #2f343c; --piso: #8a8f99; }
+.itto[data-tema="esmeralda"] { --acc: #2e9d6b; --g-inicio: #3d5a4f; --g-planificacion: #1f6650; --g-ejecucion: #2c8160; --g-control: #6e8f3a; --g-cierre: #245046; --piso: #2c8160; }
+.itto[data-tema="purpura"]   { --acc: #8a63d2; --g-inicio: #5b4a86; --g-planificacion: #4b3f9c; --g-ejecucion: #6d4fb8; --g-control: #a2508a; --g-cierre: #3e5a8a; --piso: #6d4fb8; }
+
+/* Encabezado de la pestaña */
+.itto-cab { display: grid; grid-template-columns: 1fr auto; gap: 6px 20px; align-items: start; position: relative; z-index: 5; }
+.itto-cab-txt .hint { max-width: 62rem; margin-bottom: 4px; }
+.itto-ctrl { justify-content: flex-end; }
+.itto-ctrl .btn.tema { --b: var(--acc); }
+.itto-ctrl .btn.vista3d { --b: var(--violet); }
+.itto-ctrl .btn.vista3d[aria-pressed=false] { opacity: .8; }
+.itto-ctrl .menu-list { left: auto; right: 0; min-width: 250px; }
+#menu-tema button { justify-content: flex-start; }
+#menu-tema .muestra { display: inline-flex; gap: 3px; margin-right: 4px; }
+#menu-tema .muestra i { width: 12px; height: 18px; border-radius: 4px; box-shadow: 0 2px 0 rgba(0,0,0,.25); transform: skewY(-12deg); }
+#menu-tema button[aria-checked=true]::after { margin-left: auto; }
+
+/* Leyenda de grupos PMI (filtro) */
+.itto-grupos { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.itto-grupos button { all: unset; display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px 6px 8px; border-radius: 999px; cursor: pointer;
+  font-size: 13px; font-weight: 600; color: var(--fg); background: var(--fill); transition: transform .16s, box-shadow .2s, background .2s; }
+.itto-grupos button i { width: 14px; height: 14px; border-radius: 4px; background: var(--gc);
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--gc) 55%, #000), 0 4px 8px -4px var(--gc); }
+.itto-grupos button:hover { transform: translateY(-2px); box-shadow: 0 8px 16px -10px rgba(0,0,0,.45); }
+.itto-grupos button[aria-pressed=true] { background: color-mix(in srgb, var(--gc) 22%, transparent); box-shadow: inset 0 0 0 1.5px var(--gc); }
+.itto-grupos button:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+.itto-grupos .n { font-family: var(--rounded); opacity: .65; font-weight: 700; }
+
+/* ---------- Escena 3D ---------- */
+.itto-escena { padding: 0; overflow: hidden; }
+.itto-plano { perspective: 1500px; perspective-origin: 50% 0%; overflow-x: auto; overflow-y: visible; padding: 48px 56px 46px;
+  scroll-snap-type: x proximity; scrollbar-width: thin; position: relative; }
+.itto-pista { display: flex; align-items: stretch; gap: 0; width: max-content; margin: 0 auto; transform-style: preserve-3d;
+  transform: rotateX(16deg); transform-origin: 50% 0%; transition: transform .6s cubic-bezier(.2,.8,.2,1); position: relative; padding: 6px 10px 28px; }
+.itto.plano .itto-pista { transform: none; }
+/* Piso con retícula que acentúa la profundidad */
+.itto-pista::before { content: ""; position: absolute; inset: 40% -40px -26px; border-radius: 22px; transform: translateZ(-40px);
+  background:
+    linear-gradient(color-mix(in srgb, var(--piso) 22%, transparent) 1px, transparent 1px) 0 0 / 100% 22px,
+    linear-gradient(90deg, color-mix(in srgb, var(--piso) 22%, transparent) 1px, transparent 1px) 0 0 / 44px 100%,
+    linear-gradient(180deg, transparent, color-mix(in srgb, var(--piso) 16%, transparent));
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 30%, #000 70%, transparent);
+          mask-image: linear-gradient(180deg, transparent, #000 30%, #000 70%, transparent);
+  pointer-events: none; }
+.itto.plano .itto-pista::before { display: none; }
+
+/* Eslabón: bloque extruido */
+.nodo { --gc: var(--acc); --gs: color-mix(in srgb, var(--gc) 58%, #000); --prof: 10px;
+  all: unset; box-sizing: border-box; position: relative; width: 212px; min-height: 196px; flex: 0 0 auto; scroll-snap-align: center;
+  display: flex; flex-direction: column; gap: 6px; padding: 14px 15px 14px; border-radius: 18px; cursor: pointer; color: #fff;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--gc) 82%, #fff) 0%, var(--gc) 38%, color-mix(in srgb, var(--gc) 86%, #000) 100%);
+  transform-style: preserve-3d; transform: translateZ(0);
+  box-shadow:
+    0 1px 0 rgba(255,255,255,.35) inset, 0 -1px 0 rgba(0,0,0,.25) inset,
+    0 2px 0 var(--gs), 0 4px 0 var(--gs), 0 6px 0 var(--gs), 0 8px 0 var(--gs), 0 var(--prof) 0 var(--gs),
+    0 calc(var(--prof) + 18px) 26px -8px rgba(0,0,0,.55);
+  transition: transform .22s cubic-bezier(.2,.8,.2,1), box-shadow .25s ease, opacity .3s ease, filter .3s ease; }
+.nodo::before { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: radial-gradient(circle at var(--gx, 30%) var(--gy, 0%), rgba(255,255,255,.34), transparent 55%); opacity: .7; transition: opacity .2s; }
+.nodo:hover { transform: translateY(-10px) translateZ(26px); --prof: 16px;
+  box-shadow: 0 1px 0 rgba(255,255,255,.35) inset, 0 -1px 0 rgba(0,0,0,.25) inset,
+    0 2px 0 var(--gs), 0 5px 0 var(--gs), 0 8px 0 var(--gs), 0 11px 0 var(--gs), 0 14px 0 var(--gs), 0 var(--prof) 0 var(--gs),
+    0 40px 40px -14px rgba(0,0,0,.55); }
+.nodo:hover::before { opacity: 1; }
+.nodo:focus-visible { outline: 3px solid color-mix(in srgb, var(--gc) 50%, #fff); outline-offset: 4px; }
+.nodo[aria-selected=true] { transform: translateY(-14px) translateZ(32px); --prof: 18px;
+  box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--gc), 0 1px 0 rgba(255,255,255,.35) inset,
+    0 3px 0 var(--gs), 0 6px 0 var(--gs), 0 9px 0 var(--gs), 0 12px 0 var(--gs), 0 15px 0 var(--gs), 0 var(--prof) 0 var(--gs),
+    0 48px 46px -14px color-mix(in srgb, var(--gc) 70%, #000); }
+.nodo:active { transform: translateY(-4px) translateZ(8px) scale(.985); }
+.nodo.atenuado { opacity: .28; filter: saturate(.3); }
+.nodo .cab { display: flex; justify-content: space-between; align-items: center; gap: 6px; transform: translateZ(18px); }
+.nodo .num { font-family: var(--rounded); font-weight: 800; font-size: 13px; letter-spacing: .02em; padding: 2px 8px; border-radius: 999px; background: rgba(0,0,0,.22); }
+.nodo .grp { font-size: 11px; font-weight: 600; letter-spacing: .01em; padding: 2px 8px; border-radius: 999px; background: rgba(255,255,255,.2); white-space: nowrap; }
+.nodo h3 { margin: 6px 0 0; font-family: var(--display); font-weight: 700; font-size: 18px; letter-spacing: -.015em; line-height: 1.15; transform: translateZ(22px); text-shadow: 0 1px 2px rgba(0,0,0,.25); }
+.nodo .sub { font-size: 12.5px; line-height: 1.35; opacity: .92; transform: translateZ(14px); }
+.nodo .sal { margin-top: auto; display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 600; padding: 6px 9px; border-radius: 10px;
+  background: rgba(255,255,255,.17); box-shadow: 0 1px 0 rgba(255,255,255,.2) inset; transform: translateZ(16px); }
+.nodo .sal svg, .nodo .hito svg { width: 14px; height: 14px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.nodo .hito { display: flex; align-items: center; gap: 6px; font-size: 11.5px; opacity: .9; font-variant-numeric: tabular-nums; transform: translateZ(10px); }
+.nodo .ciclo { position: absolute; top: -10px; right: 12px; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; color: var(--gc);
+  background: #fff; box-shadow: 0 3px 0 color-mix(in srgb, var(--gc) 40%, #000), 0 8px 14px -6px rgba(0,0,0,.5); transform: translateZ(30px); }
+
+/* Conector entre eslabones */
+.conector { position: relative; flex: 0 0 46px; align-self: center; height: 22px; transform: translateZ(4px); }
+.conector::before { content: ""; position: absolute; left: 4px; right: 12px; top: 50%; height: 4px; margin-top: -2px; border-radius: 4px;
+  background: repeating-linear-gradient(90deg, var(--acc) 0 8px, transparent 8px 13px); background-size: 26px 100%;
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--acc) 50%, #000); }
+.conector::after { content: ""; position: absolute; right: 2px; top: 50%; width: 12px; height: 12px; margin-top: -6px; border-top: 4px solid var(--acc); border-right: 4px solid var(--acc);
+  transform: rotate(45deg); border-radius: 2px; }
+.conector i { position: absolute; top: 50%; left: 0; width: 9px; height: 9px; margin-top: -4.5px; border-radius: 50%; background: #fff;
+  box-shadow: 0 0 0 3px var(--acc), 0 0 14px 2px var(--acc); opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .conector::before { animation: flujo 1.1s linear infinite; }
+  .conector i { animation: viaje 2.4s cubic-bezier(.4,0,.2,1) infinite; }
+  .itto-ciclo .paso.activo { animation: latido 1.6s ease-in-out infinite; }
+}
+@keyframes flujo { to { background-position: 26px 0; } }
+@keyframes viaje { 0% { left: 0; opacity: 0; } 15% { opacity: 1; } 80% { opacity: 1; } 100% { left: calc(100% - 14px); opacity: 0; } }
+
+.itto-nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 0 20px 14px; color: var(--label2); font-size: 12.5px; }
+
+/* ---------- Ficha ITTO del eslabón ---------- */
+.itto-det { --gc: var(--acc); border-top: 0; position: relative; overflow: hidden; }
+.itto-det::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: var(--gc); }
+.det-cab { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+.det-cab h3 { margin: 0; font-family: var(--display); font-size: 22px; font-weight: 700; letter-spacing: -.015em; }
+.det-cab .det-sub { color: var(--label2); font-size: 14px; margin-top: 2px; }
+.det-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.det-tags span { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--gc) 16%, transparent); color: color-mix(in srgb, var(--gc) 75%, var(--fg)); }
+.det-tags span.solid { background: var(--gc); color: #fff; }
+.det-pasos { display: flex; gap: 8px; }
+.det-pasos button { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; font-weight: 600; font-size: 14px;
+  color: var(--gc); background: color-mix(in srgb, var(--gc) 14%, transparent); transition: transform .16s, background .2s; }
+.det-pasos button:hover { background: color-mix(in srgb, var(--gc) 24%, transparent); transform: translateY(-2px); }
+.det-pasos button:disabled { opacity: .35; cursor: default; transform: none; }
+.det-pasos button:focus-visible { outline: 2px solid var(--gc); outline-offset: 2px; }
+.det-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; perspective: 1000px; }
+.det-col { --cc: var(--gc); position: relative; border-radius: 16px; padding: 14px 14px 12px; background: color-mix(in srgb, var(--panel-solid) 85%, transparent);
+  border: .5px solid var(--hair); border-top: 4px solid var(--cc); transform-style: preserve-3d;
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--cc) 30%, transparent), 0 14px 24px -16px rgba(0,0,0,.45); transition: transform .22s ease, box-shadow .22s ease; }
+.det-col:hover { transform: translateY(-4px) rotateX(4deg); box-shadow: 0 4px 0 color-mix(in srgb, var(--cc) 40%, transparent), 0 22px 30px -16px rgba(0,0,0,.5); }
+.det-col h4 { margin: 0 0 8px; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: color-mix(in srgb, var(--cc) 70%, var(--fg)); }
+.det-col h4 b { font-family: var(--rounded); display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 7px; background: var(--cc); color: #fff; font-size: 12px; box-shadow: 0 2px 0 color-mix(in srgb, var(--cc) 55%, #000); }
+.det-col ul { margin: 0; padding: 0 0 0 16px; display: flex; flex-direction: column; gap: 6px; font-size: 13.5px; line-height: 1.42; }
+.det-col li::marker { color: var(--cc); }
+.det-col.e { --cc: var(--g-inicio); } .det-col.h { --cc: var(--g-planificacion); } .det-col.s { --cc: var(--g-ejecucion); } .det-col.r { --cc: var(--g-control); } .det-col.b { --cc: var(--g-cierre); }
+.det-flujo { margin-top: 14px; font-size: 13px; line-height: 1.5; color: var(--label2); }
+.det-flujo b { color: var(--fg); }
+@media (prefers-reduced-motion: no-preference) { .itto-det.entra .det-col { animation: sube .45s cubic-bezier(.2,.8,.2,1) both; } }
+.itto-det.entra .det-col:nth-child(2) { animation-delay: .04s; } .itto-det.entra .det-col:nth-child(3) { animation-delay: .08s; }
+.itto-det.entra .det-col:nth-child(4) { animation-delay: .12s; } .itto-det.entra .det-col:nth-child(5) { animation-delay: .16s; }
+@keyframes sube { from { opacity: 0; transform: translateY(14px) rotateX(-12deg); } }
+
+/* ---------- Ciclo de revisión ---------- */
+.itto-ciclo h2 { margin-bottom: 4px; }
+.ciclo-pista { display: flex; align-items: stretch; gap: 0; margin-top: 12px; perspective: 900px; flex-wrap: wrap; row-gap: 14px; }
+.itto-ciclo .paso { --pc: var(--g-ejecucion); flex: 1 1 150px; min-width: 150px; position: relative; padding: 12px 14px; border-radius: 16px; color: #fff;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--pc) 80%, #fff), var(--pc) 40%, color-mix(in srgb, var(--pc) 85%, #000));
+  box-shadow: 0 1px 0 rgba(255,255,255,.3) inset, 0 3px 0 color-mix(in srgb, var(--pc) 55%, #000), 0 6px 0 color-mix(in srgb, var(--pc) 55%, #000), 0 18px 22px -10px rgba(0,0,0,.5);
+  transition: transform .3s ease, box-shadow .3s ease; }
+.itto-ciclo .paso.if { --pc: var(--g-control); }
+.itto-ciclo .paso.fin { --pc: var(--g-cierre); }
+.itto-ciclo .paso.activo { transform: translateY(-8px) scale(1.03); box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--pc), 0 6px 0 color-mix(in srgb, var(--pc) 55%, #000), 0 26px 28px -10px rgba(0,0,0,.55); }
+.itto-ciclo .paso .q { font-size: 11px; font-weight: 700; letter-spacing: .04em; padding: 2px 8px; border-radius: 999px; background: rgba(0,0,0,.22); }
+.itto-ciclo .paso .t { display: block; margin-top: 8px; font-weight: 600; font-size: 14px; line-height: 1.3; }
+.itto-ciclo .paso .p { display: block; margin-top: 6px; font-family: var(--rounded); font-weight: 800; font-size: 20px; letter-spacing: -.01em; }
+.ciclo-sep { flex: 0 0 34px; align-self: center; height: 18px; position: relative; }
+.ciclo-sep::before { content: ""; position: absolute; left: 4px; right: 10px; top: 50%; height: 3px; margin-top: -1.5px; background: var(--acc); border-radius: 3px; }
+.ciclo-sep::after { content: ""; position: absolute; right: 3px; top: 50%; width: 9px; height: 9px; margin-top: -4.5px; border-top: 3px solid var(--acc); border-right: 3px solid var(--acc); transform: rotate(45deg); }
+.ciclo-ret { display: flex; align-items: center; gap: 10px; margin-top: 16px; font-size: 13.5px; color: var(--label2); }
+.ciclo-ret svg { width: 22px; height: 22px; flex: 0 0 auto; fill: none; stroke: var(--acc); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+.itto-fuente { margin: 0; color: var(--label2); font-size: 12px; line-height: 1.6; padding: 12px 16px; border-radius: var(--radius);
+  background: var(--mat); -webkit-backdrop-filter: saturate(180%) blur(24px); backdrop-filter: saturate(180%) blur(24px); border: .5px solid var(--hair); }
+.itto-fuente b { color: var(--amber); }
+
+/* Adaptación a pantallas angostas */
+@media (max-width: 1180px) { .det-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .det-col.b { grid-column: 1 / -1; } }
+@media (max-width: 720px) {
+  .itto-cab { grid-template-columns: 1fr; } .itto-ctrl { justify-content: flex-start; }
+  .det-grid { grid-template-columns: 1fr; } .ciclo-sep { display: none; } .pestanas { align-self: stretch; } .pestanas [role=tab] { flex: 1; justify-content: center; padding: 9px 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .itto-pista, .nodo, .det-col, .itto-ciclo .paso { transition: none; }
+  .nodo:hover, .det-col:hover { transform: none; }
+}

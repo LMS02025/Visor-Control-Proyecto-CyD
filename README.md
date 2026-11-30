@@ -8,6 +8,8 @@ El visor consolida los folios intercambiados entre la Sociedad Concesionaria Des
 
 | Elemento | Descripción |
 |---|---|
+| **Pestañas** | Bajo el encabezado, *Libro de Obra* (panel principal) y *Metodología ITTO*. La pestaña elegida se recuerda en el navegador y `#itto` abre directamente la segunda. |
+| **Metodología ITTO** | Cadena de procesos de los Proyectos de Ingeniería de Detalle según el enfoque del PMI (entradas, herramientas y técnicas, salidas), en perspectiva 3D. Cada eslabón abre su ficha con responsables, plazos y multas de las BALI. Incluye el ciclo de revisión del art. 1.10.1.2.1, un filtro por grupo de procesos PMI, alternancia entre vista 3D y plana, y el botón **Temas** (Institucional, Océano, Cobre, Esmeralda, Púrpura y Grafito). `#itto/<id>` abre un eslabón concreto. |
 | **Visualizar** | Menú de vistas: panel completo, acciones pendientes, estado de materias, registro de folios y modo presentación (rotación automática cada 12 s). |
 | **Especialidad** | Botón propio, separado de Visualizar, que filtra indicadores, tablas y registro por la especialidad de la Asesoría según el TDR AIF. Con un filtro activo, el botón cambia de color y muestra la especialidad elegida. |
 | **Profundidad** | Los indicadores y los botones se inclinan en 3D según la posición del cursor y se hunden al pulsarlos. Las opciones del menú Visualizar sobresalen levemente al recorrerlas. Se desactiva si el sistema pide reducir el movimiento. |
@@ -24,6 +26,7 @@ El visor consolida los folios intercambiados entre la Sociedad Concesionaria Des
 index.html                  Visor (HTML + CSS + JS, sin dependencias de red)
 assets/style.css, app.js    Estilos y lógica
 assets/profundidad.js       Efecto de profundidad 3D en indicadores y botones
+assets/itto.css, itto.js    Pestañas y pestaña Metodología ITTO (cadena 3D, ficha, ciclo de revisión, temas)
 explorador/index.html       Explorador documental (código fuente, sin identificadores de Drive)
 explorador/fondos/          Fotografías de fondo en rotación (visor y explorador)
 vendor/d3.min.js            d3 v7
@@ -33,6 +36,7 @@ data/meta.json              Fecha de la última sincronización
 data/plazos.json            Plazos de respuesta de las BALI y regla aplicable a cada materia
 data/especialidades.json    Especialidades según los cargos del TDR de la AIF (filtro Especialidad)
 data/ds15.json              Disposiciones del D.S. MOP N° 15/2026 (adjudicación) por materia, con hitos
+data/itto.json              Eslabones ITTO de la ingeniería de detalle (BALI y PEPID), grupos PMI y ciclo de revisión
 scripts/sync_drive.py       Sincronización Drive → data/
 scripts/config.json         ID de la carpeta de Drive y firmantes de cada parte
 .github/workflows/          Ejecución programada de la sincronización
@@ -81,3 +85,7 @@ El visor queda disponible en `https://<usuario>.github.io/Visor-Control-Proyecto
 - El estado definitivo (Aprobado, Observado, etc.) se fija editando `data/materias.json`, porque exige leer el pronunciamiento.
 
 > La clasificación inicial de los folios 1 a 88 se hizo por lectura de su asunto, sus referencias y el texto del pronunciamiento, con corte al 03/11/2026. El extractor se validó sin diferencias contra el texto de 83 de esos folios. La primera ejecución con `pypdf` debe revisarse, porque la extracción de texto puede variar entre bibliotecas.
+
+## Metodología ITTO
+
+`data/itto.json` define los eslabones de la cadena de ingeniería: grupo de procesos PMI, entradas, herramientas y técnicas, salidas, responsable y plazo, base contractual y multas. Las referencias contractuales provienen de las BALI refundidas (arts. 1.10.1.2, 1.10.1.2.1, 1.10.1.2.3, 1.15.6, 2.2.4 y 2.2.5). Las fechas provienen del PEPID Versión B y son referenciales: cuando la IF apruebe una versión posterior del PEPID, actualice el campo `hito` de cada eslabón.
