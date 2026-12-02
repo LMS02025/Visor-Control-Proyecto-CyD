@@ -280,3 +280,89 @@ body.tab-itto .foot { display: none; }
 .det-pmi p { margin: 0; font-size: 14px; line-height: 1.45; }
 .det-pmi .crit { border-left: 4px solid var(--gc); border-radius: 0 14px 14px 0; }
 @media (max-width: 720px) { .det-pmi { grid-template-columns: 1fr; } .banda-tit { font-size: 11px; } }
+
+/* =====================================================================
+   Estilo informático (pipeline de software, tipo CI/CD)
+   Sustituye la estética de bloque extruido: tarjetas planas con estado tipo
+   check, líneas finas, puertas de aprobación circulares y carril de control.
+   ===================================================================== */
+:root { --mono: ui-monospace, "SF Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+.itto-plano { padding: 30px 32px 26px; }
+.nodo { width: 206px; min-height: 0; padding: 12px 12px 10px; gap: 6px; border-radius: 10px; color: var(--fg);
+  background: var(--panel-solid); border: 1px solid var(--line); border-top: 3px solid var(--gc);
+  box-shadow: 0 1px 2px rgba(0,0,0,.06); transition: box-shadow .18s ease, border-color .18s ease, opacity .2s ease; }
+.nodo::before { display: none; }
+.nodo:hover { transform: none; box-shadow: 0 6px 18px -8px rgba(0,0,0,.28); border-color: color-mix(in srgb, var(--gc) 55%, var(--line)); border-top-color: var(--gc); }
+.nodo[aria-selected=true] { transform: none; box-shadow: 0 0 0 2px var(--gold), 0 8px 22px -10px rgba(0,0,0,.35); }
+.nodo:active { transform: none; }
+.nodo:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.nodo:not(.cumplido):not(.en-curso) { filter: none; opacity: .8; }
+.nodo:not(.cumplido):not(.en-curso):hover, .nodo:not(.cumplido):not(.en-curso)[aria-selected=true] { opacity: 1; }
+.nodo.en-curso::after { inset: -1px; border-radius: 10px; border: 2px solid #d08a12; animation: none; }
+.nodo.en-curso:has(.e-bad)::after { border-color: #d0453a; }
+.nodo .cab { transform: none; }
+.nodo .num { font-family: var(--mono); font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 5px; background: var(--fill); color: var(--label2); }
+.nodo.cumplido .num { color: #2f9e62; }
+.nodo .grp { background: none; padding: 0; font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: color-mix(in srgb, var(--gc) 80%, var(--fg)); }
+.nodo h3 { margin-top: 2px; font-size: 15px; font-weight: 600; letter-spacing: -.01em; text-shadow: none; color: var(--fg); transform: none; }
+.nodo .sub { font-size: 12px; color: var(--label2); opacity: 1; transform: none; }
+.nodo .sal { margin-top: 4px; font-family: var(--mono); font-size: 11px; font-weight: 500; padding: 5px 7px; border-radius: 6px; background: var(--fill); color: var(--fg); box-shadow: none; transform: none; }
+.nodo .sal svg { color: var(--gc); }
+.nodo .hito { font-size: 11px; color: var(--label2); opacity: 1; transform: none; }
+.nodo .real { border-top: 1px solid var(--line); padding-top: 7px; transform: none; }
+.nodo .real .ult { font-family: var(--mono); font-size: 10.5px; color: var(--label2); opacity: 1; }
+.nodo .ciclo { top: -9px; right: 10px; font-family: var(--mono); font-size: 10px; font-weight: 600; padding: 1px 7px; border-radius: 6px;
+  color: var(--label2); background: var(--panel-solid); border: 1px solid var(--line); box-shadow: none; transform: none; }
+
+/* Estado tipo check de CI */
+.estado-real { font-size: 11px; padding: 2px 8px 2px 6px; background: color-mix(in srgb, var(--ec) 12%, var(--panel-solid));
+  color: color-mix(in srgb, var(--ec) 78%, var(--fg)); border: 1px solid color-mix(in srgb, var(--ec) 38%, transparent); box-shadow: none; }
+.estado-real i { width: 7px; height: 7px; box-shadow: none; }
+.estado-real.mini { box-shadow: none; }
+
+/* Conectores: línea fina con punta, sin animación */
+.conector { flex-basis: 60px; height: 24px; transform: none; }
+.conector::before { left: 2px; right: 8px; height: 2px; margin-top: -1px; background: color-mix(in srgb, var(--fg) 30%, transparent); box-shadow: none; animation: none !important; }
+.conector::after { right: 2px; width: 8px; height: 8px; margin-top: -4px; border-top: 2px solid color-mix(in srgb, var(--fg) 30%, transparent); border-right: 2px solid color-mix(in srgb, var(--fg) 30%, transparent); }
+.conector i { display: none; }
+
+/* Puerta de aprobación: nodo circular (aprobación manual) */
+.puerta { width: 22px; height: 22px; margin: -11px 0 0 -14px; border-radius: 50%; transform: none; border: 2px solid var(--pc);
+  background: var(--panel-solid); box-shadow: 0 0 0 3px var(--panel-solid); display: grid; place-items: center; }
+.puerta::after { position: static; inset: auto; background: none; opacity: 1; border-radius: 0; font: 700 11px/1 var(--mono); color: var(--pc); }
+.puerta.p-ok::after { content: "✓"; } .puerta.p-bad::after { content: "!"; } .puerta.p-warn::after { content: "…"; } .puerta.p-mut::after { content: "⏸"; opacity: .7; font-size: 9px; }
+
+/* Carril de control de la IF */
+.banda-mc { height: 32px; margin-top: 18px; border-radius: 8px; background: var(--fill); border: 1px dashed color-mix(in srgb, var(--g-control) 55%, var(--line)); box-shadow: none; }
+.banda-tit { left: 12px; font-family: var(--mono); font-size: 10.5px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--label2); }
+.banda-mc .marca { top: -11px; font-family: var(--mono); font-size: 10px; font-weight: 600; padding: 2px 7px; border-radius: 6px;
+  color: color-mix(in srgb, var(--g-control) 80%, var(--fg)); background: var(--panel-solid); border: 1px solid color-mix(in srgb, var(--g-control) 55%, transparent); box-shadow: none; }
+.banda-mc .marca.ctrl { color: #fff; background: var(--g-control); }
+.banda-mc .marca::before { top: -10px; height: 9px; border-left: 1px dashed color-mix(in srgb, var(--g-control) 60%, transparent); }
+
+/* Filtros, leyenda y ficha en estilo plano */
+.itto-grupos button i { box-shadow: none; border-radius: 3px; }
+.itto-grupos button:hover { transform: none; box-shadow: none; background: color-mix(in srgb, var(--gc) 14%, transparent); }
+.ly-bloque { width: 20px; height: 13px; border-radius: 3px; background: var(--panel-solid); border: 1px solid var(--line); border-top: 3px solid var(--g-ejecucion); box-shadow: none; }
+.ly-flecha { height: 2px; background: color-mix(in srgb, var(--fg) 35%, transparent); }
+.ly-flecha::after { border-color: color-mix(in srgb, var(--fg) 35%, transparent); top: -3px; width: 5px; height: 5px; border-top-width: 2px; border-right-width: 2px; }
+.ly-puerta { width: 12px; height: 12px; border-radius: 50%; transform: none; border: 2px solid #2f9e62; }
+.ly-banda { background: var(--fill); border: 1px dashed color-mix(in srgb, var(--g-control) 55%, var(--line)); }
+.det-col { border-top-width: 3px; box-shadow: 0 1px 2px rgba(0,0,0,.05); background: var(--panel-solid); }
+.det-col:hover { transform: none; box-shadow: 0 6px 16px -10px rgba(0,0,0,.3); }
+.det-col h4 b { box-shadow: none; border-radius: 5px; font-family: var(--mono); }
+.det-real-fol a { font-family: var(--mono); }
+.itto-det.entra .det-col { animation-name: aparece; }
+@keyframes aparece { from { opacity: 0; transform: translateY(6px); } }
+
+/* Ciclo de revisión como diagrama de secuencia simple */
+.itto-ciclo .paso { color: var(--fg); background: var(--panel-solid); border: 1px solid var(--line); border-left: 3px solid var(--pc); border-radius: 10px; box-shadow: none; transform: none; }
+.itto-ciclo .paso.activo { transform: none; animation: none; box-shadow: 0 0 0 2px var(--pc); }
+.itto-ciclo .paso .q { font-family: var(--mono); font-size: 10.5px; font-weight: 600; background: var(--fill); color: var(--label2); }
+.itto-ciclo .paso .t { font-size: 13.5px; }
+.itto-ciclo .paso .p { font-family: var(--mono); font-size: 17px; font-weight: 700; color: color-mix(in srgb, var(--pc) 85%, var(--fg)); }
+.ciclo-sep::before { height: 2px; background: color-mix(in srgb, var(--fg) 30%, transparent); }
+.ciclo-sep::after { border-color: color-mix(in srgb, var(--fg) 30%, transparent); border-top-width: 2px; border-right-width: 2px; width: 7px; height: 7px; margin-top: -3.5px; }
+.itto-avance b, .itto-grupos .n { font-family: var(--mono); }
+.nodo .ciclo { z-index: 3; }
+.nodo.en-curso::after { z-index: 1; }

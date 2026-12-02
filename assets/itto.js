@@ -143,7 +143,7 @@
         <span class="sal">${ICO.sal}${esc(x.salida_clave)}</span>
         <span class="hito">${ICO.hito}${esc(x.hito)}</span>
         <span class="real"></span>
-      </button>`).join('') + '</div><div class="banda-mc" aria-hidden="true"><span class="banda-tit">Monitoreo y control transversal · Inspección Fiscal</span></div>';
+      </button>`).join('') + '</div><div class="banda-mc" aria-hidden="true"><span class="banda-tit">Monitoreo y control · carril de la Inspección Fiscal</span></div>';
 
     const pista = $('#itto-pista');
     pista.addEventListener('click', (e) => { const n = e.target.closest('.nodo'); if (n) elige(+n.dataset.i, true); });

@@ -1,6 +1,7 @@
-/* Apariencia única (base clara sobre fondo de hoja silvestre) y paleta guardada.
-   Se aplica antes de pintar la página para evitar parpadeos; el botón Tema (assets/tema.js) cambia la paleta. */
-(function(){var r=document.documentElement,P=["institucional","salvia","pizarra","lino","niebla","arcilla"],p;
-r.setAttribute("data-modo","dia");
+/* Tema guardado: se aplica antes de pintar la página para evitar parpadeos.
+   Cada tema fija su base (clara u oscura) y su paleta; el botón Tema (assets/tema.js) lo cambia. */
+(function(){var r=document.documentElement,M={"institucional": "dia", "claro": "dia", "hmi": "dia", "arena": "dia", "salvia": "dia", "pizarra": "dia", "niebla": "dia", "arcilla": "dia", "oscuro": "noche", "analizador": "noche", "marino": "noche", "grafito": "noche"},p;
 try{p=localStorage.getItem("visor-cyd-paleta")}catch(e){}
-r.setAttribute("data-paleta",P.indexOf(p)<0?"institucional":p);})();
+if(!M[p])p="institucional";
+r.setAttribute("data-paleta",p);r.setAttribute("data-modo",M[p]);
+window.visorTemaModos=M;})();
