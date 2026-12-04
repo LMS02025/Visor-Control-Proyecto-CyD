@@ -12,6 +12,6 @@
   {"id": "hidraulico", "tdr": 9, "nombre": "Encargado Hidráulico", "funcion": "Conducciones, impulsiones, transientes, obras sanitarias y piping.", "materias": ["M21"]},
   {"id": "ambiental", "tdr": 10, "nombre": "Encargado en Materias Ambientales", "funcion": "Medio ambiente, territorio y paisajismo; cumplimiento de la RCA y de los planes ambientales.", "materias": ["M13", "M14", "M15"]},
   {"id": "social", "tdr": 11, "nombre": "Encargado de Materias Sociales y Territoriales", "funcion": "Programas de Participación Ciudadana e Información y Difusión; coordinación territorial.", "materias": []},
-  {"id": "bim", "tdr": 12, "nombre": "Revisor de proyectos BIM", "funcion": "Cumplimiento de la metodología BIM, revisión del PEB y coordinación de modelos.", "materias": ["M10", "M11"]}
+  {"id": "bim", "tdr": 12, "nombre": "Revisor de proyectos BIM", "funcion": "Cumplimiento de la metodología BIM, revisión del PEB y coordinación de modelos.", "materias": ["M10", "M11", "M27"]}
  ]
 }

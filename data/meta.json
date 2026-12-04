@@ -1,10 +1,13 @@
 {
- "generado": "2026-12-01T11:56:34+00:00",
- "sincronizado": "2026-12-04T10:56:03+00:00",
+ "generado": "2026-12-04T13:57:32+00:00",
+ "sincronizado": "2026-12-04T13:57:32+00:00",
  "carpeta_drive": "1q2xCr_9fskvGj0mr5VsSYdBaa6WFyalO",
- "folios": 108,
+ "folios": 112,
  "nuevos_ultima_sync": [
-  108
+  109,
+  110,
+  111,
+  112
  ],
  "metodo": "Tarea programada de Claude (conector Google Drive)"
 }

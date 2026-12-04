@@ -75,10 +75,10 @@
   "materia_id": "M09",
   "materia": "Ingeniería de detalle Fase 1 Rev. A: criterios y bases de diseño",
   "articulo": "Art. 1.10.1.2",
-  "folios": "67;68;97;102",
+  "folios": "67;68;97;102;109",
   "estado": "Observado",
   "responde": "SC",
-  "situacion": "IF remite observaciones a los Criterios y Bases de Diseño Rev. A de USCI 4 (F67) y USCIs 1-2-3-6-7 (F68), más observaciones de Medioambiente, en planillas Excel por USCI y especialidad; la SC debe responder la totalidad conforme al Art. 1.10.1.2.1. USCI 8 (F97) sin pronunciamiento registrado (F102)."
+  "situacion": "IF remite observaciones a los Criterios y Bases de Diseño Rev. A de USCI 4 y USCIs 1-2-3-6-7 (F102) y de USCI 8, Ingeniería Línea Eléctrica, incluida la componente ambiental (F109), en planillas Excel por especialidad; la SC debe responder la totalidad conforme al Art. 1.10.1.2.1, sin plazo fijado expresamente por la IF (F109)."
  },
  {
   "materia_id": "M10",
@@ -174,10 +174,10 @@
   "materia_id": "M20",
   "materia": "Campaña de sondajes marinos",
   "articulo": "Art. 2.2.2.2.4",
-  "folios": "76;91;105",
-  "estado": "En revisión",
-  "responde": "IF",
-  "situacion": "SC responde las observaciones de F91 con autorización SHOA, documentación adjunta, láminas informativas y minuta de respuestas; el programa es referencial y el inicio efectivo queda sujeto al V°B° de la Capitanía de Puerto de Coquimbo. Pendiente pronunciamiento IF (F105)."
+  "folios": "76;91;105;110",
+  "estado": "Observado",
+  "responde": "SC",
+  "situacion": "IF no aprueba los antecedentes complementarios Rev. B (F105) ni recomienda el inicio de las prospecciones geotécnicas marinas: las cuatro observaciones quedan parcialmente subsanadas; la SC debe acreditar la autorización definitiva de la Capitanía de Puerto, procedimientos aprobados (O-02), programa de sondajes concordante y Anexo 2 actualizado y suscrito, según informe técnico AIF adjunto (F110)."
  },
  {
   "materia_id": "M21",
@@ -218,11 +218,11 @@
  {
   "materia_id": "M25",
   "materia": "Oficina provisoria y empleo local",
-  "articulo": "Arts. 1.10.2.2 / 2.3.2 / 1.7.2",
-  "folios": "12;20",
+  "articulo": "Arts. 1.10.2.2 / 2.3.2 / 1.7.9.2",
+  "folios": "12;20;112",
   "estado": "Informativo",
   "responde": "—",
-  "situacion": "Acta de entrega de oficina provisoria (F20); primera publicación de ofertas en BNE (F12)."
+  "situacion": "SC acredita la actualización semestral de la publicación en la BNE con certificado de 26/11/2026, dentro del plazo del Art. 1.7.9.2 (F112); acta de entrega de oficina provisoria (F20); primera publicación (F12)."
  },
  {
   "materia_id": "M26",
@@ -232,5 +232,14 @@
   "estado": "Cerrado",
   "responde": "—",
   "situacion": "IF desestima la superposición alegada por la SC: los procedimientos del ORD. N° 031/2026 (Ord. D.V. N° 779/2011 y Art. 1.8.13 BALI Ruta 5) constituyen el conducto regular para autorizaciones de uso de faja, en que la SC actúa como tercero; conforme a los Arts. 1.7.1 y 1.7.2, reitera la instrucción y exige su estricto cumplimiento en toda intervención, ocupación o acceso a rutas concesionadas (F108)."
+ },
+ {
+  "materia_id": "M27",
+  "materia": "Licencias de software BIM para la IF",
+  "articulo": "Art. 2.2.2.17.8",
+  "folios": "111",
+  "estado": "Informativo",
+  "responde": "SC",
+  "situacion": "IF instruye que la SC provea a su entero cargo el software BIM y sus licencias, instalados y operativos en 2 equipos al menos 45 días antes de la presentación de los proyectos que los justifican, y acredite su adquisición formal, titularidad y vigencia; sin plazo de acreditación fijado (F111)."
  }
 ]
