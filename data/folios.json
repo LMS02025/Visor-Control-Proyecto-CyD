@@ -1790,5 +1790,21 @@
   "refs": "12",
   "adjuntos": 1,
   "enlace": "https://drive.google.com/file/d/1qDucUDe5Q5imm8SxVhQvmXIQ5Tz47PC2/view"
+ },
+ {
+  "folio": 113,
+  "fecha": "2026-12-04",
+  "hora": "13:06",
+  "emisor": "SC",
+  "por": "Angel Achau",
+  "para": "Lorena Araya",
+  "tipo": "Entrega Información",
+  "prioridad": "Media",
+  "materia_id": "M28",
+  "materia": "Informe mensual Estado del Arte de los Usos BIM",
+  "asunto": "Art. 1.10.1.4.3 Informe N° 1 Estado del Arte de los Usos BIM",
+  "refs": "92",
+  "adjuntos": 1,
+  "enlace": "https://drive.google.com/file/d/1MiEmubQP6-TBhqvW46ZDJK19ObabtBhI/view"
  }
 ]

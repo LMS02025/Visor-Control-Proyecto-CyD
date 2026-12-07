@@ -241,5 +241,14 @@
   "estado": "Informativo",
   "responde": "SC",
   "situacion": "IF instruye que la SC provea a su entero cargo el software BIM y sus licencias, instalados y operativos en 2 equipos al menos 45 días antes de la presentación de los proyectos que los justifican, y acredite su adquisición formal, titularidad y vigencia; sin plazo de acreditación fijado (F111)."
+ },
+ {
+  "materia_id": "M28",
+  "materia": "Informe mensual Estado del Arte de los Usos BIM",
+  "articulo": "Art. 1.10.1.4.3",
+  "folios": "113",
+  "estado": "En revisión",
+  "responde": "IF",
+  "situacion": "SC entrega en forma física y digital el Informe N° 1 del Estado del Arte de los Usos BIM, período noviembre de 2026 (carta DCOQ-CSA-IFC-L-0016); la IF dispone de 15 días para su revisión, hasta el 21/12/2026 (F113)."
  }
 ]
