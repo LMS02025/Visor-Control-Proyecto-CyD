@@ -1806,5 +1806,21 @@
   "refs": "92",
   "adjuntos": 1,
   "enlace": "https://drive.google.com/file/d/1MiEmubQP6-TBhqvW46ZDJK19ObabtBhI/view"
+ },
+ {
+  "folio": 114,
+  "fecha": "2026-12-11",
+  "hora": "14:43",
+  "emisor": "SC",
+  "por": "Angel Achau",
+  "para": "Lorena Araya",
+  "tipo": "Entrega Información",
+  "prioridad": "Alta",
+  "materia_id": "M09",
+  "materia": "Ingeniería de detalle Fase 1 Rev. A: criterios y bases de diseño",
+  "asunto": "Art. 1.10.1.2 Proyecto de Ingeniería de Detalles - Fase 1, versión B, Criterios y Bases de Diseño USCI's N°1-2-3-4-6-7",
+  "refs": "102;68;58;67",
+  "adjuntos": 5,
+  "enlace": "https://drive.google.com/file/d/1rGDIpq5XRYwV-w1P9oOWJ1tsk9CcLyQK/view"
  }
 ]

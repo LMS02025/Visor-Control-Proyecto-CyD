@@ -75,10 +75,10 @@
   "materia_id": "M09",
   "materia": "Ingeniería de detalle Fase 1 Rev. A: criterios y bases de diseño",
   "articulo": "Art. 1.10.1.2",
-  "folios": "67;68;97;102;109",
-  "estado": "Observado",
-  "responde": "SC",
-  "situacion": "IF remite observaciones a los Criterios y Bases de Diseño Rev. A de USCI 4 y USCIs 1-2-3-6-7 (F102) y de USCI 8, Ingeniería Línea Eléctrica, incluida la componente ambiental (F109), en planillas Excel por especialidad; la SC debe responder la totalidad conforme al Art. 1.10.1.2.1, sin plazo fijado expresamente por la IF (F109)."
+  "folios": "67;68;97;102;109;114",
+  "estado": "En revisión",
+  "responde": "IF",
+  "situacion": "SC presenta la versión B de los Criterios y Bases de Diseño de USCIs 1-2-3, 4 y 6-7, con minutas de respuesta a las observaciones de F102, carta DCOQ-CSA-IFC-L-0017 y declaración jurada del Art. 1.10.1.2 (F114); pende el pronunciamiento de la IF conforme al Art. 1.10.1.2.1. Las observaciones a USCI 8 (F109) siguen sin respuesta de la SC."
  },
  {
   "materia_id": "M10",
