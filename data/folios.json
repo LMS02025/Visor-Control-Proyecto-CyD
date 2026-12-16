@@ -1822,5 +1822,21 @@
   "refs": "102;68;58;67",
   "adjuntos": 5,
   "enlace": "https://drive.google.com/file/d/1rGDIpq5XRYwV-w1P9oOWJ1tsk9CcLyQK/view"
+ },
+ {
+  "folio": 115,
+  "fecha": "2026-12-15",
+  "hora": "17:51",
+  "emisor": "SC",
+  "por": "Angel Achau",
+  "para": "Lorena Araya",
+  "tipo": "Entrega Información",
+  "prioridad": "Baja",
+  "materia_id": "M23",
+  "materia": "Información periódica y estados financieros",
+  "asunto": "Art. 1.15.5.3 Información a Entregar Durante la Etapa de Construcción - Noviembre 2026",
+  "refs": "98",
+  "adjuntos": 2,
+  "enlace": "https://drive.google.com/file/d/1y2Wh5SUFMhc3fUfqiBnrZAF0BVMlL2CG/view"
  }
 ]
