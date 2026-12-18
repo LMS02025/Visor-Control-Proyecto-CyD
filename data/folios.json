@@ -1854,5 +1854,21 @@
   "refs": "106",
   "adjuntos": 16,
   "enlace": "https://drive.google.com/file/d/194R22PjDWhwgf-S84kxjWq8szbMuS0lh/view"
+ },
+ {
+  "folio": 117,
+  "fecha": "2026-12-17",
+  "hora": "16:18",
+  "emisor": "SC",
+  "por": "Angel Achau",
+  "para": "Lorena Araya",
+  "tipo": "Entrega Información",
+  "prioridad": "Alta",
+  "materia_id": "M06",
+  "materia": "Gerente General y Gerente Técnico",
+  "asunto": "Art. 1.7.11 - Informa Reemplazo y envía antecedentes de nuevo Gerente General para aprobación",
+  "refs": "10",
+  "adjuntos": 3,
+  "enlace": "https://drive.google.com/file/d/1mwX7tL2iu4uqZX0L2fRBwMfthgqwOHIi/view"
  }
 ]
