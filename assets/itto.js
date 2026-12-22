@@ -25,26 +25,30 @@
   if (!sec) return;
 
   /* ---------- Pestañas ---------- */
-  const tabs = { libro: $('#tab-libro'), itto: $('#tab-itto') };
-  const paneles = { libro: $('#vistas'), itto: sec };
+  const tabs = { libro: $('#tab-libro'), itto: $('#tab-itto'), jefatura: $('#tab-jefatura') };
+  const paneles = { libro: $('#vistas'), itto: sec, jefatura: $('#jefatura') };
+  const deHash = () => (location.hash.startsWith('#itto') ? 'itto' : location.hash === '#jefatura' ? 'jefatura' : null);
   function abre(t, foco) {
     Object.keys(tabs).forEach((k) => {
       const on = k === t;
       tabs[k].setAttribute('aria-selected', String(on)); tabs[k].tabIndex = on ? 0 : -1; paneles[k].hidden = !on;
     });
-    document.body.classList.toggle('tab-itto', t === 'itto');
+    document.body.classList.toggle('tab-itto', t !== 'libro');
     guarda(K_TAB, t);
     if (t === 'itto' && !location.hash.startsWith('#itto')) history.replaceState(null, '', '#itto');
+    if (t === 'jefatura' && location.hash !== '#jefatura') history.replaceState(null, '', '#jefatura');
     if (t === 'libro' && location.hash) history.replaceState(null, '', location.pathname + location.search);
     if (t === 'itto') { carga(); arrancaCiclo(); } else paraCiclo();
+    if (t === 'jefatura') window.Jefatura.abre();
     if (foco) tabs[t].focus();
   }
   Object.keys(tabs).forEach((k) => tabs[k].addEventListener('click', () => abre(k)));
   $('.pestanas').addEventListener('keydown', (e) => {
     if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-    e.preventDefault(); abre(tabs.itto.getAttribute('aria-selected') === 'true' ? 'libro' : 'itto', true);
+    e.preventDefault(); const ks = Object.keys(tabs), i = ks.findIndex((k) => tabs[k].getAttribute('aria-selected') === 'true');
+    abre(ks[(i + (e.key === 'ArrowRight' ? 1 : ks.length - 1)) % ks.length], true);
   });
-  window.addEventListener('hashchange', () => abre(location.hash === '#itto' ? 'itto' : 'libro'));
+  window.addEventListener('hashchange', () => abre(deHash() || 'libro'));
 
   /* ---------- Datos ---------- */
   let MAT = {}, FOL = {};
@@ -246,5 +250,5 @@
   function paraCiclo() { if (timerCiclo) clearInterval(timerCiclo); timerCiclo = null; }
 
   /* Estado inicial: hash o última pestaña usada */
-  abre(location.hash.startsWith('#itto') ? 'itto' : (lee(K_TAB) === 'itto' ? 'itto' : 'libro'));
+  abre(deHash() || (tabs[lee(K_TAB)] ? lee(K_TAB) : 'libro'));
 })();

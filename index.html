@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="assets/style.css">
 <link rel="stylesheet" href="assets/itto.css">
 <link rel="stylesheet" href="assets/temas.css">
+<link rel="stylesheet" href="assets/jefatura.css">
 </head>
 <body>
 <div class="app">
@@ -82,12 +83,11 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="9" width="5" height="6" rx="1.4"/><rect x="9.5" y="9" width="5" height="6" rx="1.4"/><rect x="16.5" y="9" width="5" height="6" rx="1.4"/><path d="M7.5 12h2M14.5 12h2M12 15v3.5H5V15"/></svg>
       Metodología ITTO
     </button>
+    <button type="button" role="tab" id="tab-jefatura" aria-controls="jefatura" aria-selected="false" tabindex="-1">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4.5" width="16" height="15.5" rx="2.5"/><path d="M7.5 9.5l1.4 1.4 2.3-2.6M7.5 15l1.4 1.4 2.3-2.6M14 10h3M14 15.5h3"/></svg>
+      Jefatura de Asesoría
+    </button>
   </nav>
-  <a class="pestana-ext" href="https://claude.ai/artifact/6jcHniCVtZEyWEm2pczhv6" target="_blank" rel="noopener" title="Abre en claude.ai el seguimiento de instrucciones y respuestas (acceso privado)">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4.5" width="16" height="15.5" rx="2.5"/><path d="M7.5 9.5l1.4 1.4 2.3-2.6M7.5 15l1.4 1.4 2.3-2.6M14 10h3M14 15.5h3"/></svg>
-    Jefatura de Asesoría
-    <svg class="sale" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h9v9M18 6L7 17"/></svg>
-  </a>
   </div>
 
   <main id="vistas">
@@ -171,6 +171,8 @@
     <p class="itto-fuente" id="itto-fuente"></p>
   </section>
 
+  <section id="jefatura" class="jef" role="tabpanel" aria-labelledby="tab-jefatura" hidden></section>
+
   <footer class="foot">
     Fuente: carpeta A_LIBRO_CONSTRUCCION en Google Drive (PDF del Sistema de Gestión de Contratos), sincronizada con este repositorio. La materia y el estado de cada folio se asignaron por lectura del asunto, sus referencias y el pronunciamiento; los folios nuevos heredan la materia del folio que citan y quedan marcados para revisión. Plazos de respuesta según las BALI (versión refundida 21-11-2025), en días corridos salvo indicación de días hábiles, con prórroga al día hábil siguiente cuando vencen en día inhábil (art. 1.2.2 vi). El plazo efectivo puede diferir si la IF fija uno menor en el folio respectivo.
   </footer>
@@ -182,6 +184,7 @@
 <script src="assets/app.js"></script>
 <script src="assets/fondos.js"></script>
 <script src="assets/tema.js"></script>
+<script src="assets/jefatura.js"></script>
 <script src="assets/itto.js"></script>
 </body>
 </html>

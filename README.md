@@ -8,13 +8,13 @@ El visor consolida los folios intercambiados entre la Sociedad Concesionaria Des
 
 | Elemento | Descripción |
 |---|---|
-| **Pestañas** | Bajo el encabezado, *Libro de Obra* (panel principal) y *Metodología ITTO*. La pestaña elegida se recuerda en el navegador y `#itto` abre directamente la segunda. |
+| **Pestañas** | Bajo el encabezado, *Libro de Obra* (panel principal), *Metodología ITTO* y *Jefatura de Asesoría*. La pestaña elegida se recuerda en el navegador y `#itto` abre directamente la segunda. |
 | **Metodología ITTO** | Cadena de los Proyectos de Ingeniería de Detalle con notación PMI: etapas del pipeline (procesos ITTO), conectores salida → entrada, **aprobaciones manuales de la IF** (puertas circulares con ✓, ! o pausa según el estado) y **carril de control de la IF** con las revisiones y controles de la IF. Los eslabones se clasifican por área de enfoque y dominio de desempeño del PMBOK® 8.ª ed. y citan su proceso de referencia (numeración de la 6.ª ed.). Cada eslabón muestra su estado real según el Libro de Obra; su ficha agrega criterio de aceptación, situación, folios, antecedentes habilitantes y responsables, plazos y multas de las BALI. Incluye el ciclo de revisión del art. 1.10.1.2.1, indicador de avance, leyenda de notación y filtro por área de enfoque. `#itto/<id>` abre un eslabón concreto. |
 | **Visualizar** | Menú de vistas: panel completo, acciones pendientes, estado de materias, registro de folios y modo presentación (rotación automática cada 12 s). |
 | **Especialidad** | Botón propio, separado de Visualizar, que filtra indicadores, tablas y registro por la especialidad de la Asesoría según el TDR AIF. Con un filtro activo, el botón cambia de color y muestra la especialidad elegida. |
 | **Profundidad** | Los indicadores y los botones se inclinan en 3D según la posición del cursor y se hunden al pulsarlos. Las opciones del menú Visualizar sobresalen levemente al recorrerlas. Se desactiva si el sistema pide reducir el movimiento. |
 | **Modo documentación** | Abre en claude.ai el panel documental de la carpeta `DOCUMENTACION`, con árbol, búsqueda y filtros. |
-| **Jefatura de Asesoría** | Acceso contiguo a las pestañas. Abre en claude.ai la ventana privada de seguimiento de instrucciones, convocatorias y respuestas del Jefe de Asesoría (responsable, plazo, estado y correos nuevos de Gmail). El contenido no se copia en este repositorio, porque es público. |
+| **Jefatura de Asesoría** | Tercera pestaña (`#jefatura`). Muestra el seguimiento de instrucciones, convocatorias y respuestas del Jefe de Asesoría, con responsable, plazo, estado, indicadores y filtros. Como el repositorio es público, el registro se guarda **cifrado** y se descifra en el navegador con una clave de acceso. Es una copia de lectura; la edición y la revisión de Gmail se hacen en claude.ai. |
 | **Actualizar** | Vuelve a leer `data/*.json`, recalcula los indicadores y anuncia con aviso visual y sonoro los folios nuevos. |
 | **Barra de actualización** | Ciclo diario de lunes a viernes, con cuenta regresiva hasta las 08:00 (hora de Chile); en pausa sábado y domingo. Cada apertura o recarga trae los datos vigentes. |
 | **Tema** | Un toque en el botón **Tema** cambia al tema siguiente (Mayús + clic, al anterior); la flecha contigua abre la lista completa. Cada tema cambia todos los colores de la aplicación y su base clara u oscura. Temas claros: Institucional, Claro, HMI verde, Arena, Salvia, Pizarra, Niebla y Arcilla. Temas oscuros: Oscuro, Analizador oscuro, Azul marino y Grafito. Claro, HMI verde, Arena, Oscuro, Analizador oscuro, Azul marino y Grafito replican los temas de la Calculadora (CalculadoraV1). La elección se recuerda en el navegador. |
@@ -29,6 +29,10 @@ index.html                  Visor (HTML + CSS + JS, sin dependencias de red)
 assets/style.css, app.js    Estilos y lógica
 assets/profundidad.js       Efecto de profundidad 3D en indicadores y botones
 assets/itto.css, itto.js    Pestañas y pestaña Metodología ITTO (cadena tipo pipeline, estado real, ficha, ciclo de revisión)
+assets/jefatura.css, .js     Botones con volumen y pestaña Jefatura de Asesoría
+data/jefatura.enc.json      Registro de Jefatura cifrado (AES-256-GCM)
+data/jefatura.clave.json    Llave pública y llave privada protegida por la clave de acceso
+scripts/cifrar_jefatura.py  Cifrado del registro; no subir la clave ni el registro sin cifrar
 assets/modo.js, tema.js     Aplicación temprana del tema guardado y menú Tema
 assets/temas.css            Definición de los doce temas de color (claros y oscuros) y del fondo de hoja
 explorador/index.html       Explorador documental (código fuente, sin identificadores de Drive)
