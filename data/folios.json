@@ -1870,5 +1870,53 @@
   "refs": "10",
   "adjuntos": 3,
   "enlace": "https://drive.google.com/file/d/1mwX7tL2iu4uqZX0L2fRBwMfthgqwOHIi/view"
+ },
+ {
+  "folio": 118,
+  "fecha": "2026-12-18",
+  "hora": "18:17",
+  "emisor": "IF",
+  "por": "Lorena Araya",
+  "para": "Angel Achau",
+  "tipo": "Entrega Información",
+  "prioridad": "Media",
+  "materia_id": "M28",
+  "materia": "Informe mensual Estado del Arte de los Usos BIM",
+  "asunto": "Responde por presentación Informe N°1; \"Estado de Arte de los Usos BIM\" (Noviembre 2026; Versión A)",
+  "refs": "113;92;89",
+  "adjuntos": 1,
+  "enlace": "https://drive.google.com/file/d/1r06O_t3Xi5S_xniYRCz1PLmaEQqLKWhm/view"
+ },
+ {
+  "folio": 119,
+  "fecha": "2026-12-18",
+  "hora": "18:23",
+  "emisor": "IF",
+  "por": "Lorena Araya",
+  "para": "Angel Achau",
+  "tipo": "Notificación",
+  "prioridad": "Media",
+  "materia_id": "M24",
+  "materia": "Pagos y aspectos tributarios",
+  "asunto": "RE: Art. 1.12.4 i) Aspectos Tributarios - Servicio de Construcción - periodo cuatrimestral abril 2026 a julio 2026",
+  "refs": "46",
+  "adjuntos": 0,
+  "enlace": "https://drive.google.com/file/d/1TsS5l0PjCHbzrSpoGZTWhYDP7yQy_Ft2/view"
+ },
+ {
+  "folio": 120,
+  "fecha": "2026-12-21",
+  "hora": "14:01",
+  "emisor": "SC",
+  "por": "Angel Achau",
+  "para": "Lorena Araya",
+  "tipo": "Entrega Información",
+  "prioridad": "Alta",
+  "materia_id": "M17",
+  "materia": "Modificación de oferta técnica: captación y descarga marítimas",
+  "asunto": "RE: Respuesta a folio LOD N° 64 - Art. 1.9.1.2.1",
+  "refs": "100;64;28",
+  "adjuntos": 1,
+  "enlace": "https://drive.google.com/file/d/174xR5yIRHopEGeYXhM7QPTLpbIDwHiub/view"
  }
 ]

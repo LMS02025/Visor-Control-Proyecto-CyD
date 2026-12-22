@@ -147,10 +147,10 @@
   "materia_id": "M17",
   "materia": "Modificación de oferta técnica: captación y descarga marítimas",
   "articulo": "Art. 1.9.1.2.1",
-  "folios": "28;64;100",
+  "folios": "28;64;100;120",
   "estado": "En revisión",
   "responde": "IF",
-  "situacion": "SC responde F64 sosteniendo que la microtunelación es un cambio de metodología constructiva y no una modificación de contrato; informa que desarrolla los antecedentes para su incorporación en la Adenda N° 2 del EIA y ofrece mesas técnicas con SEA y MOP. Pendiente pronunciamiento de la IF (F100)."
+  "situacion": "SC acompaña el informe DCOQ-CSA-A0-OMA-IN-001 para acreditar que el cambio de zanja abierta a microtunelación no afecta negativamente los plazos de tramitación del EIA de la PDAM (incorporación en la Adenda Complementaria; respuestas al MOP el 05/03/2027, con 117 días de margen sobre la suspensión vigente al 30/06/2027) y solicita el pronunciamiento de la IF a más tardar el 24/12/2026 (F120)."
  },
  {
   "materia_id": "M18",
@@ -210,10 +210,10 @@
   "materia_id": "M24",
   "materia": "Pagos y aspectos tributarios",
   "articulo": "Arts. 1.12.1.1 / 1.12.4 / 1.12.6",
-  "folios": "16;46;72",
-  "estado": "Informativo",
-  "responde": "—",
-  "situacion": "Primer pago adm. y control UF 30.000 (F16); base IVA abr–jul (F46); relación de pagos 2027 (F72)."
+  "folios": "16;46;72;119",
+  "estado": "En revisión",
+  "responde": "IF",
+  "situacion": "IF informa que los antecedentes del costo de construcción y base imponible del IVA del cuatrimestre abril–julio 2026 (F46) se consideraron completos y fueron remitidos al Departamento de Presupuesto y Control Tributario de la DGC (Res. Ex. DGC N° 3343/2024); se pronunciará conforme al Art. 1.12.4 i) una vez emitido el Informe de Construcción (F119). Relación de pagos 2027 (F72); primer pago adm. y control UF 30.000 (F16)."
  },
  {
   "materia_id": "M25",
@@ -246,9 +246,9 @@
   "materia_id": "M28",
   "materia": "Informe mensual Estado del Arte de los Usos BIM",
   "articulo": "Art. 1.10.1.4.3",
-  "folios": "113",
-  "estado": "En revisión",
-  "responde": "IF",
-  "situacion": "SC entrega en forma física y digital el Informe N° 1 del Estado del Arte de los Usos BIM, período noviembre de 2026 (carta DCOQ-CSA-IFC-L-0016); la IF dispone de 15 días para su revisión, hasta el 21/12/2026 (F113)."
+  "folios": "113;118",
+  "estado": "Observado",
+  "responde": "SC",
+  "situacion": "IF observa el Informe N° 1 del Estado del Arte de los Usos BIM (noviembre 2026, versión A) mediante planilla de observaciones de la Unidad Técnica de la AIF y solicita precisar el estado geométrico y de información de los modelos y su correspondencia con las BALI y el PEB; la SC debe remitir la versión actualizada conforme al Art. 1.10.1.4.3 (F118)."
  }
 ]
