@@ -1918,5 +1918,21 @@
   "refs": "100;64;28",
   "adjuntos": 1,
   "enlace": "https://drive.google.com/file/d/174xR5yIRHopEGeYXhM7QPTLpbIDwHiub/view"
+ },
+ {
+  "folio": 121,
+  "fecha": "2026-12-22",
+  "hora": "16:34",
+  "emisor": "SC",
+  "por": "Angel Achau",
+  "para": "Lorena Araya",
+  "tipo": "Entrega Información",
+  "prioridad": "Alta",
+  "materia_id": "M09",
+  "materia": "Ingeniería de detalle Fase 1 Rev. A: criterios y bases de diseño",
+  "asunto": "Remite Criterios y Bases de Diseño Fase 1 (Rev B) USCI N°8, Ingeniería Línea Eléctrica.",
+  "refs": "109",
+  "adjuntos": 9,
+  "enlace": "https://drive.google.com/file/d/1Oez0UMCX6rUFajsHl8mG6oEL26PdZTlv/view"
  }
 ]
