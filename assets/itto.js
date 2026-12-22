@@ -68,8 +68,8 @@
     }
     pinta();
   }
-  /* El botón Actualizar del encabezado también refresca el estado de los eslabones */
-  $('#btn-act')?.addEventListener('click', () => { if (!D) return; setTimeout(async () => { await leeLibro(); pintaEstados(); pintaDetalle(); }, 1200); });
+  /* Cada actualización, manual o automática, también refresca los eslabones y el registro de Jefatura */
+  document.addEventListener('visor:actualizado', async () => { window.Jefatura.refresca(); if (!D) return; await leeLibro(); pintaEstados(); pintaDetalle(); });
 
   /* ---------- Estado real según el Libro de Obra ---------- */
   const fmt = (iso) => (iso ? iso.split('-').reverse().join('-') : '—');

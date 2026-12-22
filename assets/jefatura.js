@@ -30,15 +30,15 @@
     const r = await json('data/jefatura.enc.json');
     const s = await crypto.subtle.importKey('raw', await crypto.subtle.decrypt({ name: 'RSA-OAEP' }, k, bin(r.k)), 'AES-GCM', false, ['decrypt']);
     const z = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bin(r.iv) }, s, bin(r.d));
-    return new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+    return new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'))).json().then((j) => ({ ...j, corte: r.corte, revisado: r.revisado, huella: r.huella }));
   }
 
-  let D = null, kpi = '', enCurso = false;
+  let D = null, K = null, kpi = '', enCurso = false;
   function pideClave(aviso) {
     const i = h('input', { type: 'password', autocomplete: 'current-password', 'aria-label': 'Clave de acceso', placeholder: 'XXXX-XXXX-XXXX-XXXX-XXXX', required: '' });
     const rec = h('input', { type: 'checkbox' }), err = h('p', { class: 'jef-err', role: 'alert' }, aviso || ''), b = h('button', { class: 'tecla llena' }, 'Abrir registro');
     const f = h('form', { class: 'card jef-llave', onsubmit: async (e) => { e.preventDefault(); b.disabled = true; b.textContent = 'Abriendo…'; err.textContent = '';
-      try { const k = await llave(i.value); D = await abreDatos(k); if (rec.checked) await recuerda(k); pinta(); } catch (x) {
+      try { const k = await llave(i.value); D = await abreDatos(k); K = k; if (rec.checked) await recuerda(k); pinta(); } catch (x) {
         err.textContent = x.message === 'clave' ? 'La clave no es correcta. Revísela e intente de nuevo.' : 'No se pudo leer el registro. Revise la conexión e intente de nuevo.'; b.disabled = false; b.textContent = 'Abrir registro'; } } },
     h('h2', {}, 'Instrucciones de Jefatura de Asesoría'), h('p', { class: 'hint' }, 'El registro contiene correos internos de la Asesoría y está cifrado. Ingrese la clave de acceso para verlo.'),
     h('div', { class: 'campo' }, i, b), h('label', { class: 'rec' }, rec, 'Recordar en este equipo'), err);
@@ -61,6 +61,7 @@
         /^https:\/\//.test(x.url || '') ? h('p', {}, h('a', { href: x.url, target: '_blank', rel: 'noopener' }, 'Abrir correo en Gmail')) : null)); };
     return el;
   }
+  let filtros = null;
   function pinta() {
     const op = (l) => [h('option', { value: '' }, 'Todos'), ...l.map((o) => h('option', {}, o))], uni = (f) => [...new Set(D.items.flatMap(f))].filter(Boolean).sort((a, b) => a.localeCompare(b, 'es'));
     const q = h('input', { type: 'search', placeholder: 'Materia, folio, texto…' }), t = h('select', {}, ...op(uni((x) => x.tipo))), r = h('select', {}, ...op(uni((x) => x.responsables || []))), e = h('select', {}, ...op(['Pendiente', 'Parcial', 'Respondida', 'Cerrada', 'Informativa']));
@@ -72,16 +73,18 @@
         .sort((x, y) => abierta(y) - abierta(x) || (abierta(x) ? (x.plazo || '9').localeCompare(y.plazo || '9') : 0) || y.fecha.localeCompare(x.fecha));
       li.replaceChildren(...l.map(fila)); n.textContent = l.length ? `${l.length} de ${D.items.length} registros` : 'Ningún registro cumple los filtros.';
     };
-    [q, t, r, e].forEach((x) => { x.oninput = lista; });
+    const cs = [q, t, r, e]; if (filtros) cs.forEach((x, i) => { x.value = filtros[i]; if (x.selectedIndex < 0) x.value = ''; });
+    cs.forEach((x) => { x.oninput = () => { filtros = cs.map((c) => c.value); lista(); }; });
     sec.replaceChildren(
-      h('div', { class: 'card jef-cab' }, h('div', {}, h('h2', {}, 'Instrucciones de Jefatura de Asesoría'), h('p', { class: 'hint' }, `Instrucciones, convocatorias y respuestas del Jefe de Asesoría, con responsable, plazo y estado. Copia al ${ft(D.corte)}.`)),
-        h('div', { class: 'jef-acc' }, h('a', { class: 'tecla', href: EDITA, target: '_blank', rel: 'noopener' }, 'Editar en claude.ai'), h('button', { type: 'button', class: 'tecla', onclick: async () => { await olvida(); D = null; kpi = ''; pideClave(); } }, 'Bloquear'))),
+      h('div', { class: 'card jef-cab' }, h('div', {}, h('h2', {}, 'Instrucciones de Jefatura de Asesoría'), h('p', { class: 'hint' }, `Instrucciones, convocatorias y respuestas del Jefe de Asesoría, con responsable, plazo y estado. Se actualiza cada hora, de lunes a viernes. Último cambio: ${ft(D.corte)}.`)),
+        h('div', { class: 'jef-acc' }, h('a', { class: 'tecla', href: EDITA, target: '_blank', rel: 'noopener' }, 'Editar en claude.ai'), h('button', { type: 'button', class: 'tecla', onclick: async () => { await olvida(); D = K = null; kpi = ''; pideClave(); } }, 'Bloquear'))),
       kp, h('div', { class: 'card' }, h('div', { class: 'jef-fil' }, h('label', {}, 'Buscar', q), h('label', {}, 'Tipo', t), h('label', {}, 'Responsable', r), h('label', {}, 'Estado', e))), n, li,
       h('p', { class: 'jef-pie' }, '«Pendiente» significa que no consta respuesta en el buzón del Jefe de Proyectos; no acredita incumplimiento. Los plazos son los fijados por el Jefe de Asesoría, no plazos contractuales de las BALI.'));
     lista();
   }
   window.Jefatura = { async abre() {
     if (D || enCurso || sec.firstChild) return; enCurso = true;
-    const k = await recordada(); if (k) { try { D = await abreDatos(k); pinta(); } catch (e) { pideClave(e.message === 'red' ? 'No se pudo leer el registro. Revise la conexión.' : 'La clave cambió. Ingrésela otra vez.'); } } else pideClave();
-    enCurso = false; } };
+    const k = await recordada(); if (k) { try { D = await abreDatos(k); K = k; pinta(); } catch (e) { pideClave(e.message === 'red' ? 'No se pudo leer el registro. Revise la conexión.' : 'La clave cambió. Ingrésela otra vez.'); } } else pideClave();
+    enCurso = false; },
+    async refresca() { if (!D || !K) return; try { const n = await abreDatos(K); if (!D || n.huella === D.huella) return; D = n; pinta(); } catch (e) { /* se mantiene la última copia */ } } };
 })();

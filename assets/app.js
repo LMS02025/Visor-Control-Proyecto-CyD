@@ -1,9 +1,9 @@
 /* Visor Control Proyecto CyD — Libro de Obra Digital (Construcción) */
 (() => {
   'use strict';
-  /* Calendario: la sincronización con Drive corre de lunes a viernes a las 07:43 (America/Santiago);
-     el visor se recarga solo a las 08:00 de esos días y queda en pausa sábado y domingo. */
-  const TZ = 'America/Santiago', SYNC_HM = [7, 43], ACT_HM = [8, 0];
+  /* Calendario: la sincronización corre cada hora de lunes a viernes, de 07:55 a 18:55 (America/Santiago), y el registro
+     de Jefatura diez minutos después; el visor se recarga solo al minuto 20, de 08:20 a 19:20, y queda en pausa sábado y domingo. */
+  const TZ = 'America/Santiago', SYNC_HM = [7, 55], ACT_MIN = 20, ACT_HORAS = Array.from({ length: 12 }, (_, i) => 8 + i);
   const partesTZ = (t) => { const o = {}; new Intl.DateTimeFormat('en-US', { timeZone: TZ, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric', weekday: 'short' }).formatToParts(new Date(t)).forEach((x) => { o[x.type] = x.value; }); return o; };
   const desfaseTZ = (t) => { const p = partesTZ(t); return Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute, +p.second) - Math.floor(t / 1000) * 1000; };
   const instanteTZ = (y, mo, d, h, mi) => { const g = Date.UTC(y, mo - 1, d, h, mi); return g - desfaseTZ(g - desfaseTZ(g)); };
@@ -13,10 +13,11 @@
     for (let k = 0; k <= 8; k++) {
       const base = Date.UTC(+p.year, +p.month - 1, +p.day + dir * k), d = new Date(base);
       const t = instanteTZ(d.getUTCFullYear(), d.getUTCMonth() + 1, d.getUTCDate(), hm[0], hm[1]);
-      if (habilSem(t + 6 * 36e5) && (dir > 0 ? t > desde : t <= desde)) return t;
+      if (habilSem(t) && (dir > 0 ? t > desde : t <= desde)) return t;
     }
     return desde + dir * 864e5;
   };
+  const recarga = (desde, dir) => Math[dir > 0 ? 'min' : 'max'](...ACT_HORAS.map((h) => hito(desde, [h, ACT_MIN], dir)));
   const ROTACION_MS = 12 * 1000;              // modo presentación: cambio de vista
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -272,12 +273,13 @@
       const sync = meta.sincronizado ? ` · Drive sincronizado ${new Date(meta.sincronizado).toLocaleString('es-CL', { timeZone: 'America/Santiago' })}` : ' · Sincronización con Drive no ejecutada';
       est.textContent = `Última actualización: ${ahora}${sync}${desfasado ? ' · ATENCIÓN: registro posiblemente desfasado respecto del Libro de Obra' : ''}`;
       est.classList.toggle('desfase', desfasado);
+      if (origen !== 'inicio') document.dispatchEvent(new Event('visor:actualizado'));
       if (state.nuevos.size) { toast(`${state.nuevos.size} folio(s) nuevo(s): ${[...state.nuevos].map((n) => 'F' + n).join(', ')}`); play('nuevo'); }
       else if (origen !== 'inicio') { toast('Contenido actualizado · sin folios nuevos'); play('ok'); }
     } catch (e) {
       $('#estado-sync').textContent = `No se pudo actualizar (${e.message}). Se mantiene la última información.`; play('error');
     } finally {
-      btn.classList.remove('spin'); state.loading = false; state.prev = hito(Date.now(), ACT_HM, -1); state.next = hito(Date.now(), ACT_HM, 1);
+      btn.classList.remove('spin'); state.loading = false; state.prev = recarga(Date.now(), -1); state.next = recarga(Date.now(), 1);
     }
   }
 
@@ -289,8 +291,8 @@
     const d = Math.floor(rest / 864e5), h = Math.floor((rest % 864e5) / 36e5), m = Math.floor((rest % 36e5) / 6e4);
     const pausa = !habilSem(ahora);
     $('#cuenta').textContent = pausa
-      ? `Actualización automática en pausa (sábado y domingo) · se reanuda el lunes a las 08:00, en ${d} d ${h} h ${m} min`
-      : `Próxima actualización automática en ${d ? d + ' d ' : ''}${h} h ${m} min (lunes a viernes, 08:00)`;
+      ? `Actualización automática en pausa (sábado y domingo) · se reanuda el lunes a las 08:20, en ${d} d ${h} h ${m} min`
+      : `Próxima actualización automática en ${d ? d + ' d ' : ''}${h} h ${m} min (cada hora, lunes a viernes, de 08:20 a 19:20)`;
     if (rest === 0 && !state.loading) actualizar('auto');
   }, 1000);
 

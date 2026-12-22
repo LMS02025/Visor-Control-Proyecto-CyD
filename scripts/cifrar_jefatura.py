@@ -6,12 +6,15 @@ El repositorio es público: aquí solo se guarda texto cifrado. Nunca suba la cl
   cifrar_jefatura.py claves          genera el par de llaves; muestra la clave de acceso UNA vez (no se guarda)
   cifrar_jefatura.py datos ARCHIVO   cifra el registro con la llave pública (no requiere la clave)
 
+Si el registro no cambió, «datos» solo reescribe el archivo una vez al día (testigo de revisión).
+
 ARCHIVO: JSON con una lista de registros, o un registro {id, data} por línea.
 Esquema: AES-256-GCM para el contenido, RSA-OAEP 3072 para la llave de sesión y PBKDF2-SHA256
 (600.000 iteraciones) + AES-256-GCM para proteger la llave privada con la clave de acceso.
 """
-import base64, datetime, gzip, json, os, secrets, sys
+import base64, datetime, gzip, hashlib, json, os, secrets, sys
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from cryptography.hazmat.primitives import hashes, serialization as ser
 from cryptography.hazmat.primitives.asymmetric import padding, rsa
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
@@ -39,12 +42,22 @@ def datos(ruta):
     t = Path(ruta).read_text()
     filas = json.loads(t) if t.lstrip().startswith('[') else [json.loads(l) for l in t.splitlines() if l.strip()]
     regs = [{'id': f['id'], **{c: (f.get('data') or f).get(c) for c in CAMPOS}} for f in filas]
-    cuerpo = gzip.compress(json.dumps({'corte': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'items': regs}, ensure_ascii=False).encode())
+    if not regs: sys.exit('El archivo no contiene registros; no se modifica la copia.')
+    regs.sort(key=lambda r: r['id'])
+    ahora = datetime.datetime.now(datetime.timezone.utc)
+    dia = lambda t: t.astimezone(ZoneInfo('America/Santiago')).date()
+    huella = hashlib.sha256(json.dumps(regs, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+    ant = json.loads(REG.read_text()) if REG.exists() else {}
+    igual = ant.get('huella') == huella
+    if igual and dia(datetime.datetime.fromisoformat(ant['revisado'])) == dia(ahora):
+        return print('Sin cambios; la copia de hoy ya está registrada.')
+    corte = ant['corte'] if igual else ahora.isoformat(timespec='seconds')
+    cuerpo = gzip.compress(json.dumps({'items': regs}, ensure_ascii=False).encode())
     pub = ser.load_der_public_key(base64.b64decode(json.loads(CLAVE.read_text())['publica']))
     k, iv = AESGCM.generate_key(256), os.urandom(12)
     oaep = padding.OAEP(padding.MGF1(hashes.SHA256()), hashes.SHA256(), None)
-    REG.write_text(json.dumps({'k': b64(pub.encrypt(k, oaep)), 'iv': b64(iv), 'd': b64(AESGCM(k).encrypt(iv, cuerpo, None))}) + '\n')
-    print(f'{len(regs)} registros cifrados en {REG.name}')
+    REG.write_text(json.dumps({'corte': corte, 'revisado': ahora.isoformat(timespec='seconds'), 'huella': huella, 'k': b64(pub.encrypt(k, oaep)), 'iv': b64(iv), 'd': b64(AESGCM(k).encrypt(iv, cuerpo, None))}) + '\n')
+    print(f"{len(regs)} registros cifrados en {REG.name} ({'testigo del día' if igual else 'con cambios'})")
 
 
 if __name__ == '__main__':
