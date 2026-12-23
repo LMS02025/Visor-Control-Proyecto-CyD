@@ -39,7 +39,6 @@
     if (t === 'jefatura' && location.hash !== '#jefatura') history.replaceState(null, '', '#jefatura');
     if (t === 'libro' && location.hash) history.replaceState(null, '', location.pathname + location.search);
     if (t === 'itto') { carga(); arrancaCiclo(); } else paraCiclo();
-    if (t === 'jefatura') window.Jefatura.abre();
     if (foco) tabs[t].focus();
   }
   Object.keys(tabs).forEach((k) => tabs[k].addEventListener('click', () => abre(k)));
@@ -68,8 +67,8 @@
     }
     pinta();
   }
-  /* Cada actualización, manual o automática, también refresca los eslabones y el registro de Jefatura */
-  document.addEventListener('visor:actualizado', async () => { window.Jefatura.refresca(); if (!D) return; await leeLibro(); pintaEstados(); pintaDetalle(); });
+  /* Cada actualización, manual o automática, también refresca los eslabones */
+  document.addEventListener('visor:actualizado', async () => { if (!D) return; await leeLibro(); pintaEstados(); pintaDetalle(); });
 
   /* ---------- Estado real según el Libro de Obra ---------- */
   const fmt = (iso) => (iso ? iso.split('-').reverse().join('-') : '—');

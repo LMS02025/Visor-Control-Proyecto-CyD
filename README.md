@@ -14,7 +14,7 @@ El visor consolida los folios intercambiados entre la Sociedad Concesionaria Des
 | **Especialidad** | Botón propio, separado de Visualizar, que filtra indicadores, tablas y registro por la especialidad de la Asesoría según el TDR AIF. Con un filtro activo, el botón cambia de color y muestra la especialidad elegida. |
 | **Profundidad** | Los indicadores y los botones se inclinan en 3D según la posición del cursor y se hunden al pulsarlos. Las opciones del menú Visualizar sobresalen levemente al recorrerlas. Se desactiva si el sistema pide reducir el movimiento. |
 | **Modo documentación** | Abre en claude.ai el panel documental de la carpeta `DOCUMENTACION`, con árbol, búsqueda y filtros. |
-| **Jefatura de Asesoría** | Tercera pestaña (`#jefatura`). Muestra el seguimiento de instrucciones, convocatorias y respuestas del Jefe de Asesoría, con responsable, plazo, estado, indicadores y filtros. Como el repositorio es público, el registro se guarda **cifrado** y se descifra en el navegador con una clave de acceso. Es una copia de lectura que se renueva cada hora en días hábiles; la edición se hace en claude.ai. |
+| **Jefatura de Asesoría** | Tercera pestaña (`#jefatura`). Abre en una ventana nueva el registro privado de claude.ai, con la sesión de su titular. El repositorio es público: no guarda datos de ese registro. |
 | **Actualizar** | Vuelve a leer `data/*.json`, recalcula los indicadores y anuncia con aviso visual y sonoro los folios nuevos. |
 | **Barra de actualización** | Recarga de toda la aplicación cada hora, de lunes a viernes, de 08:20 a 19:20 (hora de Chile), con cuenta regresiva; en pausa sábado y domingo. Cada apertura o recarga trae los datos vigentes. |
 | **Tema** | Un toque en el botón **Tema** cambia al tema siguiente (Mayús + clic, al anterior); la flecha contigua abre la lista completa. Cada tema cambia todos los colores de la aplicación y su base clara u oscura. Temas claros: Institucional, Claro, HMI verde, Arena, Salvia, Pizarra, Niebla y Arcilla. Temas oscuros: Oscuro, Analizador oscuro, Azul marino y Grafito. Claro, HMI verde, Arena, Oscuro, Analizador oscuro, Azul marino y Grafito replican los temas de la Calculadora (CalculadoraV1). La elección se recuerda en el navegador. |
@@ -30,9 +30,6 @@ assets/style.css, app.js    Estilos y lógica
 assets/profundidad.js       Efecto de profundidad 3D en indicadores y botones
 assets/itto.css, itto.js    Pestañas y pestaña Metodología ITTO (cadena tipo pipeline, estado real, ficha, ciclo de revisión)
 assets/jefatura.css, .js     Botones con volumen y pestaña Jefatura de Asesoría
-data/jefatura.enc.json      Registro de Jefatura cifrado (AES-256-GCM)
-data/jefatura.clave.json    Llave pública y llave privada protegida por la clave de acceso
-scripts/cifrar_jefatura.py  Cifrado del registro; no subir la clave ni el registro sin cifrar
 assets/modo.js, tema.js     Aplicación temprana del tema guardado y menú Tema
 assets/temas.css            Definición de los doce temas de color (claros y oscuros) y del fondo de hoja
 explorador/index.html       Explorador documental (código fuente, sin identificadores de Drive)
@@ -83,7 +80,6 @@ El visor queda disponible en `https://<usuario>.github.io/Visor-Control-Proyecto
 **Método vigente: tarea programada de Claude, cada hora de lunes a viernes, de 07:55 a 18:55 (hora de Chile); en pausa sábado y domingo.** La tarea lee la carpeta `A_LIBRO_CONSTRUCCION` con el conector de Google Drive y detecta las carpetas `FOLIO N` posteriores al último folio cargado. Lee cada `folio-N.pdf`, clasifica el folio por materia y artículo según su contenido y fija el estado de la materia según el pronunciamiento. Luego carga el lote con `scripts/cargar_folios.py`, verifica el visor y publica en `main`; Vercel republica el sitio.
 
 - Cuando no hay folios nuevos, la primera ejecución del día registra un testigo en `data/meta.json`. El visor advierte en rojo si, pasadas 2 h desde la última ejecución programada de un día hábil, no consta ese testigo; la advertencia indica que la tarea dejó de ejecutarse. El fin de semana no genera advertencia.
-- **Jefatura de Asesoría.** Una segunda tarea corre diez minutos después (08:05 a 19:05): lee Gmail, actualiza el registro privado y renueva `data/jefatura.enc.json` con `scripts/cifrar_jefatura.py datos`. Los mensajes de commit no describen su contenido.
 - Los folios cuya clasificación sea dudosa quedan marcados *Por revisar*.
 
 **Método alternativo (inactivo): GitHub Actions + cuenta de servicio.** El flujo `sync-drive.yml` (`scripts/sync_drive.py`) solo puede ejecutarse a mano. Para reactivarlo, la cuenta dueña de la carpeta debe compartirla con una cuenta de servicio, la clave JSON debe cargarse en el secret `GDRIVE_SA_KEY` y la línea `schedule` debe descomentarse.
