@@ -1,0 +1,47 @@
+/* =====================================================================
+   Relieve 3D de los botones (toda la aplicación). Se carga al final.
+   Cada botón es una tecla con cara abombada, brillo especular superior,
+   canto inferior escalonado (más oscuro hacia abajo), sombra de contacto
+   y sombra ambiental. Al pasar el cursor sube; al pulsarlo se hunde.
+   ===================================================================== */
+:is(.toolbar .btn, .filtro-esp .btn, .pestanas [role=tab], .itto-grupos button, .det-pasos button, .jef .tecla) {
+  --alto: 6px; --luz: rgba(255,255,255,.8); --brillo: rgba(255,255,255,.5); --amb: rgba(0,0,0,.34);
+  --canto1: color-mix(in srgb, var(--canto) 88%, #fff); --canto2: var(--canto); --canto3: color-mix(in srgb, var(--canto) 78%, #000);
+  position: relative;
+  background:
+    radial-gradient(130% 80% at 50% -18%, var(--brillo), transparent 58%),
+    linear-gradient(180deg, color-mix(in srgb, #fff 26%, var(--cara)) 0%, var(--cara) 48%, color-mix(in srgb, #000 10%, var(--cara)) 100%);
+  box-shadow:
+    inset 0 1px 0 var(--luz), inset 0 -2px 1px color-mix(in srgb, #000 12%, transparent), inset 0 0 0 1px color-mix(in srgb, var(--t) 30%, transparent),
+    0 1px 0 var(--canto1), 0 2px 0 var(--canto2), 0 3px 0 var(--canto2), 0 4px 0 var(--canto3), 0 var(--alto) 0 var(--canto3),
+    0 calc(var(--alto) + 1px) 2px rgba(0,0,0,.28), 0 calc(var(--alto) + 7px) 16px -5px var(--amb);
+  transform: translateY(0);
+  transition: transform .14s cubic-bezier(.3,.7,.4,1), box-shadow .14s ease-out, filter .2s; }
+html[data-modo="noche"] :is(.toolbar .btn, .filtro-esp .btn, .pestanas [role=tab], .itto-grupos button, .det-pasos button, .jef .tecla) {
+  --luz: rgba(255,255,255,.24); --brillo: rgba(255,255,255,.16); --amb: rgba(0,0,0,.75);
+  --canto1: color-mix(in srgb, var(--canto) 80%, #fff); }
+/* Teclas llenas: brillo más marcado sobre el color del tema */
+html :is(.toolbar .btn.primary, .toolbar .btn.esp.activo, .pestanas [role=tab][aria-selected=true], .jef .tecla.llena, .jef .tecla[aria-pressed=true]) {
+  --brillo: rgba(255,255,255,.42); --luz: rgba(255,255,255,.5);
+  background:
+    radial-gradient(130% 80% at 50% -18%, var(--brillo), transparent 58%),
+    linear-gradient(180deg, color-mix(in srgb, #fff 18%, var(--t)) 0%, var(--t) 52%, color-mix(in srgb, #000 14%, var(--t)) 100%); }
+/* Al pasar el cursor: la tecla se eleva y la sombra se alarga */
+@media (hover: hover) {
+  :is(.toolbar .btn, .filtro-esp .btn, .pestanas [role=tab], .itto-grupos button, .det-pasos button, .jef .tecla):hover {
+    --alto: 8px; transform: translateY(-2px); filter: brightness(1.05) saturate(1.04); }
+}
+/* Al pulsar: se hunde hasta el canto y la cara queda en sombra interior */
+:is(.toolbar .btn, .filtro-esp .btn, .pestanas [role=tab], .itto-grupos button, .det-pasos button, .jef .tecla):active {
+  transform: translateY(5px); filter: brightness(.97); transition-duration: .06s;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,.28), inset 0 0 0 1px color-mix(in srgb, var(--t) 34%, transparent),
+    0 1px 0 var(--canto2), 0 2px 3px rgba(0,0,0,.22); }
+/* Filtros activos (áreas de enfoque): quedan hundidos */
+.itto-grupos button[aria-pressed=true] { transform: translateY(4px);
+  box-shadow: inset 0 2px 5px rgba(0,0,0,.22), inset 0 0 0 1.5px var(--gc), 0 1px 0 var(--canto2), 0 2px 3px rgba(0,0,0,.18); }
+/* Pestaña activa: además de llena, queda levemente hundida respecto de las demás */
+.pestanas [role=tab][aria-selected=true] { --alto: 4px; transform: translateY(2px); }
+:is(.toolbar .btn, .pestanas [role=tab], .jef .tecla) svg { filter: drop-shadow(0 1px 0 rgba(255,255,255,.35)); }
+html[data-modo="noche"] :is(.toolbar .btn, .pestanas [role=tab], .jef .tecla) svg { filter: drop-shadow(0 1px 0 rgba(0,0,0,.4)); }
+.toolbar { padding-bottom: 9px; } .pestanas { padding-bottom: 16px; } .jef-acc, .jef-vista, .itto-grupos, .det-pasos { padding-bottom: 9px; }
+@media (prefers-reduced-motion: reduce) { :is(.toolbar .btn, .filtro-esp .btn, .pestanas [role=tab], .itto-grupos button, .det-pasos button, .jef .tecla) { transition: none; } }
