@@ -14,7 +14,7 @@ El visor consolida los folios intercambiados entre la Sociedad Concesionaria Des
 | **Especialidad** | Botón propio, separado de Visualizar, que filtra indicadores, tablas y registro por la especialidad de la Asesoría según el TDR AIF. Con un filtro activo, el botón cambia de color y muestra la especialidad elegida. |
 | **Profundidad** | Los indicadores y los botones se inclinan en 3D según la posición del cursor y se hunden al pulsarlos. Las opciones del menú Visualizar sobresalen levemente al recorrerlas. Se desactiva si el sistema pide reducir el movimiento. |
 | **Modo documentación** | Abre en claude.ai el panel documental de la carpeta `DOCUMENTACION`, con árbol, búsqueda y filtros. |
-| **Jefatura de Asesoría** | Tercera pestaña (`#jefatura`). Abre el registro privado de claude.ai en la misma ventana, con la sesión de su titular (el botón Atrás del navegador vuelve al visor). El repositorio es público: no guarda datos de ese registro. |
+| **Jefatura de Asesoría** | Tercera pestaña (`#jefatura`). Muestra dentro del visor el registro de instrucciones, convocatorias, respuestas a la IF y gestiones del Jefe de Asesoría (`data/jefatura.json`), con indicadores por estado, filtros por estado, tipo y responsable, búsqueda, plazos con días restantes o vencidos, alertas y la secuencia de respuestas con enlace a los folios del Libro de Obra. El registro se edita en claude.ai (botón *Editar en claude.ai*, misma ventana) y la tarea horaria lo exporta con `scripts/exportar_jefatura.py`. **El contenido es público**, como el resto del visor y de este repositorio. |
 | **Actualizar** | Vuelve a leer `data/*.json`, recalcula los indicadores y anuncia con aviso visual y sonoro los folios nuevos. |
 | **Barra de actualización** | Recarga de toda la aplicación cada hora, de lunes a viernes, de 08:20 a 19:20 (hora de Chile), con cuenta regresiva; en pausa sábado y domingo. Cada apertura o recarga trae los datos vigentes. |
 | **Tema** | Un toque en el botón **Tema** cambia al tema siguiente (Mayús + clic, al anterior); la flecha contigua abre la lista completa. Cada tema cambia todos los colores de la aplicación y su base clara u oscura. Temas claros: Institucional, Claro, HMI verde, Arena, Salvia, Pizarra, Niebla y Arcilla. Temas oscuros: Oscuro, Analizador oscuro, Azul marino y Grafito. Claro, HMI verde, Arena, Oscuro, Analizador oscuro, Azul marino y Grafito replican los temas de la Calculadora (CalculadoraV1). La elección se recuerda en el navegador. |
@@ -46,6 +46,7 @@ data/especialidades.json    Especialidades según los cargos del TDR de la AIF (
 data/ds15.json              Disposiciones del D.S. MOP N° 15/2026 (adjudicación) por materia, con hitos
 data/itto.json              Eslabones ITTO de la ingeniería de detalle (BALI y PEPID), grupos PMI y ciclo de revisión
 data/pmi.json               USCI, fases y línea base del PEPID para la EDT y el cronograma
+data/jefatura.json          Registro de Jefatura de Asesoría exportado desde claude.ai (público)
 scripts/sync_drive.py       Sincronización Drive → data/
 scripts/config.json         ID de la carpeta de Drive y firmantes de cada parte
 .github/workflows/          Ejecución programada de la sincronización

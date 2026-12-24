@@ -1,0 +1,3075 @@
+{
+ "actualizado": "2026-12-24T14:15:53Z",
+ "fuente": "Registro «Instrucciones de Jefatura de Asesoría» (claude.ai), alimentado desde el correo del Jefe de Asesoría y el Libro de Obra.",
+ "registros": [
+  {
+   "id": "1a29f5ce0d1a025c",
+   "fecha": "2026-12-22T20:06:16Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°121: revisión de Criterios de Diseño y Bases de Cálculo Rev. B, USCI N°8",
+   "instruccion": "Revisar y analizar los antecedentes entregados por la SC para la USCI N°8 (línea eléctrica), identificar los aspectos relevantes y elaborar una propuesta de respuesta fundada para cada punto, incorporada en la matriz Excel. Coordina Ramón Olguín, con apoyo del resto del equipo técnico. Se pide dar prioridad a la actividad. Luis Medina va en copia.",
+   "responsables": [
+    "Ramón Olguín",
+    "Equipo técnico"
+   ],
+   "plazo": "2027-01-08",
+   "plazoTxt": "viernes 08-01-2027",
+   "estado": "Pendiente",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a29f5ce0d1a025c",
+   "respuestas": []
+  },
+  {
+   "id": "1a29d831bccaad4b",
+   "fecha": "2026-12-22T11:29:04Z",
+   "tipo": "Convocatoria",
+   "materia": "Reunión: estado de revisión de Criterios de Diseño (Rev. B)",
+   "instruccion": "Reunión del equipo técnico por Google Meet el miércoles 23-12-2026, de 16:00 a 17:00.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": "2026-12-23",
+   "plazoTxt": "miércoles 23-12-2026, 16:00",
+   "estado": "Informativa",
+   "alerta": "La fecha de la reunión ya pasó. No constan en el buzón una cancelación, un acta ni acuerdos.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a29d831bccaad4b",
+   "respuestas": []
+  },
+  {
+   "id": "1a29a82918b8707f",
+   "fecha": "2026-12-21T21:29:23Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°120: informe técnico sobre microtunelación (tercera respuesta de la SC)",
+   "instruccion": "Revisar en detalle los antecedentes del Folio N°120 y elaborar un informe técnico con análisis, conclusiones y, si procede, observaciones o requerimientos de información. Lideran Pablo Aguilera y Theo Rojas, con apoyo del equipo. El correo está dirigido a Pablo Aguilera y Luis Medina.",
+   "responsables": [
+    "Pablo Aguilera",
+    "Theo Rojas",
+    "Luis Medina"
+   ],
+   "plazo": "2026-12-23",
+   "plazoTxt": "miércoles 23-12-2026",
+   "estado": "Respondida",
+   "alerta": "No consta el informe técnico solicitado: el pronunciamiento se dio por correo. Queda pendiente la decisión de la IF; el visor no registra un Folio de la IF que responda al N°120.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a29a82918b8707f",
+   "respuestas": [
+    {
+     "id": "1a2a40a2025048ee",
+     "fecha": "2026-12-23T17:54:02Z",
+     "de": "Pablo Aguilera",
+     "texto": "Señala que el documento no responde el requerimiento de la IF y que está orientado al EIA. Queda a la espera de la decisión de la IF."
+    },
+    {
+     "id": "1a2a411ed853afaf",
+     "fecha": "2026-12-23T18:02:33Z",
+     "de": "Marcelo Beratto",
+     "texto": "Confirma lo señalado e informa que los antecedentes se derivaron a la asesora ambiental de los procesos de EIA, Marcela Debia."
+    }
+   ]
+  },
+  {
+   "id": "1a29a4d6a3dbbee6",
+   "fecha": "2026-12-21T20:31:20Z",
+   "tipo": "Instrucción",
+   "materia": "Ord. N°5325, Ruta 5: pronunciamiento sobre accesos provisorios",
+   "instruccion": "Revisar la respuesta favorable de la IF de la Ruta 5, tramo Los Vilos–La Serena, y sus antecedentes, y emitir un pronunciamiento técnico breve por correo sobre conformidad, observaciones o aspectos que requieran más análisis. Lidera Pablo Aguilera, con apoyo del equipo. Luis Medina va en copia.",
+   "responsables": [
+    "Pablo Aguilera"
+   ],
+   "plazo": "2026-12-23",
+   "plazoTxt": "miércoles 23-12-2026",
+   "estado": "Respondida",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a29a4d6a3dbbee6",
+   "respuestas": [
+    {
+     "id": "1a2a4164f4639fd6",
+     "fecha": "2026-12-23T18:07:22Z",
+     "de": "Pablo Aguilera",
+     "texto": "Se pronuncia sin observaciones a los accesos provisorios, en los mismos términos de la IF de la Ruta 5, e indica que ya se informó a la IF y a la SC. Advierte que los accesos definitivos requieren la aprobación de los permisos respectivos y que su ingeniería debería estar desarrollada en la Ingeniería Básica."
+    },
+    {
+     "id": "1a2a4191da018741",
+     "fecha": "2026-12-23T18:10:26Z",
+     "de": "Marcelo Beratto",
+     "texto": "Precisa que lo planteado corresponde a la Ingeniería de Detalle de la obra definitiva y que a las obras provisorias se aplica un procedimiento menos rígido."
+    }
+   ]
+  },
+  {
+   "id": "1a298d6bd7ef1247",
+   "fecha": "2026-12-21T13:42:00Z",
+   "tipo": "Convocatoria",
+   "materia": "Coordinación del equipo técnico (lunes 21-12): cancelada",
+   "instruccion": "Convocó al equipo para el lunes 21-12-2026, de 15:00 a 16:00.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a298d6bd7ef1247",
+   "respuestas": [
+    {
+     "id": "1a29d817e1f76d36",
+     "fecha": "2026-12-22T11:27:00Z",
+     "de": "Marcelo Beratto",
+     "texto": "El evento figura como cancelado el 22-12."
+    }
+   ]
+  },
+  {
+   "id": "1a2857d2018474a5",
+   "fecha": "2026-12-17T19:31:27Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Reuniones con especialistas de la SC en España (Rev. B)",
+   "instruccion": "Solicita a la IF gestionar el contacto con los equipos de la SC por 19 observaciones de Procesos sin respuesta y por definiciones eléctricas: VDF de 24 pulsos en lugar de AFE, resistencia de puesta a tierra de transformadores y grupo de conexión Dyn11 frente a Dyn1.",
+   "responsables": [
+    "Lorena Araya"
+   ],
+   "plazo": "2026-12-22",
+   "plazoTxt": "antes del «miércoles 22 de diciembre», según el correo",
+   "estado": "Cerrada",
+   "alerta": "El 22-12-2026 es martes, no miércoles. Consta solo la convocatoria de Procesos (23-12, 08:30), enviada el mismo día; no constan en el buzón las de Electricidad, Instrumentación y Control, ni Arquitectura y Urbanismo. Esta última está a cargo del Jefe de Proyectos.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a2857d2018474a5",
+   "respuestas": [
+    {
+     "id": "1a285bf415b71b70",
+     "fecha": "2026-12-17T20:43:47Z",
+     "de": "Lorena Araya (IF)",
+     "texto": "Pide horarios y profesionales participantes; las reuniones deben ser en la mañana, por la diferencia horaria con España."
+    },
+    {
+     "id": "1a285cb0b466c9e0",
+     "fecha": "2026-12-17T20:56:32Z",
+     "de": "Marcelo Beratto",
+     "texto": "Indica cuatro especialidades: Procesos, Electricidad, Instrumentación y Control, y Arquitectura y Urbanismo. Se adapta a la disponibilidad de España."
+    },
+    {
+     "id": "1a2a2a4080913dfd",
+     "fecha": "2026-12-23T11:23:07Z",
+     "de": "Guillermo Moreno",
+     "texto": "Remite la invitación a la reunión de Procesos sobre Criterios de Diseño, por Microsoft Teams, el miércoles 23-12-2026, de 08:30 a 09:30. Organiza Francisco Montes (SC); figuran invitados la IF, Marcelo Beratto y Luis Medina."
+    },
+    {
+     "id": "1a2a2f9a79b9af8b",
+     "fecha": "2026-12-23T12:56:26Z",
+     "de": "Marcelo Beratto",
+     "texto": "Envía solo a Luis Medina, a las 09:56 y sin texto, el enlace de Microsoft Teams de esa misma reunión de Procesos, cuyo término estaba previsto para las 09:30."
+    }
+   ]
+  },
+  {
+   "id": "1a2856c6622a0e27",
+   "fecha": "2026-12-17T19:13:00Z",
+   "tipo": "Convocatoria",
+   "materia": "Estado de revisión Rev. B (viernes 18-12): cancelada",
+   "instruccion": "Convocó al equipo para el viernes 18-12-2026.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a2856c6622a0e27",
+   "respuestas": [
+    {
+     "id": "1a285bffde976ab0",
+     "fecha": "2026-12-17T20:44:00Z",
+     "de": "Marcelo Beratto",
+     "texto": "Cancela la reunión; se reprogramó para el miércoles 23-12."
+    }
+   ]
+  },
+  {
+   "id": "1a2854be78e752ed",
+   "fecha": "2026-12-17T18:37:41Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Propuesta de Folio: observaciones al Informe BIM N°1 (Rev. A)",
+   "instruccion": "Informa a la IF que la propuesta de Folio quedó en la carpeta compartida del LOD, para su revisión y emisión formal.",
+   "responsables": [
+    "Lorena Araya"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a2854be78e752ed",
+   "respuestas": [
+    {
+     "id": "f118",
+     "fecha": "2026-12-18T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°118, de 18-12-2026: responde a la presentación del Informe N°1 «Estado del Arte de los Usos BIM» (noviembre 2026, versión A)."
+    }
+   ]
+  },
+  {
+   "id": "1a28487301f0090b",
+   "fecha": "2026-12-17T15:02:44Z",
+   "tipo": "Instrucción",
+   "materia": "Simulacro de evacuación, Edificio Reyes Lavalle",
+   "instruccion": "Participar en el ejercicio del martes 22-12-2026 a las 11:00, seguir las indicaciones de la Administración y revisar el Plan de Gestión de Riesgos y Desastres adjunto.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": "2026-12-22",
+   "plazoTxt": "martes 22-12-2026, 11:00",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a28487301f0090b",
+   "respuestas": []
+  },
+  {
+   "id": "1a284504c9ac2db9",
+   "fecha": "2026-12-17T14:02:51Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Memorándum DGC N°0373: planilla de residuos, cuarto trimestre 2026",
+   "instruccion": "Remite la planilla con generación de cero toneladas, por encontrarse el contrato en Fase de Ingeniería. Si antes del 31-12-2026 se ejecutan actividades en terreno, corresponde pedir a la SC las cantidades y los certificados de disposición final.",
+   "responsables": [
+    "Marcelo Beratto",
+    "Flora Iturra"
+   ],
+   "plazo": "2027-01-06",
+   "plazoTxt": "envío a la DGC: miércoles 06-01-2027. Verificación al cierre: 31-12-2026",
+   "estado": "Parcial",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a284504c9ac2db9",
+   "respuestas": []
+  },
+  {
+   "id": "1a27f344e52ad8ca",
+   "fecha": "2026-12-16T14:14:00Z",
+   "tipo": "Convocatoria",
+   "materia": "Revisión SIGPC-DC-OVH1",
+   "instruccion": "Remite al Jefe de Proyectos los datos de la reunión por Google Meet, de 16:00 a 17:00.",
+   "responsables": [
+    "Luis Medina"
+   ],
+   "plazo": null,
+   "plazoTxt": "miércoles 16-12-2026, 16:00",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a27f344e52ad8ca",
+   "respuestas": []
+  },
+  {
+   "id": "1a27f1bd59ba3eff",
+   "fecha": "2026-12-16T13:47:26Z",
+   "tipo": "Instrucción",
+   "materia": "Planilla de actividades territoriales, noviembre 2026",
+   "instruccion": "Completar la planilla con el detalle de las actividades territoriales de noviembre de 2026.",
+   "responsables": [
+    "Katherine Silva"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Respondida",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a27f1bd59ba3eff",
+   "respuestas": [
+    {
+     "id": "1a284810da631881",
+     "fecha": "2026-12-17T14:56:06Z",
+     "de": "Katherine Silva",
+     "texto": "Remite la matriz mensual de noviembre completada."
+    }
+   ]
+  },
+  {
+   "id": "1a27a161f678128f",
+   "fecha": "2026-12-15T14:23:05Z",
+   "tipo": "Instrucción",
+   "materia": "Pronunciamiento por observación en planillas Rev. B",
+   "instruccion": "Registrar en la macrocolumna Rev. B de cada planilla un pronunciamiento expreso por observación: aprobación y levantamiento, o aprobación condicionada con indicación de la condición pendiente. La especialista ambiental debe adecuar la planilla de Medio Ambiente de cada USCI.",
+   "responsables": [
+    "Luis Medina",
+    "Theo Rojas",
+    "Pablo Aguilera",
+    "Marco Matamala",
+    "Guillermo Moreno",
+    "Flora Iturra",
+    "Ramón Olguín",
+    "Carolina Mora"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Parcial",
+   "alerta": "Criterio por aclarar: la instrucción del 14-12 contempla tres estados, incluido «Reprobado»; esta solo menciona aprobación y aprobación condicionada.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a27a161f678128f",
+   "respuestas": [
+    {
+     "id": "1a286dbd02ce9083",
+     "fecha": "2026-12-18T01:54:29Z",
+     "de": "Marco Matamala",
+     "texto": "Remite planillas de las USCI N°1 y N°2; anuncia una revisión adicional durante el fin de semana."
+    },
+    {
+     "id": "1a2874217b76acdd",
+     "fecha": "2026-12-18T03:46:08Z",
+     "de": "Theo Rojas",
+     "texto": "Remite seis planillas; manifiesta reparos sobre las observaciones ambientales, que ofrece comentar directamente."
+    },
+    {
+     "id": "1a28b45f474c16f4",
+     "fecha": "2026-12-18T22:28:52Z",
+     "de": "Pablo Aguilera",
+     "texto": "Remite seis planillas de Obras Civiles; indica que también trabajó en la red."
+    }
+   ]
+  },
+  {
+   "id": "1a279fb4c9789d24",
+   "fecha": "2026-12-15T13:53:47Z",
+   "tipo": "Instrucción",
+   "materia": "Planillas Rev. B (seis USCI) remitidas al Jefe de Proyectos",
+   "instruccion": "Remite seis planillas de observaciones Rev. B, sin texto en el correo.",
+   "responsables": [
+    "Luis Medina"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Respondida",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a279fb4c9789d24",
+   "respuestas": [
+    {
+     "id": "1a279ff694bc7921",
+     "fecha": "2026-12-15T13:58:29Z",
+     "de": "Luis Medina",
+     "texto": "Informa que los archivos quedaron en DOCUMENTACION, G_PEPID, Respuesta RevB IF a Sacyr."
+    }
+   ]
+  },
+  {
+   "id": "1a2745632e35b726_b",
+   "fecha": "2026-12-14T17:38:29Z",
+   "tipo": "Instrucción",
+   "materia": "Observaciones mecánicas omitidas: contacto con la SC",
+   "instruccion": "Tomar contacto directo con la contraparte técnica de la SC para revisar las observaciones omitidas, aclarar discrepancias, acordar cómo se subsanan e identificar el origen de la situación. Se refiere al documento DCOQ-GSI-CD-C0-QMC-BD-0001, cuyas observaciones se registraron en la planilla de la USCI N°4 y no en la N°3.",
+   "responsables": [
+    "Guillermo Moreno"
+   ],
+   "plazo": null,
+   "plazoTxt": "«a la mayor brevedad»",
+   "estado": "Pendiente",
+   "alerta": "No consta el resultado del contacto. El 17-12 el Jefe de Asesoría llevó a la IF 19 observaciones de Procesos sin respuesta de la SC.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a2745632e35b726",
+   "respuestas": []
+  },
+  {
+   "id": "1a274faa39c4b04f",
+   "fecha": "2026-12-14T14:35:00Z",
+   "tipo": "Convocatoria",
+   "materia": "Coordinación interna del equipo técnico",
+   "instruccion": "Reunión de 15:00 a 16:00.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "lunes 14-12-2026, 15:00",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a274faa39c4b04f",
+   "respuestas": []
+  },
+  {
+   "id": "1a2745632e35b726",
+   "fecha": "2026-12-14T11:35:24Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°114: revisión de Criterios de Diseño Rev. B, USCI N°1, 2, 3, 4, 6 y 7",
+   "instruccion": "Revisar con máxima prioridad las respuestas de la SC. Agregar a las planillas los comentarios de la IF, la criticidad y el estado (Aprobado, Aprobado con levantamiento posterior o Reprobado), con fundamento. Incorporar Medio Ambiente en forma separada por USCI.",
+   "responsables": [
+    "Luis Medina",
+    "Pablo Aguilera",
+    "Theo Rojas",
+    "Marco Matamala",
+    "Guillermo Moreno",
+    "Ramón Olguín",
+    "Carolina Mora",
+    "Flora Iturra"
+   ],
+   "plazo": "2026-12-18",
+   "plazoTxt": "viernes 18-12-2026; excepcionalmente, miércoles 23-12-2026 si hay cambios sustanciales debidamente fundamentados",
+   "estado": "Parcial",
+   "alerta": "No consta en el buzón la entrega por correo de Procesos, Instrumentación, Medio Ambiente ni Arquitectura; Electricidad envió un análisis y no las planillas. Verificar el avance en Drive antes de la reunión del 23-12.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a2745632e35b726",
+   "respuestas": [
+    {
+     "id": "1a2754682ad5c52d",
+     "fecha": "2026-12-14T15:57:49Z",
+     "de": "Guillermo Moreno",
+     "texto": "Advierte que las observaciones mecánicas de conducción no fueron resueltas y consulta en qué instancia levantarlas."
+    },
+    {
+     "id": "1a285149e52eddda",
+     "fecha": "2026-12-17T17:37:16Z",
+     "de": "Ramón Olguín",
+     "texto": "Remite análisis de los documentos eléctricos."
+    },
+    {
+     "id": "1a28546782972a21",
+     "fecha": "2026-12-17T18:31:56Z",
+     "de": "Luis Medina",
+     "texto": "Solicita a Ramón Olguín completar los archivos de Revisión B."
+    },
+    {
+     "id": "1a286dbd02ce9083",
+     "fecha": "2026-12-18T01:54:29Z",
+     "de": "Marco Matamala",
+     "texto": "Remite planillas de las USCI N°1 y N°2."
+    },
+    {
+     "id": "1a2874217b76acdd",
+     "fecha": "2026-12-18T03:46:08Z",
+     "de": "Theo Rojas",
+     "texto": "Remite seis planillas."
+    },
+    {
+     "id": "1a28b45f474c16f4",
+     "fecha": "2026-12-18T22:28:52Z",
+     "de": "Pablo Aguilera",
+     "texto": "Remite seis planillas de Obras Civiles."
+    }
+   ]
+  },
+  {
+   "id": "1a2601c283d3f1e7",
+   "fecha": "2026-12-10T13:19:34Z",
+   "tipo": "Instrucción",
+   "materia": "Charlas Bisemanales de CyD: ponerse al día",
+   "instruccion": "Completar las capacitaciones pendientes y registrar la asistencia en forma individual. La última charla incorporada es «Mesa de Ayuda», del 07-12.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "«a la brevedad»",
+   "estado": "Pendiente",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a2601c283d3f1e7",
+   "respuestas": []
+  },
+  {
+   "id": "1a25c187f3efbb07",
+   "fecha": "2026-12-09T18:37:00Z",
+   "tipo": "Convocatoria",
+   "materia": "Coordinación del equipo técnico",
+   "instruccion": "Reunión de 9:00 a 10:00.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "jueves 10-12-2026, 9:00",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a25c187f3efbb07",
+   "respuestas": []
+  },
+  {
+   "id": "1a25b0f150cbd45d",
+   "fecha": "2026-12-09T13:47:07Z",
+   "tipo": "Convocatoria",
+   "materia": "Reunión con la SC: presentación de avance de Ingeniería Básica",
+   "instruccion": "Extiende al equipo la invitación de la SC para el jueves 17-12-2026, de 8:30 a 10:00, por Teams.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a25b0f150cbd45d",
+   "respuestas": []
+  },
+  {
+   "id": "1a25aa2da7744832",
+   "fecha": "2026-12-09T11:48:57Z",
+   "tipo": "Instrucción",
+   "materia": "Incorporar el Ord. IF N°44 al Gestor Documental",
+   "instruccion": "Incorporar el Ord. IF N°44, de 07-12-2026, al Gestor Documental.",
+   "responsables": [
+    "Andrea Cornejo"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Pendiente",
+   "alerta": "El asunto del correo dice Ord. N°043; el cuerpo y el adjunto corresponden al N°44. Verificar con qué número quedó registrado.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a25aa2da7744832",
+   "respuestas": []
+  },
+  {
+   "id": "1a251d1260ccc102",
+   "fecha": "2026-12-07T18:42:56Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Ord. IF N°44: acceso provisorio desde Ruta 5",
+   "instruccion": "Remite el oficio dirigido al IF de la concesión Ruta 5, tramo Los Vilos–La Serena, pedido por la IF para ese mismo día.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": "2026-12-07",
+   "plazoTxt": "lunes 07-12-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a251d1260ccc102",
+   "respuestas": [
+    {
+     "id": "1a251f30c7a897e3",
+     "fecha": "2026-12-07T19:20:00Z",
+     "de": "Lorena Araya (IF)",
+     "texto": "Devuelve el oficio firmado y pide enviarlo al IF de la Ruta 5."
+    }
+   ]
+  },
+  {
+   "id": "1a2422e902f9ab99",
+   "fecha": "2026-12-04T17:51:04Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°113: informe técnico del Estado del Arte de los Usos BIM N°1",
+   "instruccion": "Revisar el informe de noviembre, verificar el cumplimiento del artículo 1.10.1.4.3 de las BALI y elaborar un informe técnico con conclusiones, observaciones y brechas. Coordina Daniela Peralta, con aportes del equipo.",
+   "responsables": [
+    "Daniela Peralta"
+   ],
+   "plazo": "2026-12-16",
+   "plazoTxt": "miércoles 16-12-2026",
+   "estado": "Respondida",
+   "alerta": "La propuesta de Folio se informó a la IF el 17-12 a las 15:37; las correcciones de Luis Medina se enviaron a las 17:40. Verificar que se incorporen antes de la emisión.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a2422e902f9ab99",
+   "respuestas": [
+    {
+     "id": "1a2463f8d6aa45b1",
+     "fecha": "2026-12-05T12:48:07Z",
+     "de": "Daniela Peralta",
+     "texto": "Confirma recepción y compromete la revisión."
+    },
+    {
+     "id": "1a280adad4c337b1",
+     "fecha": "2026-12-16T21:06:22Z",
+     "de": "Daniela Peralta",
+     "texto": "Entrega la tabla de observaciones en plazo. Consulta si debe agregar referencias al PEB y a las BALI."
+    },
+    {
+     "id": "1a280bdb810f7add",
+     "fecha": "2026-12-16T21:23:53Z",
+     "de": "Marcelo Beratto",
+     "texto": "Agradece e informa que al día siguiente se propondrá la respuesta a la IF vía LOD."
+    },
+    {
+     "id": "1a285bc8d17b7dec",
+     "fecha": "2026-12-17T20:40:54Z",
+     "de": "Luis Medina",
+     "texto": "Corrige cinco observaciones y agrega las N°26 a N°36, entre ellas el capítulo exigido por el artículo 2.2.2.17.2 y la disponibilidad del CDE."
+    }
+   ]
+  },
+  {
+   "id": "1a23c86bbb13f837",
+   "fecha": "2026-12-03T15:29:40Z",
+   "tipo": "Instrucción",
+   "materia": "Microtunelación: comentarios a la propuesta alternativa de Folio",
+   "instruccion": "Entregar comentarios y alcances a la propuesta de respuesta al Folio N°100, que agrega un informe comparativo entre zanja abierta y microtunelación y el análisis de efectos sobre el EIA.",
+   "responsables": [
+    "Theo Rojas",
+    "Pablo Aguilera",
+    "Luis Medina",
+    "Marco Matamala"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Parcial",
+   "alerta": "No constan comentarios de los demás destinatarios en el hilo. La materia continúa con el Folio N°120, de 21-12.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a23c86bbb13f837",
+   "respuestas": [
+    {
+     "id": "1a23d3e1ea42cda9",
+     "fecha": "2026-12-03T18:49:58Z",
+     "de": "Pablo Aguilera",
+     "texto": "Conforme en general. Propone invertir los dos primeros párrafos agregados y precisar que el análisis comparativo es a nivel conceptual."
+    }
+   ]
+  },
+  {
+   "id": "1a23b9a848d24d07",
+   "fecha": "2026-12-03T11:11:36Z",
+   "tipo": "Convocatoria",
+   "materia": "Reunión con la SC: avance en respuesta de criterios de diseño",
+   "instruccion": "Reenvía la citación para el miércoles 09-12-2026, de 9:00 a 10:00, por Teams. USCI N°1, 2, 3, 4, 6 y 7.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a23b9a848d24d07",
+   "respuestas": []
+  },
+  {
+   "id": "1a23855156bf75f0",
+   "fecha": "2026-12-02T19:56:57Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Propuesta de Folio: licencias de software BIM",
+   "instruccion": "Informa a la IF que la propuesta de Folio está en el LOD, para su revisión y firma.",
+   "responsables": [
+    "Lorena Araya"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a23855156bf75f0",
+   "respuestas": [
+    {
+     "id": "f111",
+     "fecha": "2026-12-04T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°111, de 04-12-2026, sobre licencias de software para el BIM (art. 2.2.2.17.8)."
+    }
+   ]
+  },
+  {
+   "id": "1a2383e7df1036c4",
+   "fecha": "2026-12-02T19:32:16Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Topografía: antecedentes previos al inicio de los trabajos",
+   "instruccion": "Propone a la IF emitir un Folio que exija a la SC los certificados vigentes de calibración de equipos y los currículums del personal, antes del levantamiento topográfico programado para el 01-12-2026.",
+   "responsables": [
+    "Lorena Araya"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Pendiente",
+   "alerta": "No consta en el visor un Folio de la IF sobre esta materia posterior al 02-12.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a2383e7df1036c4",
+   "respuestas": []
+  },
+  {
+   "id": "1a2382fcfbfca642",
+   "fecha": "2026-12-02T19:16:11Z",
+   "tipo": "Instrucción",
+   "materia": "Modalidad de trabajo del lunes 07-12-2026",
+   "instruccion": "Permite trabajo presencial o teletrabajo, con disponibilidad y conectividad durante toda la jornada.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a2382fcfbfca642",
+   "respuestas": [
+    {
+     "id": "1a23831e39f462ea",
+     "fecha": "2026-12-02T19:18:42Z",
+     "de": "Luis Medina",
+     "texto": "Acusa recibo mediante reacción al correo."
+    }
+   ]
+  },
+  {
+   "id": "1a236c40c0c3c479",
+   "fecha": "2026-12-02T12:39:00Z",
+   "tipo": "Convocatoria",
+   "materia": "Reunión: pronunciamiento sobre microtunelación",
+   "instruccion": "Reunión del jueves 03-12-2026, de 9:00 a 10:00. El mismo 02-12 remitió el texto preliminar de respuesta al Folio N°100 como base de trabajo.",
+   "responsables": [
+    "Luis Medina",
+    "Theo Rojas",
+    "Pablo Aguilera",
+    "Marco Matamala"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Respondida",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a236c40c0c3c479",
+   "respuestas": [
+    {
+     "id": "1a23beb1b3927081",
+     "fecha": "2026-12-03T12:39:51Z",
+     "de": "Luis Medina",
+     "texto": "Remite informe sobre el pronunciamiento del sistema de microtunelación."
+    }
+   ]
+  },
+  {
+   "id": "1a236942fef12034",
+   "fecha": "2026-12-02T11:46:28Z",
+   "tipo": "Instrucción",
+   "materia": "Plano de disposición general de la planta (Versión 1)",
+   "instruccion": "Pone a disposición del equipo, a requerimiento de la IF y con fin informativo, el plano elaborado por la SC en PDF. Anuncia el envío posterior en AutoCAD.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a236942fef12034",
+   "respuestas": [
+    {
+     "id": "1a2369c3e85311d9",
+     "fecha": "2026-12-02T11:55:00Z",
+     "de": "Guillermo Moreno",
+     "texto": "Acusa recibo."
+    }
+   ]
+  },
+  {
+   "id": "1a2334c7c92e9fd8",
+   "fecha": "2026-12-01T20:29:27Z",
+   "tipo": "Instrucción",
+   "materia": "Planilla definitiva USCI N°8 (Rev. A): cargar en Drive",
+   "instruccion": "Incorporar la versión definitiva (R4) en la carpeta compartida de Drive, como documento oficial de referencia.",
+   "responsables": [
+    "Diego Aburto",
+    "Luis Medina",
+    "Ramón Olguín",
+    "Flora Iturra"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Pendiente",
+   "alerta": "No consta por correo la carga de la versión R4. La IF ya emitió el Folio N°109, de 01-12-2026, sobre la USCI N°8; si el archivo está en Drive, corresponde cerrar.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a2334c7c92e9fd8",
+   "respuestas": []
+  },
+  {
+   "id": "1a232e65d3c21b43",
+   "fecha": "2026-12-01T18:37:54Z",
+   "tipo": "Instrucción",
+   "materia": "Planilla USCI N°8 (R3): incorporar materias ambientales",
+   "instruccion": "Incorporar en la última versión de la planilla las observaciones ambientales.",
+   "responsables": [
+    "Ramón Olguín",
+    "Flora Iturra"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a232e65d3c21b43",
+   "respuestas": [
+    {
+     "id": "f109",
+     "fecha": "2026-12-01T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°109, de 01-12-2026: remite observaciones a los Criterios y Bases de Diseño (USCI N°8)."
+    }
+   ]
+  },
+  {
+   "id": "1a23231c52ea3ff2",
+   "fecha": "2026-12-01T15:53:04Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Acceso provisorio desde Ruta 5: suficiencia de antecedentes de la SC",
+   "instruccion": "Responde a la IF que la documentación es insuficiente. Requiere planos y perfiles del empalme, señalización y seguridad vial, y procedimientos de control. Adjunta informe ejecutivo.",
+   "responsables": [
+    "Marcelo Beratto",
+    "Luis Medina"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a23231c52ea3ff2",
+   "respuestas": [
+    {
+     "id": "1a2324a657aeaa13",
+     "fecha": "2026-12-01T15:47:44Z",
+     "de": "Luis Medina",
+     "texto": "Entrega el informe ejecutivo de normativa, procedimiento y permisos, que se adjuntó a la respuesta."
+    },
+    {
+     "id": "1a2368ed1e0b8d87",
+     "fecha": "2026-12-02T11:40:52Z",
+     "de": "Lorena Araya (IF)",
+     "texto": "Agradece la respuesta."
+    }
+   ]
+  },
+  {
+   "id": "1a2317dcc671be68",
+   "fecha": "2026-12-01T12:04:03Z",
+   "tipo": "Instrucción",
+   "materia": "Programa de visitas a terreno, diciembre 2026 y enero 2027",
+   "instruccion": "Elaborar una carta Gantt consolidada con actividades, responsables y fechas de visita: rescate arqueológico, sondajes marítimos, topografía y geotecnia.",
+   "responsables": [
+    "Marco Matamala",
+    "Pablo Aguilera"
+   ],
+   "plazo": "2026-12-02",
+   "plazoTxt": "miércoles 02-12-2026, 12:00",
+   "estado": "Respondida",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a2317dcc671be68",
+   "respuestas": [
+    {
+     "id": "1a236b72a6f6af0d",
+     "fecha": "2026-12-02T12:24:51Z",
+     "de": "Theo Rojas",
+     "texto": "Envía el cronograma por encargo de Marco Matamala, dentro del plazo; sugiere agregar otras visitas."
+    },
+    {
+     "id": "1a236d3d9abe42c9",
+     "fecha": "2026-12-02T12:56:10Z",
+     "de": "Marcelo Beratto",
+     "texto": "Agradece al equipo."
+    }
+   ]
+  },
+  {
+   "id": "1a22d334015f51be",
+   "fecha": "2026-11-30T16:04:10Z",
+   "tipo": "Instrucción",
+   "materia": "Planilla USCI N°8 (versión 3): alojar en Drive",
+   "instruccion": "Alojar la planilla en la carpeta compartida y mantener esa última versión, que será la expuesta a la IF.",
+   "responsables": [
+    "Luis Medina",
+    "Diego Aburto",
+    "Ramón Olguín",
+    "Carolina Mora",
+    "Guillermo Moreno"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Respondida",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a22d334015f51be",
+   "respuestas": [
+    {
+     "id": "1a22d85ad254d6cd",
+     "fecha": "2026-11-30T17:34:12Z",
+     "de": "Guillermo Moreno",
+     "texto": "Actualiza la carpeta G_PEPID; no elimina la versión anterior."
+    },
+    {
+     "id": "1a22d89bfb9df722",
+     "fecha": "2026-11-30T17:38:38Z",
+     "de": "Marcelo Beratto",
+     "texto": "Conforme: debe mantenerse la última versión."
+    }
+   ]
+  },
+  {
+   "id": "1a217cf0b18fb291",
+   "fecha": "2026-11-26T12:22:40Z",
+   "tipo": "Instrucción",
+   "materia": "Informe técnico consolidado USCI N°8, línea eléctrica",
+   "instruccion": "Consolidar en un informe técnico la presentación del equipo y lo tratado en la reunión con la SC, junto con la propuesta de respuesta vía LOD.",
+   "responsables": [
+    "Ramón Olguín"
+   ],
+   "plazo": "2026-11-30",
+   "plazoTxt": "lunes 30-11-2026",
+   "estado": "Cerrada",
+   "alerta": "Consta la planilla de observaciones basada en información de Ramón Olguín; no consta en el buzón el informe técnico como documento separado.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a217cf0b18fb291",
+   "respuestas": [
+    {
+     "id": "f109",
+     "fecha": "2026-12-01T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°109, de 01-12-2026, con las observaciones a la USCI N°8."
+    }
+   ]
+  },
+  {
+   "id": "1a217b0dd74964cc",
+   "fecha": "2026-11-26T11:49:42Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Consulta ciudadana SIAC AM001C0246790: minuta de respuesta",
+   "instruccion": "Remite a la IF la minuta de respuesta a una consulta sobre el contacto con la oficina de registro de proveedores de la SC.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a217b0dd74964cc",
+   "respuestas": []
+  },
+  {
+   "id": "1a208b0d490958f4",
+   "fecha": "2026-11-23T13:55:00Z",
+   "tipo": "Convocatoria",
+   "materia": "Coordinación interna del equipo técnico",
+   "instruccion": "Reunión por Google Meet, de 15:00 a 16:00.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "lunes 23-11-2026, 15:00",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a208b0d490958f4",
+   "respuestas": []
+  },
+  {
+   "id": "1a1fa4b00b5d988a",
+   "fecha": "2026-11-20T18:49:29Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Observaciones Rev. A: borrador de Folio actualizado",
+   "instruccion": "Informa la corrección de la planilla de observaciones generales de Medio Ambiente.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1fa4b00b5d988a",
+   "respuestas": [
+    {
+     "id": "f102",
+     "fecha": "2026-11-20T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°102, de 20-11-2026: remite observaciones a los Criterios y Bases de Diseño (Rev. A)."
+    }
+   ]
+  },
+  {
+   "id": "1a20810a66b631b8",
+   "fecha": "2026-11-17T21:07:00Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°101: Plan de Exploración Geotécnica Terrestre (Rev. C)",
+   "instruccion": "Revisar la última versión y la minuta de respuesta, y emitir un pronunciamiento técnico breve por correo.",
+   "responsables": [
+    "Pablo Aguilera",
+    "Equipo técnico"
+   ],
+   "plazo": "2026-11-20",
+   "plazoTxt": "viernes 20-11-2026",
+   "estado": "Cerrada",
+   "alerta": "Entrega el lunes 23-11, posterior al plazo. El correo del 17-11 se envió por error a otro destinatario y se redirigió a Pablo Aguilera el 18-11. Texto tomado de la cita en su respuesta.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a20810a66b631b8",
+   "respuestas": [
+    {
+     "id": "1a20810a66b631b8",
+     "fecha": "2026-11-23T11:00:00Z",
+     "de": "Pablo Aguilera",
+     "texto": "Entrega el pronunciamiento técnico."
+    },
+    {
+     "id": "1a2082ce3862be4e",
+     "fecha": "2026-11-23T11:31:00Z",
+     "de": "Marcelo Beratto",
+     "texto": "Agradece."
+    },
+    {
+     "id": "f104",
+     "fecha": "2026-11-23T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°104, de 23-11-2026: aprueba el Plan de Exploración Geotécnica (Rev. C)."
+    }
+   ]
+  },
+  {
+   "id": "1a1e4339d6484594",
+   "fecha": "2026-11-16T11:52:00Z",
+   "tipo": "Convocatoria",
+   "materia": "Coordinación interna del equipo técnico",
+   "instruccion": "Reunión por Google Meet, de 15:00 a 16:00.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "lunes 16-11-2026, 15:00",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1e4339d6484594",
+   "respuestas": []
+  },
+  {
+   "id": "1a1d529b81e29311",
+   "fecha": "2026-11-13T13:47:08Z",
+   "tipo": "Instrucción",
+   "materia": "USCI N°8, línea eléctrica (Rev. A): revisión",
+   "instruccion": "Revisar íntegramente los Criterios y Bases de Diseño y emitir comentarios en el formato Excel estándar.",
+   "responsables": [
+    "Ramón Olguín",
+    "Equipo técnico"
+   ],
+   "plazo": "2026-12-04",
+   "plazoTxt": "viernes 04-12-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1d529b81e29311",
+   "respuestas": [
+    {
+     "id": "1a1eab0d3826b42e",
+     "fecha": "2026-11-17T18:06:00Z",
+     "de": "Ramón Olguín",
+     "texto": "Envía sus observaciones: el documento es muy general y no cubre requerimientos relevantes de la línea."
+    },
+    {
+     "id": "f109",
+     "fecha": "2026-12-01T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°109, de 01-12-2026: remite observaciones a los Criterios y Bases de Diseño (USCI N°8)."
+    }
+   ]
+  },
+  {
+   "id": "1a1d109b5c42ba2f",
+   "fecha": "2026-11-12T18:33:44Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Folio N°95: evaluación preliminar de peritos tasadores",
+   "instruccion": "Informa que los seis profesionales cumplen los requisitos, propone una comisión de tres integrantes y deja constancia de una relación societaria entre dos de los evaluados.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1d109b5c42ba2f",
+   "respuestas": [
+    {
+     "id": "1a1d55f3544602e6",
+     "fecha": "2026-11-13T14:45:00Z",
+     "de": "Marcelo Beratto",
+     "texto": "Reenvía la evaluación a la IF."
+    },
+    {
+     "id": "f107",
+     "fecha": "2026-11-25T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°107, de 25-11-2026: se pronuncia sobre la Comisión de Peritos Tasadores."
+    }
+   ]
+  },
+  {
+   "id": "1a1cafb5a6005ae8",
+   "fecha": "2026-11-11T14:20:18Z",
+   "tipo": "Instrucción",
+   "materia": "Bitácoras del vehículo, septiembre y octubre 2026",
+   "instruccion": "Anexar ambos registros al Informe Mensual, según los TDR; el de septiembre se omitió en el Informe N°1.",
+   "responsables": [
+    "Diego Aburto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "El control del contrato en el proyecto registra la bitácora de septiembre como incorporada con el Informe Mensual N°2.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1cafb5a6005ae8",
+   "respuestas": []
+  },
+  {
+   "id": "1a1c5505f612f6c5",
+   "fecha": "2026-11-10T11:55:17Z",
+   "tipo": "Instrucción",
+   "materia": "Observaciones Rev. A: segunda versión del consolidado",
+   "instruccion": "Revisar y ajustar las observaciones: fundamento contractual y normativo, redacción en tercera persona, eliminación de duplicidades y consistencia técnica.",
+   "responsables": [
+    "Luis Medina",
+    "Theo Rojas",
+    "Pablo Aguilera",
+    "Marco Matamala",
+    "Ramón Olguín",
+    "Guillermo Moreno"
+   ],
+   "plazo": "2026-11-12",
+   "plazoTxt": "jueves 12-11-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1c5505f612f6c5",
+   "respuestas": [
+    {
+     "id": "1a1c6f0cb646fcf7",
+     "fecha": "2026-11-10T19:30:29Z",
+     "de": "Luis Medina",
+     "texto": "Distribuye una planilla por especialidad con propuestas de redacción."
+    },
+    {
+     "id": "1a1cfdde07b76fec",
+     "fecha": "2026-11-12T13:06:00Z",
+     "de": "Theo Rojas",
+     "texto": "Mantiene sus observaciones."
+    },
+    {
+     "id": "1a1d02a7602f3caa",
+     "fecha": "2026-11-12T14:29:54Z",
+     "de": "Pablo Aguilera",
+     "texto": "Conforme, salvo un párrafo de la observación N°18, que propone eliminar."
+    },
+    {
+     "id": "1a1d055e2dc4b9d8",
+     "fecha": "2026-11-12T15:17:19Z",
+     "de": "Guillermo Moreno",
+     "texto": "Termina su revisión y actualiza Drive."
+    },
+    {
+     "id": "1a1e26c6cf779537",
+     "fecha": "2026-11-16T03:35:00Z",
+     "de": "Ramón Olguín",
+     "texto": "Mantiene sus comentarios de instrumentación."
+    },
+    {
+     "id": "f102",
+     "fecha": "2026-11-20T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°102, de 20-11-2026: remite observaciones a los Criterios y Bases de Diseño (Rev. A)."
+    }
+   ]
+  },
+  {
+   "id": "1a1c20e817332ba9",
+   "fecha": "2026-11-09T20:44:37Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Planilla de hitos del contrato, versión 10 (Monday)",
+   "instruccion": "Remite la planilla actualizada, pedida por la Unidad de Análisis Estratégico de la DGC.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1c20e817332ba9",
+   "respuestas": []
+  },
+  {
+   "id": "1a1c0867f8b9e209",
+   "fecha": "2026-11-09T13:36:00Z",
+   "tipo": "Convocatoria",
+   "materia": "Coordinación interna del equipo técnico",
+   "instruccion": "Reunión por Google Meet, de 15:00 a 16:00.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "lunes 09-11-2026, 15:00",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1c0867f8b9e209",
+   "respuestas": []
+  },
+  {
+   "id": "1a1b11aa3451b566",
+   "fecha": "2026-11-06T13:44:22Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Observaciones Rev. A: remisión anticipada a la SC",
+   "instruccion": "Propone a la IF un correo a la Gerencia Técnica de la SC con las observaciones, de carácter preliminar e informativo, junto con la aplicación de consulta.",
+   "responsables": [
+    "Marcelo Beratto",
+    "Luis Medina"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1b11aa3451b566",
+   "respuestas": [
+    {
+     "id": "1a1b11dbb6c8e3fd",
+     "fecha": "2026-11-06T13:47:00Z",
+     "de": "Luis Medina",
+     "texto": "Corrige el enlace de la aplicación."
+    },
+    {
+     "id": "1a1b120235054602",
+     "fecha": "2026-11-06T13:50:00Z",
+     "de": "Marcelo Beratto",
+     "texto": "Pide a la IF reemplazar el enlace."
+    },
+    {
+     "id": "f102",
+     "fecha": "2026-11-20T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°102, de 20-11-2026: remite observaciones a los Criterios y Bases de Diseño (Rev. A)."
+    }
+   ]
+  },
+  {
+   "id": "1a1b0afb06605357",
+   "fecha": "2026-11-06T11:47:26Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°94: Programa de Gestión Sustentable (Rev. B)",
+   "instruccion": "Verificar que las respuestas de la SC aborden las observaciones del Folio N°70 y emitir un informe técnico que separe lo subsanado de lo pendiente.",
+   "responsables": [
+    "Flora Iturra",
+    "Equipo técnico"
+   ],
+   "plazo": "2026-11-13",
+   "plazoTxt": "viernes 13-11-2026",
+   "estado": "Cerrada",
+   "alerta": "El informe técnico no consta en el buzón; se cierra por la emisión del Folio N°106.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1b0afb06605357",
+   "respuestas": [
+    {
+     "id": "f106",
+     "fecha": "2026-11-25T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°106, de 25-11-2026: observa el PGS (Versión B)."
+    }
+   ]
+  },
+  {
+   "id": "1a1b0a51b2f0d6de",
+   "fecha": "2026-11-06T11:35:56Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°93: documento complementario de Topografía",
+   "instruccion": "Revisar la concordancia del documento con el plan aprobado en el Folio N°87 y ratificar conformidad u observar.",
+   "responsables": [
+    "Pablo Aguilera",
+    "Equipo técnico"
+   ],
+   "plazo": "2026-11-11",
+   "plazoTxt": "miércoles 11-11-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1b0a51b2f0d6de",
+   "respuestas": [
+    {
+     "id": "1a1c7be6dad6b0b0",
+     "fecha": "2026-11-10T23:14:00Z",
+     "de": "Pablo Aguilera",
+     "texto": "Informa que la aclaración levanta el punto observado, en plazo."
+    },
+    {
+     "id": "1a1ca515ee7d822b",
+     "fecha": "2026-11-11T11:14:39Z",
+     "de": "Marcelo Beratto",
+     "texto": "Indica que basta la conformidad y que él redactará el Folio."
+    },
+    {
+     "id": "f96",
+     "fecha": "2026-11-13T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°96, de 13-11-2026: responde sobre el Plan de Trabajo de Topografía."
+    }
+   ]
+  },
+  {
+   "id": "1a19f32fd4d23f9e",
+   "fecha": "2026-11-05T12:20:52Z",
+   "tipo": "Instrucción",
+   "materia": "Observaciones hidráulicas: constancia de traspaso a Drive",
+   "instruccion": "Deja constancia de que traspasó íntegramente las observaciones de Theo Rojas a las planillas USCI y pide informar cualquier cambio posterior, para trabajar sobre una misma versión.",
+   "responsables": [
+    "Theo Rojas"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a19f32fd4d23f9e",
+   "respuestas": [
+    {
+     "id": "1a1ace8b09347d9c",
+     "fecha": "2026-11-05T18:11:18Z",
+     "de": "Theo Rojas",
+     "texto": "Confirma que no agregó nuevas observaciones."
+    }
+   ]
+  },
+  {
+   "id": "1a1a33cc525736ae",
+   "fecha": "2026-11-04T18:16:00Z",
+   "tipo": "Instrucción",
+   "materia": "Electricidad: remitir observaciones con urgencia",
+   "instruccion": "Solicita con carácter urgente las observaciones de la especialidad.",
+   "responsables": [
+    "Ramón Olguín"
+   ],
+   "plazo": null,
+   "plazoTxt": "urgente",
+   "estado": "Cerrada",
+   "alerta": "El 03-11 y el 04-11, antes de esta instrucción, el especialista había enviado por correo sus revisiones de electricidad e instrumentación.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1a33cc525736ae",
+   "respuestas": [
+    {
+     "id": "1a1a8252e1cab165",
+     "fecha": "2026-11-04T19:59:00Z",
+     "de": "Ramón Olguín",
+     "texto": "Recibe la ruta de Drive para cargar sus observaciones."
+    },
+    {
+     "id": "1a1d89680941c0bb",
+     "fecha": "2026-11-14T05:44:00Z",
+     "de": "Ramón Olguín",
+     "texto": "Envía una segunda revisión de criterios de electricidad."
+    },
+    {
+     "id": "1a1e9f53b477505c",
+     "fecha": "2026-11-17T14:41:00Z",
+     "de": "Ramón Olguín",
+     "texto": "Informa la carga de sus comentarios en Drive."
+    },
+    {
+     "id": "f102",
+     "fecha": "2026-11-20T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°102, de 20-11-2026: remite observaciones a los Criterios y Bases de Diseño (Rev. A)."
+    }
+   ]
+  },
+  {
+   "id": "1a1a3385131e929f",
+   "fecha": "2026-11-04T12:56:30Z",
+   "tipo": "Instrucción",
+   "materia": "Electricidad: aclarar alcance de los comentarios remitidos",
+   "instruccion": "Pide aclarar el propósito de comentarios hidráulicos sobre la Torre de Captación, pues la revisión del especialista se circunscribe a electricidad e instrumentación.",
+   "responsables": [
+    "Ramón Olguín"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "No consta una aclaración en el hilo; se cierra porque la revisión Rev. A concluyó.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1a3385131e929f",
+   "respuestas": [
+    {
+     "id": "f102",
+     "fecha": "2026-11-20T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°102, de 20-11-2026: remite observaciones a los Criterios y Bases de Diseño (Rev. A)."
+    }
+   ]
+  },
+  {
+   "id": "1a1a2aa2657ecdb4",
+   "fecha": "2026-11-03T18:26:50Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "PEB Rev. D: borrador de Folio de aprobación",
+   "instruccion": "Informa que el borrador quedó en el LOD para revisión y firma.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1a2aa2657ecdb4",
+   "respuestas": [
+    {
+     "id": "f92",
+     "fecha": "2026-11-04T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°92, de 04-11-2026: aprueba el PEB (Rev. D)."
+    }
+   ]
+  },
+  {
+   "id": "1a1a1c3c5880f460",
+   "fecha": "2026-11-03T14:15:03Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°89: verificar entrega formal del PEB (Rev. D)",
+   "instruccion": "Verificar y ratificar el levantamiento de los tres puntos pendientes en la entrega formal.",
+   "responsables": [
+    "Luis Medina"
+   ],
+   "plazo": "2026-11-03",
+   "plazoTxt": "martes 03-11-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1a1c3c5880f460",
+   "respuestas": [
+    {
+     "id": "1a1a27ca8b5044f4",
+     "fecha": "2026-11-03T17:37:00Z",
+     "de": "Luis Medina",
+     "texto": "Ratifica el levantamiento, el mismo día."
+    },
+    {
+     "id": "1a1a28f58624548a",
+     "fecha": "2026-11-03T17:57:00Z",
+     "de": "Marcelo Beratto",
+     "texto": "Agradece y anuncia el Folio de aprobación."
+    },
+    {
+     "id": "f92",
+     "fecha": "2026-11-04T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°92, de 04-11-2026: aprueba el PEB (Rev. D)."
+    }
+   ]
+  },
+  {
+   "id": "1a1a16fc3d3c96b6",
+   "fecha": "2026-11-03T12:43:25Z",
+   "tipo": "Instrucción",
+   "materia": "Curso obligatorio «Modelo de Prevención del Delito»",
+   "instruccion": "Cada integrante debe informar si realizó y aprobó el curso o, si está pendiente, la fecha en que participará.",
+   "responsables": [
+    "Equipo técnico",
+    "Andrea Cornejo",
+    "Pablo Calquín"
+   ],
+   "plazo": null,
+   "plazoTxt": "«a la brevedad»",
+   "estado": "Parcial",
+   "alerta": "Constan cuatro certificados de diez destinatarios. No consta en el buzón el de Pablo Aguilera, Theo Rojas, Ramón Olguín, Flora Iturra, Katherine Silva ni Pablo Calquín.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1a16fc3d3c96b6",
+   "respuestas": [
+    {
+     "id": "1a1a23206d9d664d",
+     "fecha": "2026-11-03T16:15:36Z",
+     "de": "Pablo Aguilera",
+     "texto": "Informa que tiene el curso pendiente."
+    },
+    {
+     "id": "1a1a3245747ef0c4",
+     "fecha": "2026-11-03T20:40:13Z",
+     "de": "Marco Matamala",
+     "texto": "Adjunta certificado."
+    },
+    {
+     "id": "1a1c2107d77ef86c",
+     "fecha": "2026-11-09T20:46:49Z",
+     "de": "Guillermo Moreno",
+     "texto": "Adjunta certificado."
+    },
+    {
+     "id": "1a1e9b76bca96810",
+     "fecha": "2026-11-17T13:34:32Z",
+     "de": "Luis Medina",
+     "texto": "Adjunta certificado."
+    },
+    {
+     "id": "1a1e9bd3c06936d4",
+     "fecha": "2026-11-17T13:40:41Z",
+     "de": "Andrea Cornejo",
+     "texto": "Adjunta certificado."
+    }
+   ]
+  },
+  {
+   "id": "1a1a15f998851d1d",
+   "fecha": "2026-11-03T12:25:46Z",
+   "tipo": "Instrucción",
+   "materia": "Consolidado de observaciones Rev. A: carga y priorización",
+   "instruccion": "Incorporar ese día todas las observaciones en las planillas de Drive, por USCI y especialidad, y destacar las de mayor criticidad para la reunión del 05-11.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": "2026-11-03",
+   "plazoTxt": "martes 03-11-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1a15f998851d1d",
+   "respuestas": [
+    {
+     "id": "1a19f32fd4d23f9e",
+     "fecha": "2026-11-03T02:17:48Z",
+     "de": "Theo Rojas",
+     "texto": "Envía sus comentarios por correo, separados por USCI."
+    },
+    {
+     "id": "1a1a3435eded18c2",
+     "fecha": "2026-11-03T21:14:00Z",
+     "de": "Ramón Olguín",
+     "texto": "Envía la revisión eléctrica."
+    },
+    {
+     "id": "1a1a3cf957f32b94",
+     "fecha": "2026-11-03T23:47:00Z",
+     "de": "Pablo Aguilera",
+     "texto": "Envía las observaciones de Obras Civiles y destaca la crítica."
+    },
+    {
+     "id": "1a1a69db5883fd8a",
+     "fecha": "2026-11-04T12:51:00Z",
+     "de": "Ramón Olguín",
+     "texto": "Envía la revisión de instrumentación."
+    },
+    {
+     "id": "f102",
+     "fecha": "2026-11-20T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°102, de 20-11-2026: remite observaciones a los Criterios y Bases de Diseño (Rev. A)."
+    }
+   ]
+  },
+  {
+   "id": "1a1a14e5ee37076b",
+   "fecha": "2026-11-03T12:06:55Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°86: definición territorial sobre puntos de entrega en Panul",
+   "instruccion": "Revisar los antecedentes y el informe técnico favorable, y entregar la definición territorial que permita formalizar el pronunciamiento de la IF ante la SC.",
+   "responsables": [
+    "Katherine Silva"
+   ],
+   "plazo": null,
+   "plazoTxt": "sin fecha; «oportunamente»",
+   "estado": "Pendiente",
+   "alerta": "No consta respuesta en el buzón. El visor no registra un Folio de la IF que responda al N°86, ingresado el 28-10-2026 y con prioridad alta.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1a14e5ee37076b",
+   "respuestas": []
+  },
+  {
+   "id": "1a19cbd51666ab77",
+   "fecha": "2026-11-02T14:50:01Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "PEB Rev. D: revisión preliminar",
+   "instruccion": "Informa a la IF que las tres observaciones pendientes están subsanadas y que procede la entrega formal de la Rev. D.",
+   "responsables": [
+    "Marcelo Beratto",
+    "Luis Medina"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a19cbd51666ab77",
+   "respuestas": [
+    {
+     "id": "1a19ced97236656f",
+     "fecha": "2026-11-02T15:42:53Z",
+     "de": "Lorena Araya (IF)",
+     "texto": "Agradece el análisis e indicará a la SC el ingreso formal."
+    },
+    {
+     "id": "f92",
+     "fecha": "2026-11-04T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°92, de 04-11-2026: aprueba el PEB (Rev. D)."
+    }
+   ]
+  },
+  {
+   "id": "1a19c97dbd6bbddb",
+   "fecha": "2026-11-02T14:09:19Z",
+   "tipo": "Convocatoria",
+   "materia": "Coordinación del equipo técnico",
+   "instruccion": "Reunión en la sala de la AIF y por Google Meet, de 15:00 a 16:00.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "lunes 02-11-2026, 15:00",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a19c97dbd6bbddb",
+   "respuestas": []
+  },
+  {
+   "id": "1a18d7bf34f60fb6",
+   "fecha": "2026-10-30T15:44:21Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Geotecnia Rev. B: propuesta de Folio de aprobación",
+   "instruccion": "Informa que la propuesta de aprobación del Plan de Exploración Geotécnica (Rev. B) quedó disponible en el LOD.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "La AIF propuso aprobar; el Folio emitido por la IF observa el plan. La aprobación se otorgó a la Rev. C (Folio N°104, de 23-11-2026).",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a18d7bf34f60fb6",
+   "respuestas": [
+    {
+     "id": "f90",
+     "fecha": "2026-11-03T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°90, de 03-11-2026: observa el Plan de Exploración Geotécnica (Rev. B)."
+    }
+   ]
+  },
+  {
+   "id": "1a18d2b1450c1482",
+   "fecha": "2026-10-30T14:15:55Z",
+   "tipo": "Instrucción",
+   "materia": "PEB Rev. D (borrador): verificar tres observaciones pendientes",
+   "instruccion": "Verificar que la propuesta de la SC levante las tres observaciones subsistentes e informar el resultado por correo.",
+   "responsables": [
+    "Luis Medina"
+   ],
+   "plazo": "2026-11-02",
+   "plazoTxt": "lunes 02-11-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a18d2b1450c1482",
+   "respuestas": [
+    {
+     "id": "1a19c77f91d61a76",
+     "fecha": "2026-11-02T13:34:00Z",
+     "de": "Luis Medina",
+     "texto": "Confirma el levantamiento de las observaciones, en plazo."
+    }
+   ]
+  },
+  {
+   "id": "1a1884b8e138941f",
+   "fecha": "2026-10-29T15:33:19Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°86: puntos de entrega de agua, sector Panul",
+   "instruccion": "Evaluar la ubicación de dos puntos de entrega de 10 L/s cada uno, según el artículo 2.2.2.4.2, y elaborar un informe técnico final.",
+   "responsables": [
+    "Theo Rojas",
+    "Luis Medina",
+    "Equipo técnico"
+   ],
+   "plazo": "2026-11-03",
+   "plazoTxt": "martes 03-11-2026",
+   "estado": "Respondida",
+   "alerta": "Ver la instrucción del 03-11 a Katherine Silva: el Folio N°86 sigue sin respuesta de la IF en el visor.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1884b8e138941f",
+   "respuestas": [
+    {
+     "id": "1a1885262f79e34a",
+     "fecha": "2026-10-29T15:40:00Z",
+     "de": "Diego Aburto",
+     "texto": "Aporta un requisito que debe consignarse de forma expresa en la respuesta."
+    },
+    {
+     "id": "1a1a14e5ee37076b",
+     "fecha": "2026-11-03T12:06:55Z",
+     "de": "Marcelo Beratto",
+     "texto": "Informa que Theo Rojas entregó el informe y manifestó su conformidad con el emplazamiento."
+    }
+   ]
+  },
+  {
+   "id": "1a182f932fe015bb",
+   "fecha": "2026-10-28T15:03:46Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Reunión con la SC por observación al PEB: coordinación de horario",
+   "instruccion": "Pide a la DGC evitar el tramo de 15:00 a 16:00 del 29-10, por reunión del equipo técnico.",
+   "responsables": [
+    "Marcelo Beratto",
+    "Luis Medina"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a182f932fe015bb",
+   "respuestas": [
+    {
+     "id": "1a1839723e6820a0",
+     "fecha": "2026-10-28T17:38:01Z",
+     "de": "Luis Medina",
+     "texto": "Aclara que la duda de la SC proviene de un cruce entre las minutas de la DGC y de la AIF."
+    },
+    {
+     "id": "1a183b5986203692",
+     "fecha": "2026-10-28T18:11:16Z",
+     "de": "Marion Casanueva (DGC)",
+     "texto": "Fija la reunión a las 16:00."
+    }
+   ]
+  },
+  {
+   "id": "1a182dee944fc255",
+   "fecha": "2026-10-28T14:16:00Z",
+   "tipo": "Convocatoria",
+   "materia": "Coordinación en línea: Criterios y Bases de Cálculo",
+   "instruccion": "Reunión por Google Meet, de 15:00 a 16:00.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "jueves 29-10-2026, 15:00",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a182dee944fc255",
+   "respuestas": []
+  },
+  {
+   "id": "1a17d7dc796d5c50",
+   "fecha": "2026-10-27T13:12:24Z",
+   "tipo": "Convocatoria",
+   "materia": "Reunión con la SC del 05-11: observaciones críticas",
+   "instruccion": "Convoca a exponer a la SC las observaciones de mayor criticidad y mantiene el 06-11 como fecha objetivo de cierre de la revisión.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "jueves 05-11-2026, 15:00",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a17d7dc796d5c50",
+   "respuestas": [
+    {
+     "id": "1a188bf1a81aa89a",
+     "fecha": "2026-10-29T17:39:32Z",
+     "de": "Marcelo Beratto",
+     "texto": "Confirma que es presencial, desde las 15:00."
+    },
+    {
+     "id": "1a19c9623788a942",
+     "fecha": "2026-11-02T14:07:14Z",
+     "de": "Marcelo Beratto",
+     "texto": "Reenvía la citación de la SC, en la oficina de la AIF."
+    }
+   ]
+  },
+  {
+   "id": "1a168f3f441916a6",
+   "fecha": "2026-10-23T13:29:00Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "PEB Rev. C: propuesta de Folio actualizada",
+   "instruccion": "Informa la actualización de la propuesta que observa el PEB Rev. C.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a168f3f441916a6",
+   "respuestas": [
+    {
+     "id": "f80",
+     "fecha": "2026-10-23T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°80, de 23-10-2026: responde a la entrega del PEB (Rev. C)."
+    },
+    {
+     "id": "1a1694c02f2bff66",
+     "fecha": "2026-10-23T15:05:38Z",
+     "de": "Marcelo Beratto",
+     "texto": "Informa la versión 3 del informe técnico, con la modificación pedida."
+    }
+   ]
+  },
+  {
+   "id": "1a168c9d1322291d",
+   "fecha": "2026-10-23T12:43:13Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°79: Plan de Exploración Geotécnica Terrestre (Rev. B)",
+   "instruccion": "Verificar la respuesta a las observaciones del Folio N°63 y a los acuerdos del 19-10, y elaborar una minuta técnica.",
+   "responsables": [
+    "Pablo Aguilera",
+    "Luis Medina"
+   ],
+   "plazo": "2026-10-29",
+   "plazoTxt": "jueves 29-10-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a168c9d1322291d",
+   "respuestas": [
+    {
+     "id": "1a18a06573d6f422",
+     "fecha": "2026-10-29T23:36:57Z",
+     "de": "Pablo Aguilera",
+     "texto": "Entrega la revisión técnica, en plazo."
+    },
+    {
+     "id": "f90",
+     "fecha": "2026-11-03T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°90, de 03-11-2026: observa el Plan de Exploración Geotécnica (Rev. B)."
+    }
+   ]
+  },
+  {
+   "id": "1a168c0ce20a3496",
+   "fecha": "2026-10-23T12:33:31Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°77: Plan de Trabajo de Topografía (Rev. B)",
+   "instruccion": "Verificar la respuesta a las observaciones del Folio N°62 y a los acuerdos del 19-10, y elaborar una minuta técnica.",
+   "responsables": [
+    "Pablo Aguilera",
+    "Luis Medina"
+   ],
+   "plazo": "2026-10-29",
+   "plazoTxt": "jueves 29-10-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a168c0ce20a3496",
+   "respuestas": [
+    {
+     "id": "1a18a06573d6f422",
+     "fecha": "2026-10-29T23:36:57Z",
+     "de": "Pablo Aguilera",
+     "texto": "Entrega ambas revisiones, topografía y geotecnia, en un mismo correo y en plazo."
+    },
+    {
+     "id": "f87",
+     "fecha": "2026-10-30T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°87, de 30-10-2026: aprueba el Plan de Trabajo de Topografía."
+    }
+   ]
+  },
+  {
+   "id": "1a1688ff6d2f4db4",
+   "fecha": "2026-10-23T11:40:03Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°76: campaña de sondajes marinos (DPI)",
+   "instruccion": "Revisar los antecedentes técnicos y el contrato entre SAD y DPI, y elaborar una minuta con observaciones, conclusiones y recomendaciones.",
+   "responsables": [
+    "Marco Matamala",
+    "Equipo técnico"
+   ],
+   "plazo": "2026-10-26",
+   "plazoTxt": "lunes 26-10-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1688ff6d2f4db4",
+   "respuestas": [
+    {
+     "id": "1a179f1fdc60aad8",
+     "fecha": "2026-10-26T20:40:43Z",
+     "de": "Marco Matamala",
+     "texto": "Entrega el pronunciamiento, en plazo."
+    },
+    {
+     "id": "1a17d5e151d76199",
+     "fecha": "2026-10-27T12:37:46Z",
+     "de": "Marcelo Beratto",
+     "texto": "Pide reformular y simplificar el informe, abordar las gestiones ante autoridades y comunidades y la suficiencia de la prospección, y proponer el Folio de respuesta."
+    },
+    {
+     "id": "1a17e23fdc857fa7",
+     "fecha": "2026-10-27T16:13:54Z",
+     "de": "Marco Matamala",
+     "texto": "Entrega el informe reformulado y la propuesta de Folio."
+    },
+    {
+     "id": "1a17ee1a429eb757",
+     "fecha": "2026-10-27T19:41:07Z",
+     "de": "Marcelo Beratto",
+     "texto": "Da su conformidad."
+    },
+    {
+     "id": "f91",
+     "fecha": "2026-11-03T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°91, de 03-11-2026: responde a la solicitud de inicio de la campaña."
+    }
+   ]
+  },
+  {
+   "id": "1a15f0d940b07d45",
+   "fecha": "2026-10-21T15:21:00Z",
+   "tipo": "Convocatoria",
+   "materia": "Coordinación: revisión de Criterios y Bases de Cálculo",
+   "instruccion": "Reunión por Google Meet, de 15:00 a 16:00.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "jueves 22-10-2026, 15:00",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a15f0d940b07d45",
+   "respuestas": []
+  },
+  {
+   "id": "1a15aeb0758c0f18",
+   "fecha": "2026-10-20T20:04:57Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "PEB Rev. C: propuesta de Folio",
+   "instruccion": "Informa la propuesta de aprobación sujeta a tres observaciones menores y recuerda que el plazo contractual de respuesta vencía el lunes 26-10.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": "2026-10-26",
+   "plazoTxt": "plazo contractual informado: lunes 26-10-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a15aeb0758c0f18",
+   "respuestas": [
+    {
+     "id": "f80",
+     "fecha": "2026-10-23T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°80, de 23-10-2026: responde a la entrega del PEB (Rev. C)."
+    }
+   ]
+  },
+  {
+   "id": "1a1594c6f31537ab",
+   "fecha": "2026-10-20T12:32:09Z",
+   "tipo": "Gestión CyD",
+   "materia": "Contratación de especialidades (Rev. B): Ingeniero en Prevención de Riesgos",
+   "instruccion": "Informa a CyD que los tres especialistas ya no se requieren de inmediato y pide priorizar un Ingeniero en Prevención de Riesgos (mínimo 20 HH, desde el 05-11-2026) para revisar los anexos N°3 y N°4 del PGS.",
+   "responsables": [
+    "Patricio Schuster (CyD)"
+   ],
+   "plazo": "2026-11-05",
+   "plazoTxt": "incorporación requerida: jueves 05-11-2026",
+   "estado": "Cerrada",
+   "alerta": "La respuesta de CyD se refiere a geotecnia. No consta la incorporación del Ingeniero en Prevención de Riesgos; el PGS Rev. B ya fue observado (Folio N°106) y la Rev. C ingresó el 16-12-2026 (Folio N°116).",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1594c6f31537ab",
+   "respuestas": [
+    {
+     "id": "1a15993f232be07d",
+     "fecha": "2026-10-20T13:50:00Z",
+     "de": "Patricio Schuster",
+     "texto": "Envía antecedentes de un profesional geotécnico."
+    }
+   ]
+  },
+  {
+   "id": "1a15558e49525ea0",
+   "fecha": "2026-10-19T18:07:18Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Norma lumínica: planilla del contrato N°15",
+   "instruccion": "Remite la planilla completa para su derivación a la DGC, antes del plazo del 23-10.",
+   "responsables": [
+    "Marcelo Beratto",
+    "Flora Iturra",
+    "Ramón Olguín"
+   ],
+   "plazo": "2026-10-23",
+   "plazoTxt": "plazo de la DGC: viernes 23-10-2026",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a15558e49525ea0",
+   "respuestas": []
+  },
+  {
+   "id": "1a15441bac3135f8",
+   "fecha": "2026-10-19T13:02:19Z",
+   "tipo": "Instrucción",
+   "materia": "Folios N°73 y N°74: contratos de la SC con SAD y subcontratistas",
+   "instruccion": "Revisar el contrato entre la SC y Sacyr Asesorías y Diseño SpA y diez contratos con subcontratistas, y comentar el alcance de los trabajos.",
+   "responsables": [
+    "Luis Medina",
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Respondida",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a15441bac3135f8",
+   "respuestas": [
+    {
+     "id": "1a15aadeef5bf079",
+     "fecha": "2026-10-20T18:58:00Z",
+     "de": "Luis Medina",
+     "texto": "Entrega el informe de revisión."
+    },
+    {
+     "id": "1a15aeb6e44765ca",
+     "fecha": "2026-10-20T20:05:00Z",
+     "de": "Guillermo Moreno",
+     "texto": "Entrega un resumen de alcances de su especialidad."
+    }
+   ]
+  },
+  {
+   "id": "1a1411e1112bb206",
+   "fecha": "2026-10-15T19:50:37Z",
+   "tipo": "Instrucción",
+   "materia": "Informe de evaluación del equipo profesional de la SC",
+   "instruccion": "Corregir las tablas que aún califican «No Cumplimiento», para que sean coherentes con la aprobación propuesta, condicionada a la validación de títulos por el MINEDUC.",
+   "responsables": [
+    "Diego Aburto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1411e1112bb206",
+   "respuestas": [
+    {
+     "id": "f82",
+     "fecha": "2026-10-23T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°82, de 23-10-2026: responde por el equipo profesional de la fase de ingeniería."
+    }
+   ]
+  },
+  {
+   "id": "1a140052ee55d35a",
+   "fecha": "2026-10-15T14:43:49Z",
+   "tipo": "Instrucción",
+   "materia": "PEB Rev. C: consolidar informe de la DGC y comentarios de la AIF",
+   "instruccion": "Cotejar la minuta de la Unidad de Proyectos de la DGC con los comentarios de la AIF y elaborar una respuesta conjunta para notificar por Folio.",
+   "responsables": [
+    "Luis Medina"
+   ],
+   "plazo": "2026-10-20",
+   "plazoTxt": "martes 20-10-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a140052ee55d35a",
+   "respuestas": [
+    {
+     "id": "1a1593667780356c",
+     "fecha": "2026-10-20T12:08:00Z",
+     "de": "Luis Medina",
+     "texto": "Informa que hay tres observaciones por cerrar y advierte que el PEB propone IFC 4x3, mientras las BALI piden IFC 2x3."
+    },
+    {
+     "id": "1a159744b451b5f9",
+     "fecha": "2026-10-20T13:15:39Z",
+     "de": "Marcelo Beratto",
+     "texto": "Pide actualizar la Minuta N°2 a una Minuta N°3 con el pronunciamiento final."
+    },
+    {
+     "id": "1a15a14349f6ce06",
+     "fecha": "2026-10-20T16:10:00Z",
+     "de": "Luis Medina",
+     "texto": "Entrega la Minuta N°3, en plazo."
+    },
+    {
+     "id": "f80",
+     "fecha": "2026-10-23T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°80, de 23-10-2026: responde a la entrega del PEB (Rev. C)."
+    }
+   ]
+  },
+  {
+   "id": "1a13fe7e149c60ba",
+   "fecha": "2026-10-15T14:11:49Z",
+   "tipo": "Instrucción",
+   "materia": "Avance de obras y del PID, tercer trimestre 2026",
+   "instruccion": "Revisar qué información corresponde incorporar a la planilla unificada de la DGC, para trabajarla esa tarde.",
+   "responsables": [
+    "Diego Aburto"
+   ],
+   "plazo": "2026-10-15",
+   "plazoTxt": "jueves 15-10-2026, en la tarde",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a13fe7e149c60ba",
+   "respuestas": [
+    {
+     "id": "1a14012a2d4791df",
+     "fecha": "2026-10-15T14:58:00Z",
+     "de": "Diego Aburto",
+     "texto": "Envía la planilla, elaborada con Guillermo Moreno."
+    },
+    {
+     "id": "1a1403f4c28cd40e",
+     "fecha": "2026-10-15T15:47:00Z",
+     "de": "Marcelo Beratto",
+     "texto": "Agradece a ambos."
+    }
+   ]
+  },
+  {
+   "id": "1a13fc3ef64f2e6a",
+   "fecha": "2026-10-15T13:32:31Z",
+   "tipo": "Instrucción",
+   "materia": "Carta N°008: entrega del Informe Mensual N°1",
+   "instruccion": "Derivar a la IF, ese mismo día, la Carta N°008 y el Informe Mensual N°1.",
+   "responsables": [
+    "Andrea Cornejo"
+   ],
+   "plazo": "2026-10-15",
+   "plazoTxt": "jueves 15-10-2026",
+   "estado": "Cerrada",
+   "alerta": "El control del contrato en el proyecto registra la entrega en plazo. El correo de despacho no consta en el buzón. Se omitió la bitácora del vehículo de septiembre.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a13fc3ef64f2e6a",
+   "respuestas": []
+  },
+  {
+   "id": "1a13ac0e87bbe221",
+   "fecha": "2026-10-14T14:11:08Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Informe interno: factibilidad eléctrica",
+   "instruccion": "Remite el pronunciamiento técnico de la especialidad de Electricidad sobre el proceso de factibilidad con la distribuidora.",
+   "responsables": [
+    "Marcelo Beratto",
+    "Ramón Olguín"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a13ac0e87bbe221",
+   "respuestas": []
+  },
+  {
+   "id": "1a13a5de53792fe7",
+   "fecha": "2026-10-14T12:22:59Z",
+   "tipo": "Instrucción",
+   "materia": "Norma lumínica D.S. N°1/2022 MMA: fila N°15",
+   "instruccion": "Completar la fila del contrato de concesión en la planilla de la DGC, indicando la tecnología del alumbrado y, si es LED, el cumplimiento del límite de radiancia espectral.",
+   "responsables": [
+    "Flora Iturra",
+    "Ramón Olguín"
+   ],
+   "plazo": "2026-10-19",
+   "plazoTxt": "lunes 19-10-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a13a5de53792fe7",
+   "respuestas": [
+    {
+     "id": "1a144aaaad6d1045",
+     "fecha": "2026-10-16T12:23:06Z",
+     "de": "Ramón Olguín",
+     "texto": "Aporta los protocolos de ensayo aplicables."
+    },
+    {
+     "id": "1a144d1e06e0e405",
+     "fecha": "2026-10-16T13:05:54Z",
+     "de": "Ramón Olguín",
+     "texto": "Envía la presentación ministerial de la norma."
+    },
+    {
+     "id": "1a15468e8bd3210c",
+     "fecha": "2026-10-19T13:45:10Z",
+     "de": "Flora Iturra",
+     "texto": "Entrega la fila N°15 completa, en plazo."
+    },
+    {
+     "id": "1a15491e34102755",
+     "fecha": "2026-10-19T14:29:54Z",
+     "de": "Marcelo Beratto",
+     "texto": "Agradece."
+    }
+   ]
+  },
+  {
+   "id": "1a1369cfd01c78f4",
+   "fecha": "2026-10-13T18:53:26Z",
+   "tipo": "Instrucción",
+   "materia": "Planillas para registro de observaciones (Rev. A)",
+   "instruccion": "Remite seis planillas preliminares y pide sugerencias de mejora antes de cargarlas en Drive el jueves 15-10.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": "2026-10-15",
+   "plazoTxt": "jueves 15-10-2026",
+   "estado": "Cerrada",
+   "alerta": "No constan en el buzón comentarios a las planillas; se cierra porque la revisión se completó con ellas.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a1369cfd01c78f4",
+   "respuestas": [
+    {
+     "id": "f102",
+     "fecha": "2026-11-20T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°102, de 20-11-2026: remite observaciones a los Criterios y Bases de Diseño (Rev. A)."
+    }
+   ]
+  },
+  {
+   "id": "1a134ff80215cbee",
+   "fecha": "2026-10-13T11:22:00Z",
+   "tipo": "Convocatoria",
+   "materia": "Coordinación del equipo técnico",
+   "instruccion": "Reunión por Google Meet, de 10:00 a 11:00.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "martes 13-10-2026, 10:00",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a134ff80215cbee",
+   "respuestas": []
+  },
+  {
+   "id": "1a121035b1541bfd",
+   "fecha": "2026-10-09T14:13:36Z",
+   "tipo": "Instrucción",
+   "materia": "Folios N°67 y N°68: inicio de revisión de Criterios y Bases de Diseño (Rev. A)",
+   "instruccion": "Iniciar la revisión de las USCI N°1, 2, 3, 4, 6 y 7. Fija un plazo interno de 30 días para analizar las conclusiones con la IF antes del pronunciamiento.",
+   "responsables": [
+    "Luis Medina",
+    "Diego Aburto",
+    "Equipo técnico"
+   ],
+   "plazo": "2026-11-06",
+   "plazoTxt": "plazo interno: viernes 06-11-2026; plazo total: viernes 20-11-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a121035b1541bfd",
+   "respuestas": [
+    {
+     "id": "1a121128ba792ab8",
+     "fecha": "2026-10-09T14:30:00Z",
+     "de": "Marco Matamala",
+     "texto": "Acusa recibo."
+    },
+    {
+     "id": "1a1214251db07ea7",
+     "fecha": "2026-10-09T15:22:00Z",
+     "de": "Guillermo Moreno",
+     "texto": "Pide lineamientos sobre el alcance de su revisión."
+    },
+    {
+     "id": "1a13be2865600dc7",
+     "fecha": "2026-10-14T19:27:00Z",
+     "de": "Luis Medina",
+     "texto": "Distribuye la planilla de asignación de documentos por profesional."
+    },
+    {
+     "id": "f102",
+     "fecha": "2026-11-20T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°102, de 20-11-2026: remite observaciones a los Criterios y Bases de Diseño (Rev. A)."
+    }
+   ]
+  },
+  {
+   "id": "1a11d1940bf46eef",
+   "fecha": "2026-10-08T19:59:04Z",
+   "tipo": "Convocatoria",
+   "materia": "Reunión presencial con la gerencia de la SC",
+   "instruccion": "Informa la reunión con la IF y requiere la presencia del equipo para las presentaciones del personal.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "martes 13-10-2026, en la tarde",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a11d1940bf46eef",
+   "respuestas": [
+    {
+     "id": "1a120e3eb8d87eae",
+     "fecha": "2026-10-09T13:39:00Z",
+     "de": "Theo Rojas",
+     "texto": "Acusa recibo."
+    }
+   ]
+  },
+  {
+   "id": "1a11b43f60557b25",
+   "fecha": "2026-10-08T11:46:43Z",
+   "tipo": "Instrucción",
+   "materia": "Criterio: alcance de «procesos de agua» en el perfil de Ingeniero de Procesos",
+   "instruccion": "Ante consulta del Jefe de Proyectos, define que, si las BALI o los TDR no especifican el tipo de proceso, la exigencia se aplica a todo el conjunto: agua potable, aguas servidas, riles, industriales y desalinización.",
+   "responsables": [
+    "Luis Medina"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a11b43f60557b25",
+   "respuestas": []
+  },
+  {
+   "id": "1a11b4b43e10416c",
+   "fecha": "2026-10-08T11:34:26Z",
+   "tipo": "Instrucción",
+   "materia": "Presentación sobre microtuneladora para la jefatura de la DGC",
+   "instruccion": "Actualizar la presentación: solución en zanja, solución con microtuneladora, comparación de ventajas y desventajas, e información que debe entregar la SC. La IF la expondría el viernes 09-10.",
+   "responsables": [
+    "Pablo Aguilera"
+   ],
+   "plazo": "2026-10-08",
+   "plazoTxt": "para la reunión del viernes 09-10-2026",
+   "estado": "Respondida",
+   "alerta": "Entrega posterior a la hora requerida, según el Jefe de Asesoría. La instrucción escrita no fijó hora de entrega.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a11b4b43e10416c",
+   "respuestas": [
+    {
+     "id": "1a11dca2058b30e0",
+     "fecha": "2026-10-08T23:12:00Z",
+     "de": "Pablo Aguilera",
+     "texto": "Entrega la presentación, visada por Marco Matamala y Theo Rojas, a las 20:12."
+    },
+    {
+     "id": "1a120ac9b64bec15",
+     "fecha": "2026-10-09T12:38:49Z",
+     "de": "Marcelo Beratto",
+     "texto": "Señala que se requería el 08-10 temprano en la tarde; la IF usó la presentación de la semana anterior. Convoca a analizarlo el martes siguiente."
+    }
+   ]
+  },
+  {
+   "id": "1a11698fc36725f7",
+   "fecha": "2026-10-07T13:41:07Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "PEB Rev. C: informe a la IF",
+   "instruccion": "Informa que solo subsiste la Observación N°8 (procedimiento IFC) y sugiere aprobar. Consulta si procede derivar esta versión a la DOH.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a11698fc36725f7",
+   "respuestas": [
+    {
+     "id": "1a1175dfe294889f",
+     "fecha": "2026-10-07T17:16:00Z",
+     "de": "Lorena Araya (IF)",
+     "texto": "Solicita apoyo de revisión a la Unidad de Proyectos de la DGC."
+    },
+    {
+     "id": "1a13fad98b5bab16",
+     "fecha": "2026-10-15T13:08:00Z",
+     "de": "Natalia Opgaard (DGC)",
+     "texto": "Entrega su minuta de revisión."
+    },
+    {
+     "id": "f80",
+     "fecha": "2026-10-23T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°80, de 23-10-2026: responde a la entrega del PEB (Rev. C)."
+    }
+   ]
+  },
+  {
+   "id": "1a112d9973ec188c",
+   "fecha": "2026-10-06T20:13:12Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°66: revisión del PEB (Rev. C)",
+   "instruccion": "Revisar el PEB Rev. C y pronunciarse, ciñéndose a las materias observadas en el Folio N°52.",
+   "responsables": [
+    "Luis Medina"
+   ],
+   "plazo": "2026-10-13",
+   "plazoTxt": "el correo dice «martes 13 de febrero»; se entiende martes 13-10-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a112d9973ec188c",
+   "respuestas": [
+    {
+     "id": "1a1130a2fc029441",
+     "fecha": "2026-10-06T21:06:00Z",
+     "de": "Luis Medina",
+     "texto": "Entrega la revisión el mismo día."
+    },
+    {
+     "id": "1a1166756a835729",
+     "fecha": "2026-10-07T12:47:00Z",
+     "de": "Luis Medina",
+     "texto": "Aclara el alcance del intercambio en formato IFC."
+    },
+    {
+     "id": "f80",
+     "fecha": "2026-10-23T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°80, de 23-10-2026: responde a la entrega del PEB (Rev. C)."
+    }
+   ]
+  },
+  {
+   "id": "1a11107e4584269f",
+   "fecha": "2026-10-06T11:44:38Z",
+   "tipo": "Gestión CyD",
+   "materia": "Contratación de especialidades: primera propuesta",
+   "instruccion": "Informa a Patricio Schuster (CyD) la necesidad de especialistas sísmico, geotécnico y de arquitectura, urbanismo y OGUC, además de asesorías puntuales para la Fase 2.",
+   "responsables": [
+    "Patricio Schuster (CyD)"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "Reemplazada por la Rev. B, de 20-10-2026.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a11107e4584269f",
+   "respuestas": [
+    {
+     "id": "1a11c2f4ca440218",
+     "fecha": "2026-10-08T15:43:00Z",
+     "de": "Patricio Schuster",
+     "texto": "Pide el artículo 1.10.1.3 de las BALI."
+    },
+    {
+     "id": "1a11c421e155cbfc",
+     "fecha": "2026-10-08T16:04:00Z",
+     "de": "Marcelo Beratto",
+     "texto": "Envía el artículo y precisa que se refiere al revisor que contrata la SC."
+    }
+   ]
+  },
+  {
+   "id": "1a0f8b791cedbed9",
+   "fecha": "2026-10-01T18:26:01Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Carta GCC-1-26042-007: documentos protocolizados",
+   "instruccion": "Remite la Resolución N°55, de 19-08-2026, protocolizada, y la carta que informa el ingreso de la garantía de fiel cumplimiento.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0f8b791cedbed9",
+   "respuestas": []
+  },
+  {
+   "id": "1a0f307da693e85f",
+   "fecha": "2026-09-30T15:55:58Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Ord. N°14 y N°15: especialista en gestión e hitos contractuales",
+   "instruccion": "Remite las propuestas de oficio y sus respaldos para formalizar la aprobación del profesional.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0f307da693e85f",
+   "respuestas": [
+    {
+     "id": "1a0f37e2672f6c03",
+     "fecha": "2026-09-30T18:05:00Z",
+     "de": "Lorena Araya (IF)",
+     "texto": "Devuelve los documentos firmados y pide ingresarlos a la oficina de partes de la DGC."
+    }
+   ]
+  },
+  {
+   "id": "1a0f2b3160d4f580",
+   "fecha": "2026-09-30T14:23:24Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Planilla de hitos contractuales (plataforma Monday)",
+   "instruccion": "Remite a la IF, en el plazo pedido, la planilla de hitos del contrato de concesión solicitada por la DGC.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": "2026-09-30",
+   "plazoTxt": "miércoles 30-09-2026",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0f2b3160d4f580",
+   "respuestas": []
+  },
+  {
+   "id": "1a0f23ba49ed25a7",
+   "fecha": "2026-09-30T12:12:58Z",
+   "tipo": "Instrucción",
+   "materia": "Necesidad de especialistas (numeral VI.16 de los TDR)",
+   "instruccion": "Evaluar, según la especialidad de cada integrante, la necesidad de apoyo adicional para las etapas de revisión de ingeniería, y presentar una propuesta fundada.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": "2026-10-02",
+   "plazoTxt": "viernes 02-10-2026",
+   "estado": "Respondida",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0f23ba49ed25a7",
+   "respuestas": [
+    {
+     "id": "1a0fc8262a4b7e7f",
+     "fecha": "2026-10-02T12:06:25Z",
+     "de": "Guillermo Moreno",
+     "texto": "Propone un especialista en Instrumentación y Control."
+    },
+    {
+     "id": "1a0fcbd154e3425f",
+     "fecha": "2026-10-02T13:10:30Z",
+     "de": "Marcelo Beratto",
+     "texto": "Aclara que el contrato ya lo contempla desde el 10-11."
+    },
+    {
+     "id": "1a0fcf7152764b5f",
+     "fecha": "2026-10-02T14:13:49Z",
+     "de": "Pablo Aguilera",
+     "texto": "Propone dos especialistas para su área, entre ellos uno sísmico."
+    },
+    {
+     "id": "1a10c50c6be66f39",
+     "fecha": "2026-10-05T13:46:22Z",
+     "de": "Luis Medina",
+     "texto": "Propone un especialista geotécnico y adelantar el ingreso de Instrumentación y Control y del revisor BIM."
+    },
+    {
+     "id": "1a155538bfb63d6f",
+     "fecha": "2026-10-19T18:01:28Z",
+     "de": "Pablo Aguilera",
+     "texto": "Tras revisar los Folios N°67 y N°68, concluye que esos especialistas no son necesarios."
+    }
+   ]
+  },
+  {
+   "id": "1a0ee61df012b140",
+   "fecha": "2026-09-29T18:16:00Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Estados financieros de la SC al 30-06-2026 (Ord. N°19)",
+   "instruccion": "Propone el oficio que deriva a la División de Finanzas de la DGC los estados financieros informados en el Folio N°57.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0ee61df012b140",
+   "respuestas": [
+    {
+     "id": "1a1126c2e68adb48",
+     "fecha": "2026-10-06T18:13:46Z",
+     "de": "Marcelo Beratto",
+     "texto": "Envía el Ord. N°19 para firma."
+    },
+    {
+     "id": "1a1129e1de13bd1e",
+     "fecha": "2026-10-06T19:08:00Z",
+     "de": "Lorena Araya (IF)",
+     "texto": "Devuelve el oficio firmado, con ajustes."
+    }
+   ]
+  },
+  {
+   "id": "1a0e9765899fd159",
+   "fecha": "2026-09-28T19:20:00Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "PEPID aprobado por la DOH: propuesta de Folio",
+   "instruccion": "La IF pidió preparar el Folio a partir del Ord. DOH N°2516. El Jefe de Asesoría informa que el borrador quedó en la carpeta compartida del LOD.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0e9765899fd159",
+   "respuestas": [
+    {
+     "id": "1a0e9b9cea8fe1eb",
+     "fecha": "2026-09-28T20:34:00Z",
+     "de": "Marcelo Beratto",
+     "texto": "Confirma la carga del borrador."
+    },
+    {
+     "id": "f58",
+     "fecha": "2026-09-29T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°58, de 29-09-2026: aprueba el PEPID (Rev. C)."
+    }
+   ]
+  },
+  {
+   "id": "1a0d3a285d29a6ca",
+   "fecha": "2026-09-24T13:37:02Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°10: Gerente General y Gerente Técnico de la SC",
+   "instruccion": "Revisar los antecedentes según los perfiles de las BALI y preparar la respuesta en formato de informe.",
+   "responsables": [
+    "Diego Aburto"
+   ],
+   "plazo": "2026-09-28",
+   "plazoTxt": "lunes 28-09-2026",
+   "estado": "Respondida",
+   "alerta": "El visor no registra un Folio de la IF que cite el N°10. La SC informó el reemplazo del Gerente General en el Folio N°117, de 17-12-2026. El correo cita el artículo «1.711»; se entiende 1.7.11.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0d3a285d29a6ca",
+   "respuestas": [
+    {
+     "id": "1a0d429437daa289",
+     "fecha": "2026-09-24T16:04:00Z",
+     "de": "Guillermo Moreno",
+     "texto": "Envía a Diego Aburto lo solicitado, el mismo día."
+    }
+   ]
+  },
+  {
+   "id": "1a0c90345fb7a96c",
+   "fecha": "2026-09-22T13:08:25Z",
+   "tipo": "Instrucción",
+   "materia": "Tres borradores de Folio individuales",
+   "instruccion": "Preparar por separado un borrador de Folio para el informe topográfico, el geotécnico y el de reemplazo de zanja por microtúnel.",
+   "responsables": [
+    "Luis Medina"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0c90345fb7a96c",
+   "respuestas": [
+    {
+     "id": "1a0c9751d5b138b7",
+     "fecha": "2026-09-22T14:11:00Z",
+     "de": "Luis Medina",
+     "texto": "Envía el borrador propuesto."
+    },
+    {
+     "id": "1a0ce466113a590f",
+     "fecha": "2026-09-23T12:38:00Z",
+     "de": "Luis Medina",
+     "texto": "Envía los informes con las portadas corregidas."
+    },
+    {
+     "id": "f62",
+     "fecha": "2026-10-01T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°62, de 01-10-2026: topografía."
+    },
+    {
+     "id": "f63",
+     "fecha": "2026-10-01T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°63, de 01-10-2026: geotecnia."
+    },
+    {
+     "id": "f64",
+     "fecha": "2026-10-01T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°64, de 01-10-2026: microtúnel."
+    }
+   ]
+  },
+  {
+   "id": "1a0c5be174743735",
+   "fecha": "2026-09-21T20:52:31Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°47: Revisor Estructural Independiente",
+   "instruccion": "Revisar los antecedentes de la SC, verificar si cubren las observaciones del Folio N°40 y entregar la respuesta en formato de informe (art. 1.10.1.3 de las BALI).",
+   "responsables": [
+    "Pablo Aguilera",
+    "Equipo técnico"
+   ],
+   "plazo": "2026-09-23",
+   "plazoTxt": "miércoles 23-09-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0c5be174743735",
+   "respuestas": [
+    {
+     "id": "1a0cb56fdd48b61b",
+     "fecha": "2026-09-22T22:57:00Z",
+     "de": "Pablo Aguilera",
+     "texto": "Entrega lo solicitado, dentro del plazo."
+    },
+    {
+     "id": "1a0ce82a148ff0e1",
+     "fecha": "2026-09-23T13:44:00Z",
+     "de": "Luis Medina",
+     "texto": "Adjunta el informe con el formato actualizado."
+    },
+    {
+     "id": "f54",
+     "fecha": "2026-09-24T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°54, de 24-09-2026: entrega la revisión de antecedentes del revisor."
+    }
+   ]
+  },
+  {
+   "id": "1a0c492796b58088",
+   "fecha": "2026-09-21T15:25:12Z",
+   "tipo": "Instrucción",
+   "materia": "Verificar tres informes técnicos y preparar borradores de LOD",
+   "instruccion": "Apoyar la verificación de los informes de microtunelación, topografía y mecánica de suelos y, en paralelo, preparar los borradores de Folio para proponer las respuestas a la IF.",
+   "responsables": [
+    "Luis Medina"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0c492796b58088",
+   "respuestas": [
+    {
+     "id": "1a0c5c293f873d14",
+     "fecha": "2026-09-21T20:57:00Z",
+     "de": "Luis Medina",
+     "texto": "Envía una presentación de los tres temas para verificar su coherencia con los informes."
+    },
+    {
+     "id": "1a0c91bd731f97cd",
+     "fecha": "2026-09-22T12:33:00Z",
+     "de": "Luis Medina",
+     "texto": "Entrega el análisis: los tres antecedentes requieren complementación."
+    }
+   ]
+  },
+  {
+   "id": "1a0b01faf96ece0e",
+   "fecha": "2026-09-17T16:07:00Z",
+   "tipo": "Instrucción",
+   "materia": "Despachar el Ord. IF N°10 a la DOH",
+   "instruccion": "Remitir el Ord. N°10 y sus adjuntos a la oficina de partes de la DOH.",
+   "responsables": [
+    "Fabiola Lizama"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0b01faf96ece0e",
+   "respuestas": [
+    {
+     "id": "1a0e9623445660f4",
+     "fecha": "2026-09-28T18:58:00Z",
+     "de": "Lorena Araya (IF)",
+     "texto": "Reenvía el Ord. DOH N°2516, que aprueba el PEPID; acredita la recepción del oficio."
+    }
+   ]
+  },
+  {
+   "id": "1a0afe17c8906ca1",
+   "fecha": "2026-09-17T14:59:24Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Ord. N°10 a la DOH: entrega del PEPID (Rev. C)",
+   "instruccion": "Remite a la IF la propuesta de oficio y consulta por el envío de anexos mediante enlace.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0afe17c8906ca1",
+   "respuestas": [
+    {
+     "id": "1a0b01b4a2166d7c",
+     "fecha": "2026-09-17T16:02:00Z",
+     "de": "Lorena Araya (IF)",
+     "texto": "Devuelve el documento firmado."
+    }
+   ]
+  },
+  {
+   "id": "1a0afc3eb1afdb42",
+   "fecha": "2026-09-17T14:27:00Z",
+   "tipo": "Instrucción",
+   "materia": "Índice de las BALI en texto",
+   "instruccion": "Generar en texto el índice de las BALI, a partir del documento Word adjunto.",
+   "responsables": [
+    "Luis Medina"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0afc3eb1afdb42",
+   "respuestas": [
+    {
+     "id": "1a0c3b9d7fad748a",
+     "fecha": "2026-09-21T11:28:00Z",
+     "de": "Luis Medina",
+     "texto": "Entrega el documento con índice y lo distribuye al equipo."
+    },
+    {
+     "id": "1a0c5da6971ab8fc",
+     "fecha": "2026-09-21T21:23:00Z",
+     "de": "Marcelo Beratto",
+     "texto": "Agradece."
+    }
+   ]
+  },
+  {
+   "id": "1a0af9c73e3dfc16",
+   "fecha": "2026-09-17T13:44:02Z",
+   "tipo": "Instrucción",
+   "materia": "Microtúnel: estudio de la memoria del proyecto",
+   "instruccion": "Estudiar el documento comparativo entre microtúnel y zanja, y emitir un informe con conclusiones. A petición de la IF, programar una reunión presencial de exposición desde el 24-09.",
+   "responsables": [
+    "Marco Matamala",
+    "Equipo técnico"
+   ],
+   "plazo": "2026-09-25",
+   "plazoTxt": "viernes 25-09-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0af9c73e3dfc16",
+   "respuestas": [
+    {
+     "id": "1a0b06a1a913c122",
+     "fecha": "2026-09-17T17:28:00Z",
+     "de": "Marco Matamala",
+     "texto": "Acusa recibo e inicia el trabajo."
+    },
+    {
+     "id": "1a0c46a3dc8f8378",
+     "fecha": "2026-09-21T14:41:00Z",
+     "de": "Marco Matamala",
+     "texto": "Remite el pronunciamiento técnico, dentro del plazo."
+    },
+    {
+     "id": "f64",
+     "fecha": "2026-10-01T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°64, de 01-10-2026: responde a la propuesta de modificación de la Oferta Técnica (microtúnel)."
+    }
+   ]
+  },
+  {
+   "id": "1a0af73446748ff8",
+   "fecha": "2026-09-17T12:59:00Z",
+   "tipo": "Convocatoria",
+   "materia": "Capacitación: Sistema de Gestión Documental",
+   "instruccion": "Capacitación por Google Meet el lunes 21-09-2026, de 10:00 a 11:00.",
+   "responsables": [
+    "Equipo técnico"
+   ],
+   "plazo": null,
+   "plazoTxt": "lunes 21-09-2026, 10:00",
+   "estado": "Informativa",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0af73446748ff8",
+   "respuestas": [
+    {
+     "id": "1a0c624c72f40a98",
+     "fecha": "2026-09-21T22:44:00Z",
+     "de": "CyD",
+     "texto": "Informa la dirección del sistema (sgd.cydingenieria.com) y el manual."
+    }
+   ]
+  },
+  {
+   "id": "1a0af41c96fe3f9e",
+   "fecha": "2026-09-17T12:04:59Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°53: revisión del PEPID (Rev. C)",
+   "instruccion": "Revisar el PEPID Rev. C y los antecedentes de las revisiones A y B, para análisis y pronunciamiento, con apoyo del equipo técnico.",
+   "responsables": [
+    "Luis Medina"
+   ],
+   "plazo": "2026-10-09",
+   "plazoTxt": "plazo interno: viernes 09-10-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0af41c96fe3f9e",
+   "respuestas": [
+    {
+     "id": "1a0af6bfc3fd22eb",
+     "fecha": "2026-09-17T12:51:00Z",
+     "de": "Luis Medina",
+     "texto": "Entrega un informe resumen el mismo día y pide comentarios al equipo."
+    },
+    {
+     "id": "f58",
+     "fecha": "2026-09-29T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°58, de 29-09-2026: aprueba el PEPID (Rev. C)."
+    }
+   ]
+  },
+  {
+   "id": "1a0abacc8a0ebc7a",
+   "fecha": "2026-09-16T19:23:27Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°45: Plan de Exploración Geotécnica Terrestre (Rev. A)",
+   "instruccion": "Revisar el plan, la metodología y el KMZ de exploraciones propuestas, y preparar un informe técnico.",
+   "responsables": [
+    "Pablo Aguilera",
+    "Equipo técnico"
+   ],
+   "plazo": "2026-09-23",
+   "plazoTxt": "miércoles 23-09-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0abacc8a0ebc7a",
+   "respuestas": [
+    {
+     "id": "1a0c46a3dc8f8378",
+     "fecha": "2026-09-21T14:41:00Z",
+     "de": "Marco Matamala",
+     "texto": "Remite el informe junto con los de topografía y microtúnel."
+    },
+    {
+     "id": "1a0e9d0ec24a1180",
+     "fecha": "2026-09-28T20:59:00Z",
+     "de": "Pablo Aguilera",
+     "texto": "Envía el pronunciamiento actualizado."
+    },
+    {
+     "id": "1a0ee4f6fb2b36dc",
+     "fecha": "2026-09-29T17:56:00Z",
+     "de": "Pablo Aguilera",
+     "texto": "Agrega las consideraciones de patrimonio cultural y arqueológico de las BALI."
+    },
+    {
+     "id": "1a0ee5a2a6e08f58",
+     "fecha": "2026-09-29T18:07:00Z",
+     "de": "Marcelo Beratto",
+     "texto": "Ingresa el documento a los borradores del LOD."
+    },
+    {
+     "id": "f63",
+     "fecha": "2026-10-01T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°63, de 01-10-2026: responde al Plan de Exploración Geotécnica Terrestre."
+    }
+   ]
+  },
+  {
+   "id": "1a0aba17ff104ae6",
+   "fecha": "2026-09-16T19:11:08Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°44: Plan de Trabajo de Topografía (Rev. A)",
+   "instruccion": "Revisar el plan, la metodología y los documentos del inciso f) del artículo 2.2.2.2.1, y generar un informe en formato CyD.",
+   "responsables": [
+    "Pablo Aguilera",
+    "Equipo técnico"
+   ],
+   "plazo": "2026-09-22",
+   "plazoTxt": "martes 22-09-2026",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0aba17ff104ae6",
+   "respuestas": [
+    {
+     "id": "1a0b04e9d49a86a2",
+     "fecha": "2026-09-17T16:58:00Z",
+     "de": "Theo Rojas",
+     "texto": "Acusa recibo."
+    },
+    {
+     "id": "1a0c46a3dc8f8378",
+     "fecha": "2026-09-21T14:41:00Z",
+     "de": "Marco Matamala",
+     "texto": "Remite los tres informes (topografía, geotecnia y microtúnel) con las revisiones de Pablo Aguilera y propias."
+    },
+    {
+     "id": "1a0c50d1a8080580",
+     "fecha": "2026-09-21T17:39:00Z",
+     "de": "Marco Matamala",
+     "texto": "Reenvía los informes con las observaciones de Theo Rojas."
+    },
+    {
+     "id": "f62",
+     "fecha": "2026-10-01T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°62, de 01-10-2026: responde al Plan de Trabajo de Topografía."
+    }
+   ]
+  },
+  {
+   "id": "1a0aa989c450cb19",
+   "fecha": "2026-09-16T14:21:00Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "PEB Rev. B: minuta actualizada y propuesta de Folio",
+   "instruccion": "Remite la minuta actualizada. Tras una segunda revisión se eliminan tres observaciones de la AIF: a las seis originales de la Rev. A se agregan cinco. Adjunta el texto propuesto para el LOD.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0aa989c450cb19",
+   "respuestas": [
+    {
+     "id": "f52",
+     "fecha": "2026-09-16T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°52, de 16-09-2026: observaciones al Plan de Ejecución BIM (Rev. B)."
+    },
+    {
+     "id": "1a0aad55c01d0d49",
+     "fecha": "2026-09-16T15:28:10Z",
+     "de": "Marcelo Beratto",
+     "texto": "Envía la segunda versión de la minuta y la propuesta de Folio en Word."
+    }
+   ]
+  },
+  {
+   "id": "1a0a9e79ea762819",
+   "fecha": "2026-09-16T11:08:28Z",
+   "tipo": "Instrucción",
+   "materia": "PEB Rev. B: revisar minuta de observaciones de la IF",
+   "instruccion": "Revisar en conjunto la minuta elaborada por la IF subrogante, verificar su suficiencia y complementarla si corresponde. Actividad prioritaria para esa mañana.",
+   "responsables": [
+    "Luis Medina"
+   ],
+   "plazo": "2026-09-16",
+   "plazoTxt": "miércoles 16-09-2026, en la mañana",
+   "estado": "Cerrada",
+   "alerta": "",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a0a9e79ea762819",
+   "respuestas": [
+    {
+     "id": "f52",
+     "fecha": "2026-09-16T12:00:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°52, de 16-09-2026: observaciones al Plan de Ejecución BIM (Rev. B)."
+    }
+   ]
+  }
+ ]
+}
