@@ -7,6 +7,7 @@
 <script src="assets/modo.js"></script>
 <link rel="stylesheet" href="assets/style.css">
 <link rel="stylesheet" href="assets/itto.css">
+<link rel="stylesheet" href="assets/pmi.css">
 <link rel="stylesheet" href="assets/temas.css">
 <link rel="stylesheet" href="assets/jefatura.css">
 </head>
@@ -81,7 +82,7 @@
     </button>
     <button type="button" role="tab" id="tab-itto" aria-controls="itto" aria-selected="false" tabindex="-1">
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="9" width="5" height="6" rx="1.4"/><rect x="9.5" y="9" width="5" height="6" rx="1.4"/><rect x="16.5" y="9" width="5" height="6" rx="1.4"/><path d="M7.5 12h2M14.5 12h2M12 15v3.5H5V15"/></svg>
-      Metodología ITTO
+      Metodología PMI
     </button>
     <button type="button" role="tab" id="tab-jefatura" aria-controls="jefatura" aria-selected="false" tabindex="-1">
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4.5" width="16" height="15.5" rx="2.5"/><path d="M7.5 9.5l1.4 1.4 2.3-2.6M7.5 15l1.4 1.4 2.3-2.6M14 10h3M14 15.5h3"/></svg>
@@ -146,9 +147,15 @@
   <section id="itto" class="itto" role="tabpanel" aria-labelledby="tab-itto" hidden>
     <div class="card itto-cab">
       <div class="itto-cab-txt">
-        <h2>Metodología ITTO · Proyectos de Ingeniería de Detalle</h2>
+        <h2>Metodología PMI · Proyectos de Ingeniería de Detalle</h2>
         <p class="hint" id="itto-marco"></p>
       </div>
+      <div class="pmi-vistas" id="pmi-vistas" role="tablist" aria-label="Vistas de la metodología PMI">
+        <button type="button" role="tab" data-v="cadena" aria-selected="true">Cadena ITTO</button>
+        <button type="button" role="tab" data-v="edt" aria-selected="false" tabindex="-1">EDT por USCI</button>
+        <button type="button" role="tab" data-v="cronograma" aria-selected="false" tabindex="-1">Cronograma e indicadores</button>
+      </div>
+      <div class="pmi-solo-cadena" data-panel="cadena">
       <div class="itto-grupos" id="itto-grupos" role="group" aria-label="Grupos de procesos PMI"></div>
       <div class="itto-avance" id="itto-avance" aria-live="polite"></div>
       <div class="itto-leyenda" aria-label="Notación gráfica">
@@ -158,15 +165,19 @@
         <span><b class="ly-ciclo" aria-hidden="true">↻</b>Sujeto al ciclo de revisión</span>
         <span><i class="ly-banda" aria-hidden="true"></i>Carril de control de la IF</span>
       </div>
+      </div>
     </div>
 
-    <div class="card itto-escena" id="itto-escena">
+    <div class="card itto-escena" id="itto-escena" data-panel="cadena">
       <div class="itto-plano"><div class="itto-pista" id="itto-pista" role="listbox" aria-label="Eslabones de la cadena ITTO"></div></div>
     </div>
 
-    <article class="card itto-det" id="itto-det" aria-live="polite"></article>
+    <article class="card itto-det" id="itto-det" aria-live="polite" data-panel="cadena"></article>
 
-    <section class="card itto-ciclo" id="itto-ciclo"></section>
+    <section class="card itto-ciclo" id="itto-ciclo" data-panel="cadena"></section>
+
+    <section class="card pmi-edt" id="pmi-edt" data-panel="edt" hidden aria-live="polite"></section>
+    <section class="card pmi-gantt" id="pmi-gantt" data-panel="cronograma" hidden></section>
 
     <p class="itto-fuente" id="itto-fuente"></p>
   </section>
@@ -186,5 +197,6 @@
 <script src="assets/tema.js"></script>
 <script src="assets/jefatura.js"></script>
 <script src="assets/itto.js"></script>
+<script src="assets/pmi.js"></script>
 </body>
 </html>

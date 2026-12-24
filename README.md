@@ -9,7 +9,7 @@ El visor consolida los folios intercambiados entre la Sociedad Concesionaria Des
 | Elemento | Descripción |
 |---|---|
 | **Pestañas** | Bajo el encabezado, *Libro de Obra* (panel principal), *Metodología ITTO* y *Jefatura de Asesoría*. La pestaña elegida se recuerda en el navegador y `#itto` abre directamente la segunda. |
-| **Metodología ITTO** | Cadena de los Proyectos de Ingeniería de Detalle con notación PMI: etapas del pipeline (procesos ITTO), conectores salida → entrada, **aprobaciones manuales de la IF** (puertas circulares con ✓, ! o pausa según el estado) y **carril de control de la IF** con las revisiones y controles de la IF. Los eslabones se clasifican por área de enfoque y dominio de desempeño del PMBOK® 8.ª ed. y citan su proceso de referencia (numeración de la 6.ª ed.). Cada eslabón muestra su estado real según el Libro de Obra; su ficha agrega criterio de aceptación, situación, folios, antecedentes habilitantes y responsables, plazos y multas de las BALI. Incluye el ciclo de revisión del art. 1.10.1.2.1, indicador de avance, leyenda de notación y filtro por área de enfoque. `#itto/<id>` abre un eslabón concreto. |
+| **Metodología PMI** | Pestaña con tres vistas (selector en su encabezado; `#itto`, `#itto/edt` y `#itto/cronograma` abren cada una). **Cadena ITTO**: etapas del pipeline con estado real del Libro de Obra, aprobaciones manuales de la IF, carril de control, áreas de enfoque y dominios del PMBOK® 8.ª ed., proceso de referencia y criterio de aceptación por eslabón. **EDT por USCI**: matriz de paquetes de trabajo (USCI × fase) con estado, último folio, parte que debe responder, vencimiento según el art. 1.10.1.2.1 y desvío frente a la línea base. **Cronograma e indicadores**: Gantt programado (línea base PEPID) vs. real (folios), con marcadores de ingreso, observación y vencimiento, hitos contractuales y seis indicadores de desempeño del cronograma (cumplimiento de entregas, ingresos a tiempo, desvío medio, aprobaciones obtenidas vs. programadas, ciclo medio de pronunciamiento de la IF y versiones por paquete). |
 | **Visualizar** | Menú de vistas: panel completo, acciones pendientes, estado de materias, registro de folios y modo presentación (rotación automática cada 12 s). |
 | **Especialidad** | Botón propio, separado de Visualizar, que filtra indicadores, tablas y registro por la especialidad de la Asesoría según el TDR AIF. Con un filtro activo, el botón cambia de color y muestra la especialidad elegida. |
 | **Profundidad** | Los indicadores y los botones se inclinan en 3D según la posición del cursor y se hunden al pulsarlos. Las opciones del menú Visualizar sobresalen levemente al recorrerlas. Se desactiva si el sistema pide reducir el movimiento. |
@@ -28,7 +28,8 @@ El visor consolida los folios intercambiados entre la Sociedad Concesionaria Des
 index.html                  Visor (HTML + CSS + JS, sin dependencias de red)
 assets/style.css, app.js    Estilos y lógica
 assets/profundidad.js       Efecto de profundidad 3D en indicadores y botones
-assets/itto.css, itto.js    Pestañas y pestaña Metodología ITTO (cadena tipo pipeline, estado real, ficha, ciclo de revisión)
+assets/itto.css, itto.js    Pestañas y vista Cadena ITTO de la pestaña Metodología PMI (cadena tipo pipeline, estado real, ficha, ciclo de revisión)
+assets/pmi.css, pmi.js      Vistas EDT por USCI y Cronograma e indicadores de la pestaña Metodología PMI
 assets/jefatura.css, .js     Botones con volumen y pestaña Jefatura de Asesoría
 assets/modo.js, tema.js     Aplicación temprana del tema guardado y menú Tema
 assets/temas.css            Definición de los doce temas de color (claros y oscuros) y del fondo de hoja
@@ -44,6 +45,7 @@ data/plazos.json            Plazos de respuesta de las BALI y regla aplicable a 
 data/especialidades.json    Especialidades según los cargos del TDR de la AIF (filtro Especialidad)
 data/ds15.json              Disposiciones del D.S. MOP N° 15/2026 (adjudicación) por materia, con hitos
 data/itto.json              Eslabones ITTO de la ingeniería de detalle (BALI y PEPID), grupos PMI y ciclo de revisión
+data/pmi.json               USCI, fases y línea base del PEPID para la EDT y el cronograma
 scripts/sync_drive.py       Sincronización Drive → data/
 scripts/config.json         ID de la carpeta de Drive y firmantes de cada parte
 .github/workflows/          Ejecución programada de la sincronización
@@ -93,6 +95,8 @@ El visor queda disponible en `https://<usuario>.github.io/Visor-Control-Proyecto
 
 > La clasificación inicial de los folios 1 a 88 se hizo por lectura de su asunto, sus referencias y el texto del pronunciamiento, con corte al 03/11/2026. El extractor se validó sin diferencias contra el texto de 83 de esos folios. La primera ejecución con `pypdf` debe revisarse, porque la extracción de texto puede variar entre bibliotecas.
 
-## Metodología ITTO
+## Metodología PMI
 
 `data/itto.json` define los eslabones de la cadena de ingeniería: grupo de procesos PMI, entradas, herramientas y técnicas, salidas, responsable y plazo, base contractual y multas. Las referencias contractuales provienen de las BALI refundidas (arts. 1.10.1.2, 1.10.1.2.1, 1.10.1.2.3, 1.15.6, 2.2.4 y 2.2.5). Cada eslabón declara en `materias` las materias del Libro de Obra que lo representan y en `habilitantes` las que condicionan su ejecución; el estado se recalcula con cada sincronización y con el botón Actualizar. Si un eslabón no tiene materias, se muestra *Por iniciar* con el texto de `sin_registro`. Al crear en `materias.json` una materia que corresponda a un eslabón (por ejemplo, Fase 2 o PID aprobados), agregue su identificador al eslabón. Las fechas programadas provienen del PEPID Versión B y son referenciales; la Rev. C aprobada (F58) debe usarse para contrastarlas.
+
+La EDT y el cronograma leen `data/pmi.json`: cada USCI declara su línea base por fase (`inicio`, `ingreso` de la versión A y `aprobacion`) o `null` si la fase no aplica, y cada fase declara en `materias` las materias del Libro de Obra que la representan. El número de USCI y la versión se leen del asunto de cada folio, o de los folios que éste referencia. Cuando el Libro de Obra abra materias para la Fase 2 o la Fase 3, agregue su identificador a la fase correspondiente; cuando se disponga del Gantt del PEPID Rev. C (exportado en XML desde MS Project), reemplace las fechas de línea base.

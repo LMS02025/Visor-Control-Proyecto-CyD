@@ -1,0 +1,211 @@
+{
+  "titulo": "Metodología PMI · Proyectos de Ingeniería de Detalle",
+  "fases": [
+    {
+      "id": "F1",
+      "nombre": "Fase 1",
+      "sub": "Criterios y bases de diseño",
+      "materias": [
+        "M09"
+      ]
+    },
+    {
+      "id": "F2",
+      "nombre": "Fase 2",
+      "sub": "Ingeniería básica",
+      "materias": []
+    },
+    {
+      "id": "F3",
+      "nombre": "Fase 3",
+      "sub": "Ingeniería de detalle (PID)",
+      "materias": []
+    }
+  ],
+  "usci": [
+    {
+      "n": 1,
+      "nombre": "Torre de Captación",
+      "grupo": "Obras marítimas",
+      "linea_base": {
+        "F1": {
+          "inicio": "2026-06-26",
+          "ingreso": "2026-09-24",
+          "aprobacion": "2026-12-17"
+        },
+        "F2": {
+          "inicio": "2026-06-26",
+          "ingreso": "2027-01-12",
+          "aprobacion": "2027-04-06"
+        },
+        "F3": {
+          "inicio": "2026-09-29",
+          "ingreso": "2027-04-12",
+          "aprobacion": "2027-08-16"
+        }
+      },
+      "nota": null
+    },
+    {
+      "n": 2,
+      "nombre": "Inmisario y Emisario Submarino",
+      "grupo": "Obras marítimas",
+      "linea_base": {
+        "F1": {
+          "inicio": "2026-06-26",
+          "ingreso": "2026-09-24",
+          "aprobacion": "2026-12-17"
+        },
+        "F2": {
+          "inicio": "2026-06-26",
+          "ingreso": "2027-01-12",
+          "aprobacion": "2027-04-06"
+        },
+        "F3": {
+          "inicio": "2026-09-29",
+          "ingreso": "2027-04-12",
+          "aprobacion": "2027-08-16"
+        }
+      },
+      "nota": null
+    },
+    {
+      "n": 3,
+      "nombre": "Planta Elevadora de Agua de Mar e Impulsión",
+      "grupo": "Obras marítimas",
+      "linea_base": {
+        "F1": {
+          "inicio": "2026-06-26",
+          "ingreso": "2026-09-24",
+          "aprobacion": "2026-12-17"
+        },
+        "F2": {
+          "inicio": "2026-06-26",
+          "ingreso": "2027-01-12",
+          "aprobacion": "2027-04-06"
+        },
+        "F3": {
+          "inicio": "2026-09-29",
+          "ingreso": "2027-04-12",
+          "aprobacion": "2027-08-16"
+        }
+      },
+      "nota": null
+    },
+    {
+      "n": 4,
+      "nombre": "Planta Desaladora de Agua de Mar (PDAM)",
+      "grupo": "Planta desaladora",
+      "linea_base": {
+        "F1": {
+          "inicio": "2026-06-26",
+          "ingreso": "2026-09-24",
+          "aprobacion": "2026-12-17"
+        },
+        "F2": {
+          "inicio": "2026-06-26",
+          "ingreso": "2027-01-12",
+          "aprobacion": "2027-04-06"
+        },
+        "F3": {
+          "inicio": "2026-09-29",
+          "ingreso": "2027-04-12",
+          "aprobacion": "2027-08-16"
+        }
+      },
+      "nota": null
+    },
+    {
+      "n": 5,
+      "nombre": "Movimiento de Tierras PDAM y PEAM",
+      "grupo": "Obras tempranas",
+      "linea_base": {
+        "F1": null,
+        "F2": null,
+        "F3": {
+          "inicio": "2027-01-12",
+          "ingreso": "2027-02-01",
+          "aprobacion": "2027-06-07"
+        }
+      },
+      "nota": "Paquete de obras tempranas: el PEPID lo desarrolla en una sola fase de ingeniería de detalle."
+    },
+    {
+      "n": 6,
+      "nombre": "Obras de Conducción",
+      "grupo": "Conducción y almacenamiento",
+      "linea_base": {
+        "F1": {
+          "inicio": "2026-06-26",
+          "ingreso": "2026-09-24",
+          "aprobacion": "2026-12-17"
+        },
+        "F2": {
+          "inicio": "2026-06-26",
+          "ingreso": "2027-01-12",
+          "aprobacion": "2027-04-06"
+        },
+        "F3": {
+          "inicio": "2026-09-29",
+          "ingreso": "2027-04-12",
+          "aprobacion": "2027-08-16"
+        }
+      },
+      "nota": null
+    },
+    {
+      "n": 7,
+      "nombre": "Estanque de Almacenamiento",
+      "grupo": "Conducción y almacenamiento",
+      "linea_base": {
+        "F1": {
+          "inicio": "2026-06-26",
+          "ingreso": "2026-09-24",
+          "aprobacion": "2026-12-17"
+        },
+        "F2": {
+          "inicio": "2026-06-26",
+          "ingreso": "2027-01-12",
+          "aprobacion": "2027-04-06"
+        },
+        "F3": {
+          "inicio": "2026-09-29",
+          "ingreso": "2027-04-12",
+          "aprobacion": "2027-08-16"
+        }
+      },
+      "nota": null
+    },
+    {
+      "n": 8,
+      "nombre": "Línea Eléctrica",
+      "grupo": "Línea eléctrica",
+      "linea_base": {
+        "F1": {
+          "inicio": "2026-08-15",
+          "ingreso": "2026-11-13",
+          "aprobacion": "2027-02-05"
+        },
+        "F2": null,
+        "F3": {
+          "inicio": "2026-09-29",
+          "ingreso": "2027-04-12",
+          "aprobacion": "2027-08-16"
+        }
+      },
+      "nota": "Paquete acotado: el PEPID integra la ingeniería básica en la fase de ingeniería de detalle."
+    }
+  ],
+  "hitos": [
+    {
+      "fecha": "2027-04-12",
+      "texto": "Plazo último PID"
+    },
+    {
+      "fecha": "2027-08-16",
+      "texto": "Aprob. último PID"
+    }
+  ],
+  "linea_base_fuente": "PEPID Versión B (DCOQ-SAC-Z1-ING-PG-0001, agosto 2026), Anexo 1 Carta Gantt. La versión aprobada es la Rev. C (F58); su Gantt está en formato MS Project (.mpp) y debe cargarse aquí para que la línea base sea la vigente.",
+  "reglas": "Los estados se derivan de los folios del Libro de Obra de cada materia de fase: el número de USCI se lee del asunto del folio o, si no figura, de los folios que éste referencia. Plazos según art. 1.10.1.2.1 y el cómputo de data/plazos.json: 42 días para el primer pronunciamiento de la IF, 21 días para la respuesta de la SC y 21 días para el pronunciamiento sobre las respuestas; días corridos, contados desde el día siguiente al folio y prorrogados al primer día hábil si vencen en día inhábil."
+}
