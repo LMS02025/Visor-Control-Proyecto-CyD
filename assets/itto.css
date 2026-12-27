@@ -368,3 +368,13 @@ body.tab-itto .foot { display: none; }
 .itto-avance b, .itto-grupos .n { font-family: var(--mono); }
 .nodo .ciclo { z-index: 3; }
 .nodo.en-curso::after { z-index: 1; }
+
+/* Menú Visualizar dentro de la pestaña Libro de Obra */
+.menu-tab { display: inline-flex; }
+.menu-tab .menu-list { left: 0; right: auto; top: calc(100% + 12px); min-width: 280px; }
+.pestanas #tab-libro .cur { font-weight: 500; font-size: 13px; color: var(--label2); padding-left: 8px; margin-left: 2px; border-left: 1px solid color-mix(in srgb, currentColor 30%, transparent); }
+.pestanas #tab-libro[aria-selected=true] .cur { color: inherit; opacity: .82; }
+.pestanas #tab-libro .flecha { width: 15px; height: 15px; margin-left: -2px; transition: transform .2s; }
+.pestanas #tab-libro[aria-selected=false] .flecha, .pestanas #tab-libro[aria-selected=false] .cur { display: none; }
+.pestanas #tab-libro[aria-expanded=true] .flecha { transform: rotate(180deg); }
+.pestanas-fila { position: relative; z-index: 40; }

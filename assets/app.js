@@ -303,11 +303,14 @@
     e.currentTarget.title = audio.on ? 'Sonido activado' : 'Sonido desactivado'; if (audio.on) play('click');
   });
   // Dos menús independientes: Visualizar (vistas) y Especialidad (filtro).
-  const MENUS = [['#btn-ver', '#menu-ver'], ['#btn-esp', '#menu-esp-list']];
+  // El menú Visualizar vive dentro de la pestaña Libro de Obra: si la pestaña ya está activa,
+  // pulsarla abre o cierra el menú; si no, solo la activa.
+  const MENUS = [['#tab-libro', '#menu-ver'], ['#btn-esp', '#menu-esp-list']];
   function cerrarMenus(excepto) { MENUS.forEach(([b, m]) => { if (m === excepto) return; $(m).hidden = true; $(b).setAttribute('aria-expanded', 'false'); }); }
-  MENUS.forEach(([b, m]) => $(b).addEventListener('click', () => {
+  MENUS.forEach(([b, m]) => $(b).addEventListener('click', (e) => {
+    if (b === '#tab-libro' && (e.target.closest('#menu-ver') || $(b).getAttribute('aria-selected') !== 'true')) { cerrarMenus(); return; }
     unlock(); play('click'); cerrarMenus(m); const l = $(m); l.hidden = !l.hidden; $(b).setAttribute('aria-expanded', String(!l.hidden));
-  }));
+  }, true));
   document.addEventListener('click', (e) => { if (!e.target.closest('.menu')) cerrarMenus(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') cerrarMenus(); });
   const menu = $('#menu-ver');
