@@ -1934,5 +1934,21 @@
   "refs": "109",
   "adjuntos": 9,
   "enlace": "https://drive.google.com/file/d/1Oez0UMCX6rUFajsHl8mG6oEL26PdZTlv/view"
+ },
+ {
+  "folio": 122,
+  "fecha": "2026-12-24",
+  "hora": "09:41",
+  "emisor": "IF",
+  "por": "Lorena Araya",
+  "para": "Angel Achau",
+  "tipo": "Entrega Información",
+  "prioridad": "Alta",
+  "materia_id": "M26",
+  "materia": "Accesos y ocupaciones en Ruta 5 concesionada (ORD. N° 031/2026)",
+  "asunto": "Pronunciamiento técnico sobre solicitud de habilitación provisoria de accesos a Ruta 5",
+  "refs": "",
+  "adjuntos": 7,
+  "enlace": "https://drive.google.com/file/d/1X-KX4eXoztpJ1m_UcDHjc76OIe6OmG2p/view"
  }
 ]
