@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T14:15:53Z",
+ "actualizado": "2026-12-28T13:06:22Z",
  "fuente": "Registro «Instrucciones de Jefatura de Asesoría» (claude.ai), alimentado desde el correo del Jefe de Asesoría y el Libro de Obra.",
  "registros": [
   {
@@ -80,7 +80,7 @@
    ],
    "plazo": "2026-12-23",
    "plazoTxt": "miércoles 23-12-2026",
-   "estado": "Respondida",
+   "estado": "Cerrada",
    "alerta": "",
    "nota": "",
    "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a29a4d6a3dbbee6",
@@ -96,6 +96,12 @@
      "fecha": "2026-12-23T18:10:26Z",
      "de": "Marcelo Beratto",
      "texto": "Precisa que lo planteado corresponde a la Ingeniería de Detalle de la obra definitiva y que a las obras provisorias se aplica un procedimiento menos rígido."
+    },
+    {
+     "id": "f122",
+     "fecha": "2026-12-24T12:41:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°122, de 24-12-2026: declara técnicamente factible la habilitación provisoria de los dos accesos desde la Ruta 5, sujeta a que la SC subsane siete condiciones; no aprueba accesos definitivos ni fija plazo."
     }
    ]
   },
