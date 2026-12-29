@@ -1,7 +1,24 @@
 {
- "actualizado": "2026-12-28T15:06:31Z",
+ "actualizado": "2026-12-29T12:06:26Z",
  "fuente": "Registro «Instrucciones de Jefatura de Asesoría» (claude.ai), alimentado desde el correo del Jefe de Asesoría y el Libro de Obra.",
  "registros": [
+  {
+   "id": "1a2c199d749b5289",
+   "fecha": "2026-12-29T11:39:59Z",
+   "tipo": "Respuesta a la IF",
+   "materia": "Folio N°114: remisión anticipada a la SC del estado de revisión de Criterios de Diseño (Rev. B)",
+   "instruccion": "Pone a disposición de la SC (Gabriela Chávez) la aplicación de consulta con el estado actualizado de la revisión de los Criterios y Bases de Diseño, Versión B, de las USCI N°1, 2, 3, 4, 6 y 7. Precisa que la información es preliminar y no constituye comunicación oficial ni pronunciamiento formal; busca que la SC analice con anticipación las materias aún observadas. La IF, Luis Medina y Diego Aburto van en copia.",
+   "responsables": [
+    "Marcelo Beratto"
+   ],
+   "plazo": null,
+   "plazoTxt": "",
+   "estado": "Informativa",
+   "alerta": "Remisión preliminar: el visor no registra aún un Folio de la IF que responda formalmente al N°114. No comprende la USCI N°8, cuya Rev. B ingresó por el Folio N°121.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a2c199d749b5289",
+   "respuestas": []
+  },
   {
    "id": "1a2bd2dbae05e49e",
    "fecha": "2026-12-28T15:03:39Z",
