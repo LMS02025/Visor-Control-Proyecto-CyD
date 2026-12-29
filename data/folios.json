@@ -1950,5 +1950,21 @@
   "refs": "",
   "adjuntos": 7,
   "enlace": "https://drive.google.com/file/d/1X-KX4eXoztpJ1m_UcDHjc76OIe6OmG2p/view"
+ },
+ {
+  "folio": 123,
+  "fecha": "2026-12-29",
+  "hora": "13:02",
+  "emisor": "SC",
+  "por": "Angel Achau",
+  "para": "Lorena Araya",
+  "tipo": "Entrega Información",
+  "prioridad": "Baja",
+  "materia_id": "M23",
+  "materia": "Información periódica y estados financieros",
+  "asunto": "Estados Financieros al 30 de septiembre de 2026.",
+  "refs": "57",
+  "adjuntos": 3,
+  "enlace": "https://drive.google.com/file/d/1tvZyU86kLRs-FvyrPSERJ_rrrIqfNrSr/view"
  }
 ]
