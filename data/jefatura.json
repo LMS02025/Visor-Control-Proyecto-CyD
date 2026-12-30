@@ -1,7 +1,25 @@
 {
- "actualizado": "2026-12-29T16:08:14Z",
+ "actualizado": "2026-12-30T15:06:24Z",
  "fuente": "Registro «Instrucciones de Jefatura de Asesoría» (claude.ai), alimentado desde el correo del Jefe de Asesoría y el Libro de Obra.",
  "registros": [
+  {
+   "id": "1a2c7702dfffde35",
+   "fecha": "2026-12-30T14:52:12Z",
+   "tipo": "Instrucción",
+   "materia": "Folio N°124: informe técnico sobre antecedentes complementarios de DPI y prospecciones marinas (Rev. B)",
+   "instruccion": "Revisar en forma integral los antecedentes con que la SC responde a las observaciones de la IF comunicadas por el Folio N°110, verificar que estén subsanadas y que la información sea suficiente y consistente, y elaborar un informe técnico con el análisis, los aspectos pendientes, si los hay, y el pronunciamiento final de la AIF. Coordina y lidera Marco Matamala, con participación del resto del equipo técnico según especialidad. Se pide dar prioridad a la actividad. Luis Medina, Diego Aburto y Andrea Cornejo van en copia.",
+   "responsables": [
+    "Marco Matamala",
+    "Equipo técnico"
+   ],
+   "plazo": "2027-01-06",
+   "plazoTxt": "miércoles 06-01-2027",
+   "estado": "Pendiente",
+   "alerta": "El asunto del correo indica que la SC «informa avance» a las observaciones, mientras que el texto señala que da respuesta a ellas: conviene verificar si la respuesta es completa. El Folio N°124 aún no figura en el visor.",
+   "nota": "",
+   "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a2c7702dfffde35",
+   "respuestas": []
+  },
   {
    "id": "1a2c2888ce58bad1",
    "fecha": "2026-12-29T16:00:45Z",
@@ -35,7 +53,14 @@
    "alerta": "Remisión preliminar: el visor no registra aún un Folio de la IF que responda formalmente al N°114. No comprende la USCI N°8, cuya Rev. B ingresó por el Folio N°121.",
    "nota": "",
    "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a2c199d749b5289",
-   "respuestas": []
+   "respuestas": [
+    {
+     "id": "1a2c76623cda8b2a",
+     "fecha": "2026-12-30T14:41:22Z",
+     "de": "Gabriela Chávez (SC)",
+     "texto": "Remite a la IF, a Marcelo Beratto y a Luis Medina, en hilo aparte, la planilla con las respuestas de la SC a las observaciones pendientes de la USCI N°4; cita un total de 315 observaciones pendientes informadas el lunes. Solicita dar por válidas las respuestas que acogen el comentario y difieren su atención a la Ingeniería Básica y a la de Detalle."
+    }
+   ]
   },
   {
    "id": "1a2bd2dbae05e49e",
