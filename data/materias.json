@@ -174,10 +174,10 @@
   "materia_id": "M20",
   "materia": "Campaña de sondajes marinos",
   "articulo": "Art. 2.2.2.2.4",
-  "folios": "76;91;105;110",
-  "estado": "Observado",
-  "responde": "SC",
-  "situacion": "IF no aprueba los antecedentes complementarios Rev. B (F105) ni recomienda el inicio de las prospecciones geotécnicas marinas: las cuatro observaciones quedan parcialmente subsanadas; la SC debe acreditar la autorización definitiva de la Capitanía de Puerto, procedimientos aprobados (O-02), programa de sondajes concordante y Anexo 2 actualizado y suscrito, según informe técnico AIF adjunto (F110)."
+  "folios": "76;91;105;110;124",
+  "estado": "En revisión",
+  "responde": "IF",
+  "situacion": "SC informa el avance de las observaciones del F110: cuenta con la autorización del SHOA, pero la autorización definitiva de la Capitanía de Puerto de Coquimbo sigue pendiente (antecedentes en revisión en Valparaíso); remite nueva minuta de respuestas, procedimiento DPI-PTS-002 Rev. C y antecedentes complementarios; pendiente revisión de la IF, sin autorización para iniciar las prospecciones marinas (F124)."
  },
  {
   "materia_id": "M21",
@@ -210,10 +210,10 @@
   "materia_id": "M24",
   "materia": "Pagos y aspectos tributarios",
   "articulo": "Arts. 1.12.1.1 / 1.12.4 / 1.12.6",
-  "folios": "16;46;72;119",
+  "folios": "16;46;72;119;125",
   "estado": "En revisión",
   "responde": "IF",
-  "situacion": "IF informa que los antecedentes del costo de construcción y base imponible del IVA del cuatrimestre abril–julio 2026 (F46) se consideraron completos y fueron remitidos al Departamento de Presupuesto y Control Tributario de la DGC (Res. Ex. DGC N° 3343/2024); se pronunciará conforme al Art. 1.12.4 i) una vez emitido el Informe de Construcción (F119). Relación de pagos 2027 (F72); primer pago adm. y control UF 30.000 (F16)."
+  "situacion": "SC entrega el Informe de Costo de Construcción N° 2 (cuatrimestre agosto–noviembre 2026) conforme al Art. 1.12.4 i); la IF dispone de 50 días para manifestar conformidad o disconformidad, hasta el 18-02-2027 (F125). El Informe N° 1 (F46) sigue sin pronunciamiento de fondo, a la espera del Informe de Construcción de la DGC (F119). Relación de pagos 2027 (F72); primer pago adm. y control UF 30.000 (F16)."
  },
  {
   "materia_id": "M25",

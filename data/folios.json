@@ -1966,5 +1966,37 @@
   "refs": "57",
   "adjuntos": 3,
   "enlace": "https://drive.google.com/file/d/1tvZyU86kLRs-FvyrPSERJ_rrrIqfNrSr/view"
+ },
+ {
+  "folio": 124,
+  "fecha": "2026-12-30",
+  "hora": "11:13",
+  "emisor": "SC",
+  "por": "Angel Achau",
+  "para": "Lorena Araya",
+  "tipo": "Entrega Información",
+  "prioridad": "Alta",
+  "materia_id": "M20",
+  "materia": "Campaña de sondajes marinos",
+  "asunto": "Informa avance a observaciones IF a Presentación de Informe de Antecedentes Complementarios Para el Ingreso de DPI y Prospecciones Marinas (Rev B).",
+  "refs": "110",
+  "adjuntos": 2,
+  "enlace": "https://drive.google.com/file/d/1Sx5Ur_6DIdgeAGPeVdfhNSnqa-1gGo14/view"
+ },
+ {
+  "folio": 125,
+  "fecha": "2026-12-30",
+  "hora": "12:35",
+  "emisor": "SC",
+  "por": "Angel Achau",
+  "para": "Lorena Araya",
+  "tipo": "Entrega Información",
+  "prioridad": "Alta",
+  "materia_id": "M24",
+  "materia": "Pagos y aspectos tributarios",
+  "asunto": "Art. 1.12.4 i) Aspectos Tributarios - Servicio de Construcción - Informe N°2 periodo cuatrimestral agosto 2026 a noviembre 2026",
+  "refs": "46;119",
+  "adjuntos": 3,
+  "enlace": "https://drive.google.com/file/d/1gifovH7YV3_wZt5vgSLnXzi58Y_LCkeF/view"
  }
 ]
