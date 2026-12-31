@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T11:06:30Z",
+ "actualizado": "2026-12-31T12:06:40Z",
  "fuente": "Registro «Instrucciones de Jefatura de Asesoría» (claude.ai), alimentado desde el correo del Jefe de Asesoría y el Libro de Obra.",
  "registros": [
   {
@@ -157,8 +157,8 @@
    ],
    "plazo": "2026-12-23",
    "plazoTxt": "miércoles 23-12-2026",
-   "estado": "Respondida",
-   "alerta": "No consta el informe técnico solicitado: el pronunciamiento se dio por correo. Queda pendiente la decisión de la IF; el visor no registra un Folio de la IF que responda al N°120.",
+   "estado": "Cerrada",
+   "alerta": "No consta en el buzón el informe técnico solicitado: el pronunciamiento del equipo se dio por correo.",
    "nota": "",
    "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a29a82918b8707f",
    "respuestas": [
@@ -173,6 +173,12 @@
      "fecha": "2026-12-23T18:02:33Z",
      "de": "Marcelo Beratto",
      "texto": "Confirma lo señalado e informa que los antecedentes se derivaron a la asesora ambiental de los procesos de EIA, Marcela Debia."
+    },
+    {
+     "id": "f126",
+     "fecha": "2026-12-31T00:58:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°126, de 30-12-2026: pronunciamiento sobre el cambio de zanja abierta a microtunelación en las obras marítimas de captación, para el proceso de EIA. Da conformidad en cuanto a los plazos del EIA, sin aceptar aún la microtunelación, y exige a la SC una minuta técnica complementaria y una reunión de coordinación antes del 08-01-2027."
     }
    ]
   },
@@ -718,8 +724,8 @@
    ],
    "plazo": null,
    "plazoTxt": "",
-   "estado": "Parcial",
-   "alerta": "No constan comentarios de los demás destinatarios en el hilo. La materia continúa con el Folio N°120, de 21-12.",
+   "estado": "Cerrada",
+   "alerta": "",
    "nota": "",
    "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a23c86bbb13f837",
    "respuestas": [
@@ -728,6 +734,12 @@
      "fecha": "2026-12-03T18:49:58Z",
      "de": "Pablo Aguilera",
      "texto": "Conforme en general. Propone invertir los dos primeros párrafos agregados y precisar que el análisis comparativo es a nivel conceptual."
+    },
+    {
+     "id": "f126",
+     "fecha": "2026-12-31T00:58:00Z",
+     "de": "Libro de Obra",
+     "texto": "La IF emitió el Folio N°126, de 30-12-2026: pronunciamiento sobre el cambio de zanja abierta a microtunelación en las obras marítimas de captación, para el proceso de EIA. Da conformidad en cuanto a los plazos del EIA, sin aceptar aún la microtunelación, y exige a la SC una minuta técnica complementaria y una reunión de coordinación antes del 08-01-2027."
     }
    ]
   },
