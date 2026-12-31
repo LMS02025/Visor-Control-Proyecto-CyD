@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T12:06:40Z",
+ "actualizado": "2026-12-31T13:06:20Z",
  "fuente": "Registro «Instrucciones de Jefatura de Asesoría» (claude.ai), alimentado desde el correo del Jefe de Asesoría y el Libro de Obra.",
  "registros": [
   {
@@ -89,6 +89,12 @@
      "fecha": "2026-12-31T01:11:48Z",
      "de": "Lorena Araya (IF)",
      "texto": "Solicita a Marcelo Beratto, en hilo aparte y con copia a Luis Medina, preparar el jueves 31-12-2026 el borrador de Folio que remite las observaciones pendientes a los Criterios de Diseño, para su firma a primera hora del lunes 04-01-2027."
+    },
+    {
+     "id": "1a2cc24df3cb8821",
+     "fecha": "2026-12-31T12:48:21Z",
+     "de": "Luis Medina",
+     "texto": "Reenvía al equipo técnico, con copia a Marcelo Beratto, la planilla de respuestas de la SC para las USCI de obras marítimas y de conducción, y pide que cada especialista registre su aprobación o comentario en la columna amarilla. No fija plazo."
     }
    ]
   },
