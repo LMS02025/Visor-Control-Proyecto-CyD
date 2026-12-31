@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T13:06:20Z",
+ "actualizado": "2026-12-31T14:06:45Z",
  "fuente": "Registro «Instrucciones de Jefatura de Asesoría» (claude.ai), alimentado desde el correo del Jefe de Asesoría y el Libro de Obra.",
  "registros": [
   {
@@ -127,11 +127,18 @@
    ],
    "plazo": "2027-01-08",
    "plazoTxt": "viernes 08-01-2027",
-   "estado": "Pendiente",
-   "alerta": "",
+   "estado": "Respondida",
+   "alerta": "La matriz remitida mantiene marcadas como observadas las tres materias de Medio Ambiente, sin comentario de la AIF. No consta aún un Folio de la IF que responda al N°121.",
    "nota": "",
    "url": "https://mail.google.com/mail/?authuser=luis.medina@cydingenieria.com#all/1a29f5ce0d1a025c",
-   "respuestas": []
+   "respuestas": [
+    {
+     "id": "1a2cc383a5a1e688",
+     "fecha": "2026-12-31T13:09:14Z",
+     "de": "Ramón Olguín",
+     "texto": "Remite, en hilo aparte, a Marcelo Beratto, Diego Aburto, Luis Medina y Flora Iturra la matriz revisada de la USCI N°8, que califica como aprobada con comentarios. De las 32 observaciones de Electricidad, 22 figuran aprobadas y 10 aprobadas con comentarios u observaciones."
+    }
+   ]
   },
   {
    "id": "1a29d831bccaad4b",
